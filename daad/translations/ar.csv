@@ -6441,6 +6441,7 @@ Exchange rate {0} does not match the exchange rate of Purchase Receipt {1}. Use 
 Excise Entry,قيد الضريبة الانتقائية
 Excise Invoice,فاتورة الضريبة الانتقائية
 Excise Page Number,رقم صفحة الضريبة الانتقائية
+Exclude Credit & Debit Notes,استبعاد إشعارات الدائن/المدين
 Exclude Holidays,استثناء العطلات
 Exclude Zero Balance Parties,استبعاد الأطراف ذات الرصيد الصفري
 Exclude from BOM,استبعاد من قائمة المواد
