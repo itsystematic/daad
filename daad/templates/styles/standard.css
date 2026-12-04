@@ -1,0 +1,63 @@
+{#-
+	DaaD: draw the Saudi Riyal sign (U+20C0) in every print path: desk print preview, /printview,
+	the Print button and PDF. Many print formats name "Claudion" or "Almarai" without an @font-face,
+	so only machines with that font installed drew the sign.
+
+	frappe.www.printview.get_print_style() renders "templates/styles/standard.css". DaaD is installed
+	after frappe, so the Jinja loader finds this file first; it adds the font rules and then includes
+	Frappe's own file through the "frappe/" prefix (no recursion).
+-#}
+/* DaaD: Claudion draws only the Saudi Riyal sign (same rule as daad.bundle.css).
+   Keep the src line as a bare url(): for PDFs, frappe.utils.expand_relative_urls makes it absolute and
+   appends "!important", and wkhtmltopdf drops the whole src line if format() or local() follows. */
+@font-face {
+	font-family: "Claudion";
+	font-style: normal;
+	font-weight: 400;
+	src: url("/assets/daad/fonts/Claudion.ttf");
+	unicode-range: U+20C0, U+FDFC;
+}
+
+/* DaaD, browsers only: wkhtmltopdf (old Qt WebKit) skips @supports blocks. It ignores unicode-range,
+   so there Claudion would also draw every space and hide the rest of the font list. PDFs keep the
+   sign from the Claudion system font, as before. */
+@supports (display: grid) {
+	/* Formats that name only Almarai also draw the sign with Claudion. Once a page declares an
+	   "Almarai" @font-face, the browser stops using an Almarai installed on the machine, so the local
+	   faces keep it for every other character (a missing Light or ExtraBold falls back to the nearest
+	   installed weight, as it did before). The Claudion faces come after them: for the same
+	   characters, the last declared face is tried first. */
+	{%- for weight, names in [
+		(300, ["Almarai Light", "Almarai-Light", "Almarai", "Almarai-Regular"]),
+		(400, ["Almarai", "Almarai Regular", "Almarai-Regular"]),
+		(700, ["Almarai Bold", "Almarai-Bold"]),
+		(800, ["Almarai ExtraBold", "Almarai-ExtraBold", "Almarai Bold", "Almarai-Bold"]),
+	] %}
+	@font-face {
+		font-family: "Almarai";
+		font-style: normal;
+		font-weight: {{ weight }};
+		src: {% for name in names %}local("{{ name }}"){{ ", " if not loop.last }}{% endfor %};
+	}
+	{%- endfor %}
+	{%- for weight in [300, 400, 700, 800] %}
+	@font-face {
+		font-family: "Almarai";
+		font-style: normal;
+		font-weight: {{ weight }};
+		src: url("/assets/daad/fonts/Claudion.ttf") format("truetype");
+		unicode-range: U+20C0, U+FDFC;
+	}
+	{%- endfor %}
+}
+
+{% include "frappe/templates/styles/standard.css" %}
+
+/* DaaD, browsers only (see above): the default print font also gets the sign. Frappe sets the font
+   on .print-format itself, so body alone would not reach the printed content. */
+@supports (display: grid) {
+	body,
+	.print-format {
+		font-family: "Claudion", {{ font }};
+	}
+}
