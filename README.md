@@ -46,6 +46,7 @@ Some labels in Frappe are rendered without `__()`, so a normal translation file 
 ### **Saudi Riyal Sign**
 - The new Saudi Riyal sign is drawn by the self-hosted **Claudion** font wherever the text holds `⃀` (U+20C0) or the older `﷼` (U+FDFC).
 - Claudion is used for those two characters only; all other text stays in Almarai.
+- Printing too: desk print preview, `/printview`, the **Print** button and PDFs draw the sign, also for print formats that name `Claudion` or `Almarai` without loading the font. DaaD adds the font rules to Frappe's print stylesheet (`daad/templates/styles/standard.css`); in PDFs (wkhtmltopdf), formats that name `Claudion` load it from DaaD, and other formats still take the sign from Claudion installed on the server, as before.
 - Frappe's default symbol for SAR is `ر.س`. To show the sign on amounts, set the **Symbol** of the **SAR** Currency to `⃀`.
 
 ---
