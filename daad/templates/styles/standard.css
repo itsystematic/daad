@@ -56,7 +56,6 @@
 /* DaaD, browsers only (see above): the default print font also gets the sign. Frappe sets the font
    on .print-format itself, so body alone would not reach the printed content. */
 @supports (display: grid) {
-	body,
 	.print-format {
 		font-family: "Claudion", {{ font }};
 	}
