@@ -10,7 +10,7 @@ Arabic is known as *the language of Ḍād* (لغة الضاد). This app is our
 
 > **بالعربي:** ترجمة عربية بشرية كاملة لنظام ERPNext v16، مع خط المراعي في كل أجزاء النظام. مجانية ومفتوحة المصدر.
 
-> **Community app.** DaaD covers Frappe, ERPNext and HRMS only. It is **not for sites running [Optima ZATCA](https://github.com/itsystematic/optima_zatca)**: Optima ZATCA already carries this translation, the Arabic of the Optima apps and the Almarai font, and the two apps would override each other's translations and font settings. On such a site, uninstall DaaD.
+> **Optima apps.** DaaD is the single source of Arabic for Frappe, ERPNext, HRMS and IT Systematic's apps, including [Optima ZATCA](https://github.com/itsystematic/optima_zatca). Those apps no longer ship their own Arabic file, so install DaaD **after** them and its Arabic wins. A site that wants different wording for a term gets **Translation** records on that site, not a change in an app.
 
 ---
 
@@ -71,6 +71,8 @@ Some labels in Frappe are rendered without `__()`, so a normal translation file 
    bench restart
    ```
 5. Set the language to **Arabic** from **User Settings → Preferences → Change Language**, or for the whole system from **System Settings**.
+
+DaaD's Arabic overrides the apps installed before it, so install it last. If an app that ships its own Arabic (Frappe, ERPNext, HRMS or any other) is installed after DaaD, `bench migrate` writes a warning to the Error Log. Move DaaD after it in **Installed Applications**.
 
 ### Supported Versions
 - ERPNext / Frappe **Version 16**, built on the latest release **ERPNext v16.54** (Frappe v16.55, HRMS v16.53)
