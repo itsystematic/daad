@@ -49419,3 +49419,7492 @@ msgstr "{} {} شاغرة لهذه الوظيفة."
 msgid "← Back to upload files"
 msgstr "← العودة إلى رفع الملفات"
 
+
+# Added from optima_zatca
+msgid " Customer"
+msgstr "العميل"
+
+# Added from optima_poultry
+msgid "% of Birds Placed"
+msgstr "% من الطيور المسكّنة"
+
+# Added from optima_hr
+msgctxt " Please Create It from The Leave Application'"
+msgid "'This Doctype is Secondary"
+msgstr "It Depends on a Valid Leave"
+
+# Added from optima_zatca
+msgid "1 commercial register is live."
+msgstr "سجل تجاري واحد مفعّل."
+
+# Added from optima_poultry
+msgid "100 = breed standard at the same age; mean of weight, mortality and FCR against standard"
+msgstr "100 = معيار السلالة عند العمر نفسه؛ متوسط الوزن والنفوق ومعامل التحويل مقابل المعيار"
+
+# Added from optima_zatca
+msgid "15 digits, starting and ending with 3"
+msgstr "15 رقمًا، يبدأ وينتهي بالرقم 3"
+
+# Added from optima_poultry
+msgid "6-12 hours at about 25 C before setting"
+msgstr "من 6 إلى 12 ساعة عند حوالي 25 درجة مئوية قبل التحميل"
+
+# Added from optima_poultry
+msgid "7 days"
+msgstr "7 أيام"
+
+# Added from optima_zatca
+msgid "700 Number"
+msgstr "رقم 700"
+
+# Added from optima_poultry
+msgid "<b>= Avg Body Weight g ÷ Age Days</b>. Grams a bird gains per day."
+msgstr "<b>= متوسط الوزن بالجرام ÷ العمر بالأيام</b>. الجرامات التي يكسبها الطائر في اليوم."
+
+# Added from optima_poultry
+msgid "<b>= Avg Chick Weight ÷ Avg Fresh Egg Weight × 100</b>. A good hatch gives 67–70%."
+msgstr "<b>= متوسط وزن الكتكوت ÷ متوسط وزن البيضة الطازجة × 100</b>. الفقس الجيد يعطي 67–70%."
+
+# Added from optima_poultry
+msgid "<b>= Chicks Hatched ÷ Eggs Set × 100</b>. The commercial number."
+msgstr "<b>= الكتاكيت الفاقسة ÷ البيض المحمّل × 100</b>. وهو الرقم التجاري."
+
+# Added from optima_poultry
+msgid "<b>= Chicks Hatched ÷ Fertile Eggs × 100</b>. Judges the machine and the handling."
+msgstr "<b>= الكتاكيت الفاقسة ÷ البيض المخصب × 100</b>. يقيس أداء الماكينة والتداول."
+
+# Added from optima_poultry
+msgid "<b>= Eggs Laid Today ÷ Hens Alive Today × 100</b>. 90% means 90 eggs from 100 hens."
+msgstr "<b>= البيض المنتج اليوم ÷ الدجاج الحي اليوم × 100</b>. 90% تعني 90 بيضة من 100 دجاجة."
+
+# Added from optima_poultry
+msgid "<b>= Fertile Eggs ÷ Eggs Set × 100</b>. About the breeder flock (males, mating, age) — not the machine."
+msgstr "<b>= البيض المخصب ÷ البيض المحمّل × 100</b>. يخص قطيع الأمهات (الذكور، التزاوج، العمر) لا الماكينة."
+
+# Added from optima_poultry
+msgid "<b>= Healthy Saleable Chicks ÷ Hatched Chicks × 100</b>."
+msgstr "<b>= الكتاكيت السليمة الصالحة للبيع ÷ الكتاكيت الفاقسة × 100</b>."
+
+# Added from optima_poultry
+msgid "<b>= Livability % × Weight kg ÷ (Age Days × FCR) × 100</b>. One score combining growth, survival and feed. Below 250 poor, 300 average, 350+ good, 400+ excellent."
+msgstr "<b>= نسبة الحيوية % × الوزن كجم ÷ (العمر بالأيام × معامل التحويل FCR) × 100</b>. رقم واحد يجمع النمو والحيوية والعلف. أقل من 250 ضعيف، و300 متوسط، و350 فأكثر جيد، و400 فأكثر ممتاز."
+
+# Added from optima_poultry
+msgid "<b>= Total Feed kg ÷ Total Live Weight kg</b>. Lower is better — 1.5 means 1.5 kg feed made 1 kg of chicken. Broilers: 1.5–1.8 is normal."
+msgstr "<b>= إجمالي العلف كجم ÷ إجمالي الوزن الحي كجم</b>. الأقل أفضل: 1.5 يعني أن 1.5 كجم علف أنتجت 1 كجم دجاج. اللاحم: من 1.5 إلى 1.8 طبيعي."
+
+# Added from optima_poultry
+msgid "<b>ADG</b> — Average Daily Gain"
+msgstr "<b>ADG</b>: متوسط الزيادة اليومية"
+
+# Added from optima_poultry
+msgid "<b>Age (days)</b>"
+msgstr "<b>العمر (أيام)</b>"
+
+# Added from optima_poultry
+msgid "<b>Always record breeder age at set.</b> It is the standard explanation for hatchability variation — the same flock at 28 weeks and at 62 weeks are not comparable."
+msgstr "<b>سجّل دائماً عمر الأمهات عند التحميل.</b> فهو التفسير المعتاد لتفاوت نسبة الفقس، ولا تصح مقارنة القطيع نفسه في عمر 28 أسبوعاً بعمر 62 أسبوعاً."
+
+# Added from optima_poultry
+msgid "<b>Batch</b>"
+msgstr "<b>التشغيلة</b>"
+
+# Added from optima_poultry
+msgid "<b>Batch</b> — one per flock, so a tray of eggs traces back to its feed and medication history."
+msgstr "<b>التشغيلة</b>: واحدة لكل قطيع، فيُتتبع طبق البيض حتى سجل علفه وعلاجه."
+
+# Added from optima_poultry
+msgid "<b>Blocked</b>"
+msgstr "<b>ممنوع</b>"
+
+# Added from optima_poultry
+msgid "<b>Blocked</b> — a manager raises the limit"
+msgstr "<b>ممنوع</b>: يرفع المدير الحد"
+
+# Added from optima_poultry
+msgid "<b>Breakout Analysis</b> — open the unhatched residue and classify it. This is the only thing that tells you whether a poor hatch was the breeder flock's fault or the machine's."
+msgstr "<b>تحليل البيض غير الفاقس</b>: افتح البيض غير الفاقس وصنّفه. هذا وحده يخبرك إن كان ضعف الفقس من قطيع الأمهات أم من الماكينة."
+
+# Added from optima_poultry
+msgid "<b>Breed Standard</b>"
+msgstr "<b>معيار السلالة</b>"
+
+# Added from optima_poultry
+msgid "<b>Breed Standard</b> — the target curve per age in days. Tick <i>Is Default for Strain</i> so flocks pick it up automatically."
+msgstr "<b>معيار السلالة</b>: المنحنى المستهدف حسب العمر بالأيام. فعّل <i>افتراضي للخط</i> ليأخذه القطيع تلقائياً."
+
+# Added from optima_poultry
+msgid "<b>Breed</b> and <b>Strain</b> — Cobb, Ross, Hy-Line, Lohmann and so on."
+msgstr "<b>السلالة</b> و<b>الخط</b>: Cobb وRoss وHy-Line وLohmann وغيرها."
+
+# Added from optima_poultry
+msgid "<b>Candling Entry</b> on day 18 — clear, dead germ and contaminated. What remains is fertile, and that gives <b>fertility %</b>."
+msgstr "<b>قيد الفحص الضوئي</b> في اليوم 18: الرائق والجنين النافق والملوث. الباقي مخصب، ومنه تُحسب <b>نسبة الخصوبة %</b>."
+
+# Added from optima_poultry
+msgid "<b>Chick : Egg Weight %</b>"
+msgstr "<b>نسبة وزن الكتكوت إلى البيضة %</b>"
+
+# Added from optima_poultry
+msgid "<b>Chick Dispatch</b> — boxes, chicks per box, transit temperature and hours, in-ovo vaccination, dead on arrival, and whether they go to your own farm or a customer."
+msgstr "<b>إرسال الكتاكيت</b>: الصناديق، والكتاكيت في الصندوق، وحرارة النقل وساعاته، والتحصين داخل البيضة، والنافق عند الوصول، وهل تذهب إلى مزرعتك أم إلى عميل."
+
+# Added from optima_poultry
+msgid "<b>Contaminated / exploders</b>"
+msgstr "<b>ملوث / منفجر</b>"
+
+# Added from optima_poultry
+msgid "<b>Cost &amp; Profitability</b>"
+msgstr "<b>التكلفة والربحية</b>"
+
+# Added from optima_poultry
+msgid "<b>Create the Flock</b> — Flock Operations → Flock → <b>New</b>. Fill: flock name, farm, shed, flock type, breed and strain, placement date, and birds placed. <b>Save</b> (Ctrl+S). Status shows Draft."
+msgstr "<b>أنشئ القطيع</b>: عمليات القطيع ← القطيع ← <b>جديد</b>. املأ: اسم القطيع، والمزرعة، والعنبر، ونوع القطيع، والسلالة والخط، وتاريخ التسكين، وعدد الطيور المسكّنة. <b>احفظ</b> (Ctrl+S). تظهر الحالة مسودة."
+
+# Added from optima_poultry
+msgid "<b>Culls</b>"
+msgstr "<b>الفرز</b>"
+
+# Added from optima_poultry
+msgid "<b>DOC</b> — Day-Old Chick"
+msgstr "<b>DOC</b>: كتكوت عمر يوم"
+
+# Added from optima_poultry
+msgid "<b>Daily Entry Board</b>"
+msgstr "<b>لوحة الإدخال اليومي</b>"
+
+# Added from optima_poultry
+msgid "<b>EEF</b> — European Efficiency Factor"
+msgstr "<b>EPEF</b>: مؤشر الكفاءة"
+
+# Added from optima_poultry
+msgid "<b>Egg Grade</b>, <b>Vaccine</b>, <b>Medication</b> — medication carries withdrawal days, which is what later blocks sales."
+msgstr "<b>درجة البيض</b> و<b>اللقاح</b> و<b>العلاج</b>: العلاج يحمل أيام فترة السحب، وهي التي تمنع البيع لاحقاً."
+
+# Added from optima_poultry
+msgid "<b>Egg Setting</b> on day 0 — eggs set, the setter, the source flock and <b>breeder age</b>, plus pre-warm hours and setter temperature and humidity. Candling, transfer and hatch dates are worked out for you."
+msgstr "<b>تحميل البيض</b> في اليوم 0: البيض المحمّل، وماكينة التحضين، والقطيع المصدر، و<b>عمر الأمهات</b>، مع ساعات التسخين المسبق وحرارة الماكينة ورطوبتها. مواعيد الفحص الضوئي والنقل والفقس تُحسب تلقائياً."
+
+# Added from optima_poultry
+msgid "<b>End of the batch</b> — open the Flock and press <b>Close Flock</b>: closure date, live weight sold, revenue. The app writes the final FCR, EEF, cost per bird, cost per kg and margin, and frees the shed. Compare batches in Broiler Batch Summary."
+msgstr "<b>نهاية الدفعة</b>: افتح القطيع واضغط <b>إغلاق القطيع</b>: تاريخ الإغلاق، والوزن الحي المباع، والإيراد. يسجل النظام معامل التحويل (FCR) ومؤشر الكفاءة (EPEF) النهائيين، وتكلفة الطائر والكيلوجرام، والهامش، ويُفرغ العنبر. قارن الدفعات في ملخص دفعات اللاحم."
+
+# Added from optima_poultry
+msgid "<b>Every day: Daily Flock Entry</b> — deaths (with reason) and feed in bags, eggs in trays for layers. <b>Save, then Submit</b> — submit is what posts feed out, writes off dead birds and receives eggs."
+msgstr "<b>كل يوم: يومية القطيع</b>: النفوق (مع السبب) والعلف بالأكياس، والبيض بالأطباق للبياض. <b>احفظ ثم اعتمد</b>، فالاعتماد هو ما يصرف العلف ويشطب الطيور النافقة ويستلم البيض."
+
+# Added from optima_poultry
+msgid "<b>Every week: Bird Weighing</b> — weigh a sample, enter sample size and average grams. This drives ADG and the weight-vs-standard chart."
+msgstr "<b>كل أسبوع: وزن الطيور</b>: زن عينة وأدخل حجمها ومتوسط الجرامات. ومنه يُحسب متوسط الزيادة اليومية (ADG) ورسم الوزن مقابل المعيار."
+
+# Added from optima_poultry
+msgid "<b>FCR</b> — Feed Conversion Ratio"
+msgstr "<b>FCR</b>: معامل التحويل"
+
+# Added from optima_poultry
+msgid "<b>Farm</b> — name, type, company, capacity, village and district. Set a Cost Center here; flocks inherit it."
+msgstr "<b>المزرعة</b>: الاسم، والنوع، والشركة، والسعة، والقرية والمحافظة. حدد مركز التكلفة هنا وتأخذه القطعان تلقائياً."
+
+# Added from optima_poultry
+msgid "<b>Feed Type</b> — link a feed to an Item, an age window and a bag weight. The age window is what makes the app suggest the right feed."
+msgstr "<b>نوع العلف</b>: اربط العلف بصنف وفترة عمرية ووزن كيس. الفترة العمرية هي ما يجعل النظام يقترح العلف المناسب."
+
+# Added from optima_poultry
+msgid "<b>Fertility %</b>"
+msgstr "<b>الخصوبة %</b>"
+
+# Added from optima_poultry
+msgid "<b>Flock 360</b>"
+msgstr "<b>القطيع 360</b>"
+
+# Added from optima_poultry
+msgid "<b>HDP</b> — Hen-Day Production"
+msgstr "<b>HD%</b>: نسبة الإنتاج"
+
+# Added from optima_poultry
+msgid "<b>Hatch Entry</b> on day 21 — chicks hatched and cripples. This gives <b>hatchability of set</b> and <b>of fertile</b>; saleable chicks go straight into stock."
+msgstr "<b>قيد الفقس</b> في اليوم 21: الكتاكيت الفاقسة والمعاقة. ومنه تُحسب <b>نسبة الفقس من المحمّل</b> و<b>من المخصب</b>، والكتاكيت الصالحة للبيع تدخل المخزون مباشرة."
+
+# Added from optima_poultry
+msgid "<b>Hatchability of Fertile %</b>"
+msgstr "<b>نسبة الفقس من المخصب %</b>"
+
+# Added from optima_poultry
+msgid "<b>Hatchability of Set %</b>"
+msgstr "<b>نسبة الفقس من المحمّل %</b>"
+
+# Added from optima_poultry
+msgid "<b>Hatching Egg Receipt</b> — eggs arrive from the breeder farm and are graded at the door: cracked, dirty, undersized, misshapen. What is left is <b>settable</b>. Fumigate on arrival and record the store and its temperature."
+msgstr "<b>استلام بيض التفقيس</b>: يصل البيض من مزرعة الأمهات ويُفرز عند الاستلام: مكسور، ومتسخ، وصغير، ومشوه. الباقي <b>صالح للتحميل</b>. بخّره عند الوصول وسجّل المخزن وحرارته."
+
+# Added from optima_poultry
+msgid "<b>How to read EEF:</b> below 250 poor, around 300 average, 350+ good, 400+ excellent."
+msgstr "<b>قراءة مؤشر الكفاءة (EPEF):</b> أقل من 250 ضعيف، وحوالي 300 متوسط، و350 فأكثر جيد، و400 فأكثر ممتاز."
+
+# Added from optima_poultry
+msgid "<b>If you give medicine</b> — record a <b>Medication Entry</b>. The app sets the withdrawal-clear date and blocks any sale of that flock until then."
+msgstr "<b>إذا أعطيت علاجاً</b>: سجّل <b>قيد علاج</b>. يحدد النظام تاريخ انتهاء فترة السحب ويمنع بيع القطيع حتى ذلك التاريخ."
+
+# Added from optima_poultry
+msgid "<b>Livability %</b>"
+msgstr "<b>نسبة الحيوية %</b>"
+
+# Added from optima_poultry
+msgid "<b>Malpositioned</b>"
+msgstr "<b>وضع خاطئ للجنين</b>"
+
+# Added from optima_poultry
+msgid "<b>Management</b>"
+msgstr "<b>الإدارة</b>"
+
+# Added from optima_poultry
+msgid "<b>Mortality</b>"
+msgstr "<b>النفوق</b>"
+
+# Added from optima_poultry
+msgid "<b>Opening / Closing Qty</b>"
+msgstr "<b>الكمية الافتتاحية / الختامية</b>"
+
+# Added from optima_poultry
+msgid "<b>Pipped, not hatched</b>"
+msgstr "<b>نقر القشرة ولم يفقس</b>"
+
+# Added from optima_poultry
+msgid "<b>Poultry Control Tower</b>"
+msgstr "<b>برج مراقبة الدواجن</b>"
+
+# Added from optima_poultry
+msgid "<b>Poultry Settings</b> — thresholds, tier, backdating window, mortality account, egg warehouse."
+msgstr "<b>إعدادات الدواجن</b>: حدود التنبيه، والمستوى، وفترة الإدخال بتاريخ سابق، وحساب النفوق، ومستودع البيض."
+
+# Added from optima_poultry
+msgid "<b>Press Place Flock</b> (top right of the form) and confirm. In one step the app creates the Batch, freezes the breed standard, opens the costing Project, <b>generates the Vaccination Plan with real due dates</b>, marks the shed Occupied, and receives the chicks into stock."
+msgstr "<b>اضغط تسكين القطيع</b> (أعلى النموذج) وأكّد. في خطوة واحدة ينشئ النظام التشغيلة، ويثبّت معيار السلالة، ويفتح مشروع التكلفة، و<b>ينشئ خطة التحصين بمواعيد استحقاق فعلية</b>، ويجعل العنبر مشغولاً، ويستلم الكتاكيت في المخزون."
+
+# Added from optima_poultry
+msgid "<b>Profit and Loss</b> — with mortality write-off as its own expense line."
+msgstr "<b>قائمة الدخل</b>: مع شطب النفوق كبند مصروف مستقل."
+
+# Added from optima_poultry
+msgid "<b>Project</b> — one per flock, carrying the cost."
+msgstr "<b>المشروع</b>: واحد لكل قطيع، يحمل التكلفة."
+
+# Added from optima_poultry
+msgid "<b>Saleable Chick %</b>"
+msgstr "<b>الكتاكيت الصالحة للبيع %</b>"
+
+# Added from optima_poultry
+msgid "<b>Sales &amp; Purchases</b>"
+msgstr "<b>المبيعات والمشتريات</b>"
+
+# Added from optima_poultry
+msgid "<b>See the plan it made</b> — open the flock's <b>Flock Vaccination Plan</b>, or the Vaccination & Health hub. Every dose has a due date already."
+msgstr "<b>راجع الخطة التي أنشأها</b>: افتح <b>خطة تحصين القطيع</b>، أو صفحة التحصين والصحة. لكل جرعة تاريخ استحقاق جاهز."
+
+# Added from optima_poultry
+msgid "<b>Sell</b> — Sales Invoice with the flock's Batch on the item row. If the flock is under withdrawal the app refuses and names the clear date."
+msgstr "<b>البيع</b>: فاتورة مبيعات مع تشغيلة القطيع في سطر الصنف. إذا كان القطيع في فترة السحب يرفض النظام البيع ويذكر تاريخ انتهائها."
+
+# Added from optima_poultry
+msgid "<b>Shed</b> — farm, shed code, capacity, housing system. On save the shed <b>creates its own warehouse</b>. Never create these by hand."
+msgstr "<b>العنبر</b>: المزرعة، ورمز العنبر، والسعة، ونظام الإيواء. عند الحفظ <b>ينشئ العنبر مستودعه تلقائياً</b>، فلا تنشئه يدوياً."
+
+# Added from optima_poultry
+msgid "<b>Stock Balance</b> — live birds per shed, eggs in the cold store."
+msgstr "<b>أرصدة المخزون</b>: الطيور الحية في كل عنبر، والبيض في المخزن المبرد."
+
+# Added from optima_poultry
+msgid "<b>Stock Ledger</b> — chicks in, feed out per shed, mortality written off, eggs in. Every line tagged with its flock."
+msgstr "<b>سجل المخزون</b>: الكتاكيت الداخلة، والعلف المصروف لكل عنبر، والنفوق المشطوب، والبيض المستلم. كل سطر مرتبط بقطيعه."
+
+# Added from optima_poultry
+msgid "<b>Stock on Hand</b>"
+msgstr "<b>المخزون الموجود</b>"
+
+# Added from optima_poultry
+msgid "<b>Uniformity %</b>"
+msgstr "<b>التجانس %</b>"
+
+# Added from optima_poultry
+msgid "<b>Vaccination &amp; Health</b>"
+msgstr "<b>التحصين والصحة</b>"
+
+# Added from optima_poultry
+msgid "<b>Watch the dashboards</b> — <b>Control Tower</b> every morning (red first, then amber), <b>Daily Entry Board</b> for missed days, <b>Flock 360</b> to see one flock against its standard, <b>Cost & Profitability</b> for the money."
+msgstr "<b>تابع اللوحات</b>: <b>برج المراقبة</b> كل صباح (الأحمر أولاً ثم البرتقالي)، و<b>لوحة الإدخال اليومي</b> للأيام الناقصة، و<b>القطيع 360</b> لترى القطيع مقابل معياره، و<b>التكلفة والربحية</b> للأرقام المالية."
+
+# Added from optima_poultry
+msgid "<b>When a dose is due</b> — open <b>Vaccination & Health</b>: due and overdue doses are rows. <b>Click a row</b> — a Vaccination Entry opens pre-filled; add the vial batch and serial, then <b>Submit</b>. The planned dose is marked done and compliance updates."
+msgstr "<b>عند استحقاق جرعة</b>: افتح <b>التحصين والصحة</b>، فالجرعات المستحقة والمتأخرة تظهر في صفوف. <b>اضغط على الصف</b> فيُفتح قيد تحصين معبأ مسبقاً، أضف تشغيلة القارورة ورقمها التسلسلي ثم <b>اعتمد</b>. تُعلَّم الجرعة المخططة منفذة ويتحدث الالتزام."
+
+# Added from optima_poultry
+msgid "<b>Withdrawal period</b>"
+msgstr "<b>فترة السحب</b>"
+
+# Added from optima_poultry
+msgid "<b>snapshots the breed standard</b> onto the flock"
+msgstr "<b>يثبّت معيار السلالة</b> على القطيع"
+
+# Added from optima_poultry
+msgid "<code>app:path</code> inside an app (e.g. <code>optima_poultry:demo/scenarios/saudi_generic.json</code>) or an absolute file path on the server."
+msgstr "<code>app:path</code> داخل تطبيق (مثل <code>optima_poultry:demo/scenarios/saudi_generic.json</code>) أو مسار ملف كامل على الخادم."
+
+# Added from optima_poultry
+msgid "<span class=\"h4\"><b>Flock Operations</b></span>"
+msgstr "<span class=\"h4\"><b>عمليات القطيع</b></span>"
+
+# Added from optima_poultry
+msgid "<span class=\"h4\"><b>Go To</b></span>"
+msgstr "<span class=\"h4\"><b>انتقل إلى</b></span>"
+
+# Added from optima_poultry
+msgid "<span class=\"h4\"><b>Hatchery</b></span>"
+msgstr "<span class=\"h4\"><b>المفقس</b></span>"
+
+# Added from optima_poultry
+msgid "<span class=\"h4\"><b>Management</b></span>"
+msgstr "<span class=\"h4\"><b>الإدارة</b></span>"
+
+# Added from optima_poultry
+msgid "<span class=\"h4\"><b>Poultry Analytics</b></span>"
+msgstr "<span class=\"h4\"><b>تحليلات الدواجن</b></span>"
+
+# Added from optima_poultry
+msgid "<span class=\"h4\"><b>Poultry Health</b></span>"
+msgstr "<span class=\"h4\"><b>صحة الدواجن</b></span>"
+
+# Added from optima_poultry
+msgid "<span class=\"h4\"><b>Poultry Setup</b></span>"
+msgstr "<span class=\"h4\"><b>إعداد الدواجن</b></span>"
+
+# Added from optima_poultry
+msgid "<span class=\"h4\"><b>Today on the Farms</b></span>"
+msgstr "<span class=\"h4\"><b>اليوم في المزارع</b></span>"
+
+# Added from optima_poultry
+msgid "A chick on its first day, as bought from the hatchery."
+msgstr "كتكوت في يومه الأول كما يُشترى من المفقس."
+
+# Added from optima_zatca
+msgid "A main register and its branches"
+msgstr "سجل رئيسي وفروعه"
+
+# Added from optima_poultry
+msgid "A new version is available."
+msgstr "يتوفر إصدار جديد من التطبيق."
+
+# Added from optima_zatca
+msgid "A rehearsal on Fatoora's simulation portal, without legal effect"
+msgstr "تجربة على بوابة المحاكاة في فاتورة، دون أثر نظامي"
+
+# Added from optima_poultry
+msgid "A remark is required: what happened and what was done."
+msgstr "الملاحظة إلزامية: ماذا حدث وما الإجراء الذي اتُّخذ."
+
+# Added from optima_poultry
+msgid "ADG (Average Daily Gain) = Avg Body Weight g ÷ Age Days"
+msgstr "متوسط الزيادة اليومية (ADG) = متوسط الوزن بالجرام ÷ العمر بالأيام"
+
+# Added from optima_poultry
+msgid "ADG (Average Daily Gain) = Avg Sale Weight g ÷ Age Days"
+msgstr "متوسط الزيادة اليومية (ADG) = متوسط وزن البيع بالجرام ÷ العمر بالأيام"
+
+# Added from optima_poultry
+msgid "ADG (g/day)"
+msgstr "متوسط الزيادة اليومية (ADG) جم/يوم"
+
+# Added from optima_poultry
+msgid "ADG g"
+msgstr "الزيادة اليومية (ADG) جم"
+
+# Added from optima_poultry
+msgid "Above Setter Capacity"
+msgstr "أعلى من سعة ماكينة التحضين"
+
+# Added from optima_poultry
+msgid "Above Shed Capacity"
+msgstr "أعلى من سعة العنبر"
+
+# Added from optima_poultry
+msgid "Action:"
+msgstr "الإجراء:"
+
+# Added from optima_poultry
+msgid "Active Cycles"
+msgstr "الدورات النشطة"
+
+# Added from optima_poultry
+msgid "Active Flocks"
+msgstr "القطعان النشطة"
+
+# Added from optima_poultry
+msgid "Active Ingredient"
+msgstr "المادة الفعالة"
+
+# Added from optima_poultry
+msgid "Active flocks only"
+msgstr "القطعان النشطة فقط"
+
+# Added from optima_poultry
+msgid "Actual %"
+msgstr "الفعلي %"
+
+# Added from optima_poultry
+msgid "Actual Against the Standard: {0}"
+msgstr "الفعلي مقابل المعيار: {0}"
+
+# Added from optima_poultry
+msgid "Actual HDP"
+msgstr "نسبة الإنتاج الفعلية (HD%)"
+
+# Added from optima_poultry
+msgid "Actual HDP %"
+msgstr "نسبة الإنتاج الفعلية (HD%)"
+
+# Added from optima_poultry
+msgid "Actual Weight"
+msgstr "الوزن الفعلي"
+
+# Added from optima_poultry
+msgid "Actual dose given, with vial batch"
+msgstr "الجرعة الفعلية المعطاة، مع تشغيلة القارورة"
+
+# Added from optima_poultry
+msgid "Actual g"
+msgstr "الفعلي جم"
+
+# Added from optima_zatca
+msgid "Add "
+msgstr "اضافة"
+
+# Added from optima_zatca
+msgid "Add CR"
+msgstr "إضافة سجل تجاري"
+
+# Added from optima_zatca
+msgid "Add commercial registers"
+msgstr "إضافة سجلات تجارية"
+
+# Added from optima_poultry
+msgid "Address"
+msgstr "العنوان"
+
+# Added from optima_poultry
+msgid "Age (d)"
+msgstr "العمر (يوم)"
+
+# Added from optima_poultry
+msgid "Age (days)"
+msgstr "العمر (أيام)"
+
+# Added from optima_poultry
+msgid "Age (weeks)"
+msgstr "العمر (أسابيع)"
+
+# Added from optima_poultry
+msgid "Age From (days)"
+msgstr "العمر من (أيام)"
+
+# Added from optima_poultry
+msgid "Age To (days)"
+msgstr "العمر إلى (أيام)"
+
+# Added from optima_poultry
+msgid "Age at Closure (days)"
+msgstr "العمر عند الإغلاق (أيام)"
+
+# Added from optima_poultry
+msgid "Age, closing count, FCR, EEF and HDP are greyed out. You cannot type them, and you never need to."
+msgstr "العمر والعدد الختامي ومعامل التحويل (FCR) ومؤشر الكفاءة (EPEF) ونسبة الإنتاج (HD%) تظهر باللون الرمادي، فلا يمكنك كتابتها ولا تحتاج إليها."
+
+# Added from optima_poultry
+msgid "Ageing Stock"
+msgstr "أعمار المخزون"
+
+# Added from optima_poultry
+msgid "Alert"
+msgstr "تنبيه"
+
+# Added from optima_poultry
+msgid "Alert Message"
+msgstr "رسالة التنبيه"
+
+# Added from optima_poultry
+msgid "Alert Thresholds"
+msgstr "حدود التنبيه"
+
+# Added from optima_poultry
+msgid "Alert when HD % is more than this many percent below the breed standard. 0 switches the check off."
+msgstr "تنبيه عندما تقل نسبة الإنتاج (HD%) عن معيار السلالة بأكثر من هذه النسبة. القيمة 0 توقف هذا الفحص."
+
+# Added from optima_poultry
+msgid "Alerts This Week"
+msgstr "تنبيهات هذا الأسبوع"
+
+# Added from optima_poultry
+msgid "Alerts Today"
+msgstr "تنبيهات اليوم"
+
+# Added from optima_poultry
+msgid "Alive"
+msgstr "الحي"
+
+# Added from optima_poultry
+msgid "All Flock Types"
+msgstr "كل أنواع القطعان"
+
+# Added from optima_poultry
+msgid "All reports"
+msgstr "كل التقارير"
+
+# Added from optima_poultry
+msgid "All screens"
+msgstr "كل الشاشات"
+
+# Added from optima_poultry
+msgid "All-in all-out is enforced. Close the existing flock first."
+msgstr "نظام الدخول الكلي والخروج الكلي مطبق. أغلق القطيع الحالي أولاً."
+
+# Added from optima_poultry
+msgid "Allow Backdated Entry"
+msgstr "السماح بالإدخال بتاريخ سابق"
+
+# Added from optima_poultry
+msgid "Already approved by the supervisor. Your copy was not applied."
+msgstr "اعتمد المشرف هذه اليومية من قبل، ولم تُطبَّق نسختك."
+
+# Added from optima_poultry
+msgid "Already approved."
+msgstr "معتمدة من قبل."
+
+# Added from optima_poultry
+msgid "Also Send To"
+msgstr "إرسال أيضاً إلى"
+
+# Added from optima_poultry
+msgid "Amended From"
+msgstr "معدل من"
+
+# Added from optima_poultry
+msgid "Analytics"
+msgstr "التحليلات"
+
+# Added from optima_poultry
+msgid "Another feed"
+msgstr "علف آخر"
+
+# Added from optima_poultry
+msgid "Another reason"
+msgstr "سبب آخر"
+
+# Added from optima_poultry
+msgid "Approval needs a connection."
+msgstr "الاعتماد يحتاج إلى اتصال بالإنترنت."
+
+# Added from optima_poultry
+msgid "Approved by {0} at {1}"
+msgstr "اعتمدها {0} في {1}"
+
+# Added from optima_poultry
+msgid "Approved."
+msgstr "تم الاعتماد."
+
+# Added from optima_zatca
+msgid "Arabic name missing for {} in the company document"
+msgstr "الاسم العربي لـ {} مفقود في مستند الشركة"
+
+# Added from optima_poultry
+msgid "As On"
+msgstr "في تاريخ"
+
+# Added from optima_poultry
+msgid "As of"
+msgstr "حتى تاريخ"
+
+# Added from optima_poultry
+msgid "Ascites"
+msgstr "الاستسقاء"
+
+# Added from optima_poultry
+msgid "Ask for a reason whenever a submitted document is cancelled."
+msgstr "طلب سبب عند إلغاء أي مستند معتمد."
+
+# Added from optima_poultry
+msgid "At least {0} letters or digits."
+msgstr "{0} حرفاً أو رقماً على الأقل."
+
+# Added from optima_poultry
+msgid "Attach the workbook first."
+msgstr "أرفق ملف الإكسل أولاً."
+
+# Added from optima_hr
+msgid "Attendance Log"
+msgstr "سجل الحضور"
+
+# Added from optima_hr
+msgid "Attendance Marked Successfully"
+msgstr "تم تسجيل الحضور بنجاح"
+
+# Added from optima_hr
+msgid "Attendance marked as 'Absent' for employees with unmarked days."
+msgstr "يتم وضع علامة \"غياب\" على الحضور للموظفين الذين لديهم أيام غير محددة."
+
+# Added from optima_poultry
+msgid "Auto Create Vaccination Plan"
+msgstr "إنشاء خطة التحصين تلقائياً"
+
+# Added from optima_poultry
+msgid "Average Body Weight"
+msgstr "متوسط وزن الجسم"
+
+# Added from optima_poultry
+msgid "Average Body Weight (g)"
+msgstr "متوسط وزن الجسم (جم)"
+
+# Added from optima_poultry
+msgid "Average Fertility % (Hatchery Reports)"
+msgstr "متوسط الخصوبة % (تقارير المفقس)"
+
+# Added from optima_poultry
+msgid "Average Hatch % (Hatchery Reports)"
+msgstr "متوسط الفقس % (تقارير المفقس)"
+
+# Added from optima_poultry
+msgid "Average of the weighed sample, in grams."
+msgstr "متوسط العينة الموزونة بالجرام."
+
+# Added from optima_poultry
+msgid "Average weight (g)"
+msgstr "متوسط الوزن (جم)"
+
+# Added from optima_poultry
+msgid "Avg Body Weight (g)"
+msgstr "متوسط الوزن (جم)"
+
+# Added from optima_poultry
+msgid "Avg Chick Weight (g)"
+msgstr "متوسط وزن الكتكوت (جم)"
+
+# Added from optima_poultry
+msgid "Avg Cost / kg Live"
+msgstr "متوسط التكلفة / كجم حي"
+
+# Added from optima_poultry
+msgid "Avg Egg Weight (g)"
+msgstr "متوسط وزن البيضة (جم)"
+
+# Added from optima_poultry
+msgid "Avg Sale Weight (kg)"
+msgstr "متوسط وزن البيع (كجم)"
+
+# Added from optima_poultry
+msgid "Avian Influenza"
+msgstr "إنفلونزا الطيور"
+
+# Added from optima_zatca
+msgid "Back to registers"
+msgstr "العودة إلى السجلات"
+
+# Added from optima_poultry
+msgid "Back to the breeder flock"
+msgstr "رجوعاً إلى قطيع الأمهات"
+
+# Added from optima_poultry
+msgid "Backdated beyond the window (default 30 days)"
+msgstr "تاريخ سابق خارج الفترة المسموحة (الافتراضي 30 يوماً)"
+
+# Added from optima_poultry
+msgid "Backdated entry is switched off in Poultry Settings."
+msgstr "الإدخال بتاريخ سابق غير مفعّل في إعدادات الدواجن."
+
+# Added from optima_poultry
+msgid "Backdated postings queue repost jobs; let the scheduler finish."
+msgstr "الإدخالات بتاريخ سابق تضيف مهام إعادة ترحيل إلى قائمة الانتظار، فاترك المجدول ينهيها."
+
+# Added from optima_poultry
+msgid "Backdating <i>within</i> the window is allowed on purpose. Farms miss days, and late data is far more useful than absent data."
+msgstr "الإدخال بتاريخ سابق <i>داخل</i> الفترة مسموح عن قصد، فالمزارع قد تفوّت أياماً، والبيانات المتأخرة أنفع كثيراً من غيابها."
+
+# Added from optima_poultry
+msgid "Backfill Days"
+msgstr "أيام البيانات السابقة"
+
+# Added from optima_poultry
+msgid "Bag Weight (kg)"
+msgstr "وزن الكيس (كجم)"
+
+# Added from optima_poultry
+msgid "Bag Wt (kg)"
+msgstr "وزن الكيس (كجم)"
+
+# Added from optima_poultry
+msgid "Bags"
+msgstr "الأكياس"
+
+# Added from optima_hr
+msgid "Bank Salary Register"
+msgstr "سجل الرواتب البنكية"
+
+# Added from optima_hr
+msgid "Bank Salary Slip Mapping"
+msgstr "تخطيط المرتبات البكنية"
+
+# Added from optima_hr
+msgid "Bank Style"
+msgstr "تنسيق حسب البنك"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Base & Variable"
+msgstr "القاعدة والمتغير"
+
+# Added from optima_poultry
+msgid "Batch {0} is not linked to a flock."
+msgstr "التشغيلة {0} غير مرتبطة بقطيع."
+
+# Added from optima_poultry
+msgid "Beak Dip"
+msgstr "غمس المنقار"
+
+# Added from optima_poultry
+msgid "Before an audit, or when something went wrong."
+msgstr "قبل التدقيق، أو عند حدوث مشكلة."
+
+# Added from optima_poultry
+msgid "Before committing a load to a buyer."
+msgstr "قبل الالتزام بحمولة لمشترٍ."
+
+# Added from optima_poultry
+msgid "Before placement"
+msgstr "قبل التسكين"
+
+# Added from optima_poultry
+msgid "Before promising a load to a buyer, check <b>Withdrawal Period Alert</b>."
+msgstr "قبل أن تعد مشترياً بحمولة، راجع <b>تنبيه فترة السحب</b>."
+
+# Added from optima_hr
+msgid "Beneficiary Narration"
+msgstr "صيغية المستفيد"
+
+# Added from optima_poultry
+msgid "Biosecurity Zone"
+msgstr "منطقة الأمن الحيوي"
+
+# Added from optima_poultry
+msgid "Bird Capacity"
+msgstr "سعة الطيور"
+
+# Added from optima_poultry
+msgid "Bird Count"
+msgstr "عدد الطيور"
+
+# Added from optima_poultry
+msgid "Bird Counts"
+msgstr "أعداد الطيور"
+
+# Added from optima_poultry
+msgid "Bird Item"
+msgstr "صنف الطيور"
+
+# Added from optima_poultry
+msgid "Bird Type"
+msgstr "نوع الطيور"
+
+# Added from optima_poultry
+msgid "Bird Weighing"
+msgstr "وزن الطيور"
+
+# Added from optima_poultry
+msgid "Bird batch {0}"
+msgstr "تشغيلة الطيور {0}"
+
+# Added from optima_poultry
+msgid "Birds"
+msgstr "الطيور"
+
+# Added from optima_poultry
+msgid "Birds Alive"
+msgstr "الطيور الحية"
+
+# Added from optima_poultry
+msgid "Birds Covered"
+msgstr "الطيور المشمولة"
+
+# Added from optima_poultry
+msgid "Birds Harvested"
+msgstr "الطيور المُخرَجة"
+
+# Added from optima_poultry
+msgid "Birds Lost"
+msgstr "الطيور المفقودة"
+
+# Added from optima_poultry
+msgid "Birds Lost (30 Days)"
+msgstr "الطيور المفقودة (30 يوماً)"
+
+# Added from optima_poultry
+msgid "Birds Lost Today"
+msgstr "الطيور النافقة اليوم"
+
+# Added from optima_poultry
+msgid "Birds Placed"
+msgstr "الطيور المسكّنة"
+
+# Added from optima_poultry
+msgid "Birds Slaughtered"
+msgstr "الطيور المذبوحة"
+
+# Added from optima_poultry
+msgid "Birds Treated"
+msgstr "الطيور المعالجة"
+
+# Added from optima_poultry
+msgid "Birds Weighed"
+msgstr "الطيور الموزونة"
+
+# Added from optima_poultry
+msgid "Birds alive at the start / end of the day. Closing = Opening − Died − Culls − Sold."
+msgstr "الطيور الحية في بداية اليوم / نهايته. الختامي = الافتتاحي − النافق − الفرز − المباع."
+
+# Added from optima_poultry
+msgid "Birds alive at the start of the day (read from the stock ledger)."
+msgstr "الطيور الحية في بداية اليوم (من سجل المخزون)."
+
+# Added from optima_poultry
+msgid "Birds alive now = Placed − Died − Culled − Sold."
+msgstr "الطيور الحية الآن = المسكّن − النافق − المفروز − المباع."
+
+# Added from optima_poultry
+msgid "Birds and eggs from this flock cannot be sold before this date"
+msgstr "لا يجوز بيع طيور وبيض هذا القطيع قبل هذا التاريخ"
+
+# Added from optima_poultry
+msgid "Birds in Stock"
+msgstr "الطيور في المخزون"
+
+# Added from optima_poultry
+msgid "Birds of flock {0}"
+msgstr "طيور القطيع {0}"
+
+# Added from optima_poultry
+msgid "Birds on Hand"
+msgstr "الطيور الموجودة"
+
+# Added from optima_poultry
+msgid "Birds placed in {0}"
+msgstr "تسكين الطيور في {0}"
+
+# Added from optima_poultry
+msgid "Birds still alive as % of placed. <b>= 100 − Mortality %</b>. Higher is better."
+msgstr "الطيور الحية كنسبة من المسكّن. <b>= 100 − النفوق %</b>. الأعلى أفضل."
+
+# Added from optima_poultry
+msgid "Birds that died. <b>Mortality % = (Died + Culled) ÷ Birds Placed × 100</b>."
+msgstr "الطيور النافقة. <b>النفوق % = (النافق + المفروز) ÷ الطيور المسكّنة × 100</b>."
+
+# Added from optima_poultry
+msgid "Birds, eggs and feed by item and location"
+msgstr "الطيور والبيض والعلف حسب الصنف والموقع"
+
+# Added from optima_poultry
+msgid "Birds, eggs and feed by item and location."
+msgstr "الطيور والبيض والعلف حسب الصنف والموقع."
+
+# Added from optima_poultry
+msgid "Birds, eggs and feed, item by item and shed by shed"
+msgstr "الطيور والبيض والعلف، صنفاً صنفاً وعنبراً عنبراً"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Birthday"
+msgstr "تاريخ الميلاد"
+
+# Added from optima_poultry
+msgid "Blames the breeder flock, not the machine"
+msgstr "يُرجع السبب إلى قطيع الأمهات لا إلى الماكينة"
+
+# Added from optima_poultry
+msgid "Body Weight (g)"
+msgstr "وزن الجسم (جم)"
+
+# Added from optima_poultry
+msgid "Body Weight vs Standard"
+msgstr "الوزن مقابل المعيار"
+
+# Added from optima_poultry
+msgid "Body Weight, % of Standard"
+msgstr "وزن الجسم، % من المعيار"
+
+# Added from optima_poultry
+msgid "Body Wt (g)"
+msgstr "الوزن (جم)"
+
+# Added from optima_poultry
+msgid "Body Wt g"
+msgstr "الوزن جم"
+
+# Added from optima_poultry
+msgid "Body weight {0} g is {1}% off the standard {2} g for day {3}."
+msgstr "الوزن {0} جم يبتعد {1}% عن المعيار {2} جم لليوم {3}."
+
+# Added from optima_poultry
+msgid "Body weight {0} g is {1}% off the standard {2} g."
+msgstr "الوزن {0} جم يبتعد {1}% عن المعيار {2} جم."
+
+# Added from optima_poultry
+msgid "Boxes"
+msgstr "الصناديق"
+
+# Added from optima_poultry
+msgid "Boxes, transit temperature, in-ovo vaccination"
+msgstr "الصناديق، وحرارة النقل، والتحصين داخل البيضة"
+
+# Added from optima_poultry
+msgid "Break out the residue and it tells you what went wrong"
+msgstr "افحص البيض غير الفاقس لتعرف سبب المشكلة"
+
+# Added from optima_poultry
+msgid "Breakout Analysis"
+msgstr "تحليل البيض غير الفاقس"
+
+# Added from optima_poultry
+msgid "Breakout readings"
+msgstr "قراءات تحليل البيض غير الفاقس"
+
+# Added from optima_poultry
+msgid "Breed"
+msgstr "السلالة"
+
+# Added from optima_poultry
+msgid "Breed Name"
+msgstr "اسم السلالة"
+
+# Added from optima_poultry
+msgid "Breed Standard"
+msgstr "معيار السلالة"
+
+# Added from optima_poultry
+msgid "Breed Standard Detail"
+msgstr "تفاصيل معيار السلالة"
+
+# Added from optima_poultry
+msgid "Breeder"
+msgstr "أمهات"
+
+# Added from optima_poultry
+msgid "Breeder Age"
+msgstr "عمر الأمهات"
+
+# Added from optima_poultry
+msgid "Breeder Age (weeks)"
+msgstr "عمر الأمهات (أسابيع)"
+
+# Added from optima_poultry
+msgid "Breeder Age (wk)"
+msgstr "عمر الأمهات (أسبوع)"
+
+# Added from optima_poultry
+msgid "Breeder Dashboard"
+msgstr "لوحة الأمهات"
+
+# Added from optima_poultry
+msgid "Breeder Farm / Supplier"
+msgstr "مزرعة الأمهات / المورد"
+
+# Added from optima_poultry
+msgid "Breeder Flock"
+msgstr "قطيع الأمهات"
+
+# Added from optima_poultry
+msgid "Breeder Hatching Egg"
+msgstr "بيض تفقيس أمهات"
+
+# Added from optima_poultry
+msgid "Breeder age at hatch - explains otherwise unexplained chick quality"
+msgstr "عمر الأمهات عند الفقس، ويفسر جودة الكتاكيت حين لا يوجد سبب آخر"
+
+# Added from optima_poultry
+msgid "Breeder age {0} weeks"
+msgstr "عمر الأمهات {0} أسبوعاً"
+
+# Added from optima_poultry
+msgid "Breeder company management guide and revision"
+msgstr "دليل إدارة الشركة المنتجة للسلالة ورقم إصداره"
+
+# Added from optima_poultry
+msgid "Breeder flock fertility"
+msgstr "خصوبة قطيع الأمهات"
+
+# Added from optima_poultry
+msgid "Breeder flocks: alert when the males' cumulative mortality (deaths and culls, % of males housed) is above this. 0 switches the check off."
+msgstr "قطعان الأمهات: تنبيه عندما يزيد النفوق التراكمي للذكور (النافق والمستبعد، % من الذكور المسكّنة) عن هذه النسبة. القيمة 0 توقف هذا الفحص."
+
+# Added from optima_poultry
+msgid "Breeder flocks: males' deaths and culls to date ÷ males housed × 100. Low male numbers cost fertility."
+msgstr "قطعان الأمهات: النافق والمستبعد من الذكور حتى اليوم ÷ الذكور المسكّنة × 100. قلة الذكور تُضعف الخصوبة."
+
+# Added from optima_poultry
+msgid "Breeder or layer flock the hatching eggs came from"
+msgstr "قطيع الأمهات أو البياض الذي جاء منه بيض التفقيس"
+
+# Added from optima_poultry
+msgid "Breeder workbook, Standards sheet: midpoint of the upper and lower limits"
+msgstr "ملف إكسل الأمهات، شيت المعايير: منتصف الحدين الأعلى والأدنى"
+
+# Added from optima_poultry
+msgid "Breeders: HD % is eggs ÷ females alive"
+msgstr "الأمهات: نسبة الإنتاج (HD%) = البيض ÷ الإناث الحية"
+
+# Added from optima_poultry
+msgid "Breeders: average weight of the males weighed today."
+msgstr "الأمهات: متوسط وزن الذكور الموزونة اليوم."
+
+# Added from optima_poultry
+msgid "Breeders: leave empty for a flock without males."
+msgstr "الأمهات: اتركه فارغاً للقطيع الذي ليس فيه ذكور."
+
+# Added from optima_poultry
+msgid "Broiler"
+msgstr "لاحم"
+
+# Added from optima_poultry
+msgid "Broiler Batch Summary"
+msgstr "ملخص دفعات اللاحم"
+
+# Added from optima_poultry
+msgid "Broiler Dashboard"
+msgstr "لوحة اللاحم"
+
+# Added from optima_poultry
+msgid "Broiler Finisher"
+msgstr "علف لاحم ناهي"
+
+# Added from optima_poultry
+msgid "Broiler Flock"
+msgstr "قطيع اللاحم"
+
+# Added from optima_poultry
+msgid "Broiler Hatching Egg"
+msgstr "بيض تفقيس لاحم"
+
+# Added from optima_poultry
+msgid "Broiler Pre-Starter"
+msgstr "علف لاحم ما قبل البادي"
+
+# Added from optima_poultry
+msgid "Broiler Standard Schedule"
+msgstr "جدول تحصين اللاحم المعتاد"
+
+# Added from optima_poultry
+msgid "Broiler Starter"
+msgstr "علف لاحم بادي"
+
+# Added from optima_poultry
+msgid "Broiler, layer and breeder chicks"
+msgstr "كتاكيت اللاحم والبياض والأمهات"
+
+# Added from optima_poultry
+msgid "Broilers: the weighbridge total for the lifted batch."
+msgstr "اللاحم: إجمالي الميزان للدفعة المحمّلة."
+
+# Added from optima_poultry
+msgid "Broken Out"
+msgstr "المفحوص"
+
+# Added from optima_zatca
+msgid "Building no"
+msgstr "رقم المبنى"
+
+# Added from optima_zatca
+msgid "Building no must be 4 digits"
+msgstr "يجب أن يتكون رقم المبنى من 4 أرقام"
+
+# Added from optima_poultry
+msgid "By reason, category, age band, shed, farm or flock."
+msgstr "حسب السبب أو الفئة أو الفئة العمرية أو العنبر أو المزرعة أو القطيع."
+
+# Added from optima_zatca
+msgid "CR name"
+msgstr "اسم السجل التجاري"
+
+# Added from optima_zatca
+msgid "CR name is required"
+msgstr "اسم السجل التجاري مطلوب"
+
+# Added from optima_zatca
+msgid "CRN"
+msgstr "رقم السجل التجاري"
+
+# Added from optima_zatca
+msgid "CRN must be 10 digits"
+msgstr "يجب أن يتكون رقم السجل التجاري من 10 أرقام"
+
+# Added from optima_poultry
+msgid "CV %"
+msgstr "معامل الاختلاف (CV%)"
+
+# Added from optima_poultry
+msgid "Cage"
+msgstr "أقفاص"
+
+# Added from optima_poultry
+msgid "Caked"
+msgstr "متكتلة"
+
+# Added from optima_poultry
+msgid "Cancel"
+msgstr "إلغاء"
+
+# Added from optima_poultry
+msgctxt "Button in list view actions menu"
+msgid "Cancel"
+msgstr "إلغاء"
+
+# Added from optima_poultry
+msgid "Cancel Reason Excluded DocType"
+msgstr "نوع مستند مستثنى من سبب الإلغاء"
+
+# Added from optima_poultry
+msgid "Cancel Reason Settings"
+msgstr "إعدادات سبب الإلغاء"
+
+# Added from optima_poultry
+msgid "Cancel {0} selected documents"
+msgstr "إلغاء {0} من المستندات المحددة"
+
+# Added from optima_poultry
+msgid "Cancel {0} {1}"
+msgstr "إلغاء {0} {1}"
+
+# Added from optima_poultry
+msgid "Cancellation Reason"
+msgstr "سبب الإلغاء"
+
+# Added from optima_poultry
+msgid "Cancellation Reason Required"
+msgstr "سبب الإلغاء مطلوب"
+
+# Added from optima_poultry
+msgid "Cancellation reason: {0}"
+msgstr "سبب الإلغاء: {0}"
+
+# Added from optima_poultry
+msgid "Cancelled."
+msgstr "ملغاة."
+
+# Added from optima_poultry
+msgid "Candled"
+msgstr "تم الفحص الضوئي"
+
+# Added from optima_poultry
+msgid "Candling Due"
+msgstr "موعد الفحص الضوئي"
+
+# Added from optima_poultry
+msgid "Candling Entry"
+msgstr "قيد الفحص الضوئي"
+
+# Added from optima_poultry
+msgid "Candling Result"
+msgstr "نتيجة الفحص الضوئي"
+
+# Added from optima_poultry
+msgid "Cannibalism"
+msgstr "الافتراس"
+
+# Added from optima_poultry
+msgid "Capacity"
+msgstr "السعة"
+
+# Added from optima_poultry
+msgid "Capacity (birds)"
+msgstr "السعة (طيور)"
+
+# Added from optima_poultry
+msgid "Capacity (eggs)"
+msgstr "السعة (بيض)"
+
+# Added from optima_poultry
+msgid "Catch-up"
+msgstr "استكمال متأخر"
+
+# Added from optima_poultry
+msgid "Catching up after a farm visit; days across, flocks down."
+msgstr "للاستكمال بعد زيارة المزرعة، الأيام أفقياً والقطعان رأسياً."
+
+# Added from optima_poultry
+msgid "Check <b>Overdue Vaccinations</b> at the bottom of the Control Tower."
+msgstr "راجع <b>التحصينات المتأخرة</b> أسفل برج المراقبة."
+
+# Added from optima_poultry
+msgid "Checking HDP against standard, and persistency after peak."
+msgstr "لمقارنة نسبة الإنتاج (HD%) بالمعيار، واستمرارية الإنتاج بعد الذروة."
+
+# Added from optima_poultry
+msgid "Chick : Egg Weight %"
+msgstr "نسبة وزن الكتكوت إلى البيضة %"
+
+# Added from optima_poultry
+msgid "Chick : Egg Weight % = Avg Chick Weight ÷ Avg Fresh Egg Weight × 100. Good hatch = 67–70%."
+msgstr "نسبة وزن الكتكوت إلى البيضة % = متوسط وزن الكتكوت ÷ متوسط وزن البيضة الطازجة × 100. الفقس الجيد = 67–70%."
+
+# Added from optima_poultry
+msgid "Chick Dispatch"
+msgstr "إرسال الكتاكيت"
+
+# Added from optima_poultry
+msgid "Chick Dispatch {0} is not submitted."
+msgstr "إرسال الكتاكيت {0} غير معتمد."
+
+# Added from optima_poultry
+msgid "Chick Dispatch {0} was not sent to farm {1}."
+msgstr "إرسال الكتاكيت {0} لم يُرسل إلى المزرعة {1}."
+
+# Added from optima_poultry
+msgid "Chick Item"
+msgstr "صنف الكتاكيت"
+
+# Added from optima_poultry
+msgid "Chick Mash"
+msgstr "علف كتاكيت ناعم"
+
+# Added from optima_poultry
+msgid "Chick Mortality (First Week)"
+msgstr "نفوق الكتاكيت (الأسبوع الأول)"
+
+# Added from optima_poultry
+msgid "Chick Quality"
+msgstr "جودة الكتاكيت"
+
+# Added from optima_poultry
+msgid "Chick Type"
+msgstr "نوع الكتاكيت"
+
+# Added from optima_poultry
+msgid "Chicks Dispatched"
+msgstr "الكتاكيت المرسلة"
+
+# Added from optima_poultry
+msgid "Chicks Dispatched Today"
+msgstr "الكتاكيت المرسلة اليوم"
+
+# Added from optima_poultry
+msgid "Chicks Hatched"
+msgstr "الكتاكيت الفاقسة"
+
+# Added from optima_poultry
+msgid "Chicks Hatched (30 Days)"
+msgstr "الكتاكيت الفاقسة (30 يوماً)"
+
+# Added from optima_poultry
+msgid "Chicks Hatched Today"
+msgstr "الكتاكيت المفقوسة اليوم"
+
+# Added from optima_poultry
+msgid "Chicks Placed"
+msgstr "الكتاكيت المسكّنة"
+
+# Added from optima_poultry
+msgid "Chicks per Box"
+msgstr "الكتاكيت في الصندوق"
+
+# Added from optima_poultry
+msgid "Chicks to {0}"
+msgstr "كتاكيت إلى {0}"
+
+# Added from optima_poultry
+msgid "Chicks ÷ eggs set. The commercial number."
+msgstr "الكتاكيت ÷ البيض المحمّل. وهو الرقم التجاري."
+
+# Added from optima_poultry
+msgid "Chicks ÷ fertile eggs. This one is about the machine and the handling."
+msgstr "الكتاكيت ÷ البيض المخصب. وهذا يخص الماكينة والتداول."
+
+# Added from optima_poultry
+msgid "Choose a flock type."
+msgstr "اختر نوع القطيع."
+
+# Added from optima_poultry
+msgid "Choose the hatching egg grade and the grade of the other eggs."
+msgstr "اختر درجة بيض التفقيس ودرجة باقي البيض."
+
+# Added from optima_zatca
+msgid "City is required"
+msgstr "المدينة مطلوبة"
+
+# Added from optima_poultry
+msgid "Classification"
+msgstr "التصنيف"
+
+# Added from optima_poultry
+msgid "Classified {0} eggs but only {1} were broken out."
+msgstr "تم تصنيف {0} بيضة، لكن المفحوص {1} فقط."
+
+# Added from optima_poultry
+msgid "Cleaning"
+msgstr "تنظيف"
+
+# Added from optima_poultry
+msgid "Clear (infertile)"
+msgstr "رائق (غير مخصب)"
+
+# Added from optima_zatca
+msgid "Clearance Or Reporting"
+msgstr "الاعتماد او المشاركة"
+
+# Added from optima_poultry
+msgid "Clears"
+msgstr "البيض الرائق"
+
+# Added from optima_poultry
+msgid "Clears On"
+msgstr "ينتهي في"
+
+# Added from optima_poultry
+msgid "Client UUID"
+msgstr "معرّف الجهاز للمستند (UUID)"
+
+# Added from optima_poultry
+msgid "Clinical Signs"
+msgstr "الأعراض الإكلينيكية"
+
+# Added from optima_poultry
+msgid "Close Flock"
+msgstr "إغلاق القطيع"
+
+# Added from optima_poultry
+msgid "Close Flock at Last Recorded Date"
+msgstr "إغلاق القطيع في آخر تاريخ مسجّل"
+
+# Added from optima_poultry
+msgid "Close Flock {0}"
+msgstr "إغلاق القطيع {0}"
+
+# Added from optima_poultry
+msgid "Closed"
+msgstr "مغلق"
+
+# Added from optima_poultry
+msgid "Closed Cycles Between Dates"
+msgstr "الدورات المغلقة بين تاريخين"
+
+# Added from optima_poultry
+msgid "Closed batches"
+msgstr "الدفعات المغلقة"
+
+# Added from optima_poultry
+msgid "Closed {0}, {1} birds out"
+msgstr "أُغلق في {0}، وخرج منه {1} طائراً"
+
+# Added from optima_poultry
+msgid "Closing = Opening − Mortality − Culls"
+msgstr "الختامي = الافتتاحي − النفوق − الفرز"
+
+# Added from optima_poultry
+msgid "Closing Qty"
+msgstr "الكمية الختامية"
+
+# Added from optima_poultry
+msgid "Closing flock..."
+msgstr "جارٍ إغلاق القطيع..."
+
+# Added from optima_poultry
+msgid "Closure"
+msgstr "الإغلاق"
+
+# Added from optima_poultry
+msgid "Closure Date"
+msgstr "تاريخ الإغلاق"
+
+# Added from optima_poultry
+msgid "Coccidiosis"
+msgstr "الكوكسيديا"
+
+# Added from optima_poultry
+msgid "Colibacillosis"
+msgstr "الإشريكية القولونية (كوليباسيلوزس)"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Collected"
+msgstr "محصل"
+
+# Added from optima_poultry
+msgid "Combi"
+msgstr "مدمجة"
+
+# Added from optima_poultry
+msgid "Coming in the next 7 days"
+msgstr "خلال الأيام السبعة القادمة"
+
+# Added from optima_poultry
+msgid "Commercial"
+msgstr "تجاري"
+
+# Added from optima_zatca
+msgid "Commercial Register"
+msgstr "رقم السجل التجاري"
+
+# Added from optima_zatca
+msgid "Commercial register"
+msgstr "السجل التجاري"
+
+# Added from optima_zatca
+msgid "Commercial register {0} already has a setting in the {1} environment: {2}"
+msgstr "للسجل التجاري {0} إعداد مسبق في بيئة {1}: {2}"
+
+# Added from optima_zatca
+msgid "Commercial register {0} belongs to another company"
+msgstr "السجل التجاري {0} تابع لشركة أخرى"
+
+# Added from optima_zatca
+msgid "Commercial register {0} is already connected to ZATCA in the {1} environment"
+msgstr "السجل التجاري {0} مرتبط مسبقًا بهيئة الزكاة والضريبة والجمارك في بيئة {1}"
+
+# Added from optima_zatca
+msgid "Commercial registers"
+msgstr "السجلات التجارية"
+
+# Added from optima_zatca
+msgid "Commercial registration number"
+msgstr "رقم السجل التجاري"
+
+# Added from optima_zatca
+msgid "Company Name In Arabic"
+msgstr "اسم الشركه باللغه العربيه"
+
+# Added from optima_zatca
+msgid "Company name (Arabic)"
+msgstr "اسم الشركة (بالعربية)"
+
+# Added from optima_zatca
+msgid "Company name in Arabic is required"
+msgstr "اسم الشركة بالعربية مطلوب"
+
+# Added from optima_poultry
+msgid "Compliance"
+msgstr "الالتزام"
+
+# Added from optima_zatca
+msgid "Compliance certificate refused"
+msgstr "رُفض طلب شهادة الامتثال"
+
+# Added from optima_poultry
+msgid "Configuration"
+msgstr "التهيئة"
+
+# Added from optima_poultry
+msgid "Confirm Cancellation"
+msgstr "تأكيد الإلغاء"
+
+# Added from optima_poultry
+msgid "Conflict"
+msgstr "تعارض"
+
+# Added from optima_zatca
+msgid "Connect"
+msgstr "ربط"
+
+# Added from optima_poultry
+msgid "Connect once to load the board."
+msgstr "اتصل بالإنترنت مرة واحدة لتحميل اللوحة."
+
+# Added from optima_poultry
+msgid "Connect to the internet once to load your sheds."
+msgstr "اتصل بالإنترنت مرة واحدة لتحميل عنابرك."
+
+# Added from optima_zatca
+msgid "Connect to {0}"
+msgstr "الربط في {0}"
+
+# Added from optima_zatca
+msgid "Connect your company to ZATCA"
+msgstr "اربط شركتك بهيئة الزكاة والضريبة والجمارك"
+
+# Added from optima_zatca
+msgid "Connected"
+msgstr "مرتبط"
+
+# Added from optima_zatca
+msgid "Connected registers stay connected while you retry the others."
+msgstr "تبقى السجلات المرتبطة مرتبطة أثناء إعادة محاولة البقية."
+
+# Added from optima_zatca
+msgid "Connecting 1 commercial register"
+msgstr "جارٍ ربط سجل تجاري واحد"
+
+# Added from optima_zatca
+msgid "Connecting {0} commercial registers"
+msgstr "جارٍ ربط {0} سجلات تجارية"
+
+# Added from optima_poultry
+msgid "Contam %"
+msgstr "التلوث %"
+
+# Added from optima_poultry
+msgid "Contaminated % of eggs opened. → hygiene and fumigation."
+msgstr "نسبة البيض الملوث من المفحوص. ← النظافة والتبخير."
+
+# Added from optima_poultry
+msgid "Contaminated / Exploders"
+msgstr "ملوث / منفجر"
+
+# Added from optima_poultry
+msgid "Contaminated / Rots"
+msgstr "ملوث / متعفن"
+
+# Added from optima_poultry
+msgid "Contamination %"
+msgstr "نسبة التلوث %"
+
+# Added from optima_poultry
+msgid "Contamination / hygiene"
+msgstr "التلوث / النظافة"
+
+# Added from optima_poultry
+msgid "Contract Farm"
+msgstr "مزرعة تعاقدية"
+
+# Added from optima_poultry
+msgid "Control Tower"
+msgstr "برج المراقبة"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Core"
+msgstr "جوهر"
+
+# Added from optima_poultry
+msgid "Cost & Profitability"
+msgstr "التكلفة والربحية"
+
+# Added from optima_poultry
+msgid "Cost / Bird"
+msgstr "التكلفة / طائر"
+
+# Added from optima_poultry
+msgid "Cost / kg"
+msgstr "التكلفة / كجم"
+
+# Added from optima_poultry
+msgid "Cost / kg Live"
+msgstr "التكلفة / كجم حي"
+
+# Added from optima_poultry
+msgid "Cost by flock"
+msgstr "التكلفة حسب القطيع"
+
+# Added from optima_poultry
+msgid "Cost per Bird"
+msgstr "تكلفة الطائر"
+
+# Added from optima_poultry
+msgid "Cost per Bird = Total Cost ÷ Birds Alive"
+msgstr "تكلفة الطائر = إجمالي التكلفة ÷ الطيور الحية"
+
+# Added from optima_poultry
+msgid "Cost per Bird = Total Cost ÷ Birds Placed"
+msgstr "تكلفة الطائر = إجمالي التكلفة ÷ الطيور المسكّنة"
+
+# Added from optima_poultry
+msgid "Cost per bird and per kilogram, by flock"
+msgstr "تكلفة الطائر والكيلوجرام حسب القطيع"
+
+# Added from optima_poultry
+msgid "Cost per bird and per kilogram, closed-batch margin"
+msgstr "تكلفة الطائر والكيلوجرام، وهامش الدفعات المغلقة"
+
+# Added from optima_poultry
+msgid "Cost per bird and per kilogram, closed-batch margin."
+msgstr "تكلفة الطائر والكيلوجرام، وهامش الدفعات المغلقة."
+
+# Added from optima_poultry
+msgid "Cost per kg Live"
+msgstr "تكلفة الكيلوجرام الحي"
+
+# Added from optima_poultry
+msgid "Cost per kg Live = Total Cost ÷ Total Live Weight Sold kg"
+msgstr "تكلفة الكيلوجرام الحي = إجمالي التكلفة ÷ إجمالي الوزن الحي المباع بالكيلوجرام"
+
+# Added from optima_poultry
+msgid "Cost per kg Live = Total Cost ÷ Total Live Weight kg"
+msgstr "تكلفة الكيلوجرام الحي = إجمالي التكلفة ÷ إجمالي الوزن الحي بالكيلوجرام"
+
+# Added from optima_poultry
+msgid "Costing Method"
+msgstr "طريقة احتساب التكلفة"
+
+# Added from optima_poultry
+msgid "Costing and Stock"
+msgstr "التكلفة والمخزون"
+
+# Added from optima_poultry
+msgid "Could not approve."
+msgstr "تعذّر الاعتماد."
+
+# Added from optima_poultry
+msgid "Could not return."
+msgstr "تعذّرت الإعادة."
+
+# Added from optima_poultry
+msgid "Could not save. Try again."
+msgstr "تعذّر الحفظ. حاول مرة أخرى."
+
+# Added from optima_zatca
+msgid "Could not start"
+msgstr "تعذّر البدء"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Couldn't guess builder"
+msgstr "لا يمكن تخمين باني"
+
+# Added from optima_poultry
+msgid "Counts as Culling"
+msgstr "يُحسب فرزاً"
+
+# Added from optima_poultry
+msgid "Coverage"
+msgstr "التغطية"
+
+# Added from optima_poultry
+msgid "Cracked / Hairline"
+msgstr "مكسور / شعري"
+
+# Added from optima_poultry
+msgid "Create the <b>Flock</b> — name, farm, shed, type, breed, strain, placement date, bird item and the number placed. Save, then press the <b>Place Flock</b> button at the top right of the form."
+msgstr "أنشئ <b>القطيع</b>: الاسم، والمزرعة، والعنبر، والنوع، والسلالة، والخط، وتاريخ التسكين، وصنف الطيور، والعدد المسكّن. احفظ ثم اضغط زر <b>تسكين القطيع</b> أعلى النموذج."
+
+# Added from optima_poultry
+msgid "Created automatically from the shed code"
+msgstr "يُنشأ تلقائياً من رمز العنبر"
+
+# Added from optima_poultry
+msgid "Cripples"
+msgstr "المعاقة"
+
+# Added from optima_poultry
+msgid "Cripples / Culls"
+msgstr "المعاقة / المفروزة"
+
+# Added from optima_poultry
+msgid "Culled birds"
+msgstr "الطيور المفروزة"
+
+# Added from optima_poultry
+msgid "Culling"
+msgstr "الفرز"
+
+# Added from optima_poultry
+msgid "Culls"
+msgstr "الفرز"
+
+# Added from optima_poultry
+msgid "Culls Before First Entry"
+msgstr "الفرز قبل أول يومية"
+
+# Added from optima_poultry
+msgid "Cum Chicks/Hen"
+msgstr "الكتاكيت التراكمية/دجاجة"
+
+# Added from optima_poultry
+msgid "Cum Feed (g)"
+msgstr "العلف التراكمي (جم)"
+
+# Added from optima_poultry
+msgid "Cum Feed kg"
+msgstr "العلف التراكمي كجم"
+
+# Added from optima_poultry
+msgid "Cum Hatching Eggs/Hen"
+msgstr "بيض التفقيس التراكمي/دجاجة"
+
+# Added from optima_poultry
+msgid "Cum Mort %"
+msgstr "النفوق التراكمي %"
+
+# Added from optima_poultry
+msgid "Cumulative Culls"
+msgstr "الفرز التراكمي"
+
+# Added from optima_poultry
+msgid "Cumulative Eggs"
+msgstr "البيض التراكمي"
+
+# Added from optima_poultry
+msgid "Cumulative Feed (kg)"
+msgstr "العلف التراكمي (كجم)"
+
+# Added from optima_poultry
+msgid "Cumulative Mortality"
+msgstr "النفوق التراكمي"
+
+# Added from optima_poultry
+msgid "Cumulative Mortality %"
+msgstr "النفوق التراكمي %"
+
+# Added from optima_poultry
+msgid "Cumulative Mortality % (Females and Males)"
+msgstr "النفوق التراكمي % (الإناث والذكور)"
+
+# Added from optima_poultry
+msgid "Cumulative Mortality % = All Losses To Date ÷ Birds Placed × 100. Breeder flocks: females only (per hen housed), as in breeder standards."
+msgstr "النفوق التراكمي % = كل الفاقد حتى تاريخه ÷ الطيور المسكّنة × 100. قطعان الأمهات: الإناث فقط (للدجاجة المسكّنة) كما في معايير الأمهات."
+
+# Added from optima_poultry
+msgid "Cumulative Mortality Alert Factor"
+msgstr "معامل تنبيه النفوق التراكمي"
+
+# Added from optima_poultry
+msgid "Cumulative Mortality vs Standard"
+msgstr "النفوق التراكمي مقابل المعيار"
+
+# Added from optima_poultry
+msgid "Cumulative Sold"
+msgstr "المباع التراكمي"
+
+# Added from optima_poultry
+msgid "Cumulative mortality"
+msgstr "النفوق التراكمي"
+
+# Added from optima_poultry
+msgid "Cumulative mortality {0}% is above {1}x the standard {2}%."
+msgstr "النفوق التراكمي {0}% أعلى من {1} ضعف المعيار {2}%."
+
+# Added from optima_poultry
+msgid "Cumulative mortality {0}% is more than {1}x the standard {2}% for day {3}."
+msgstr "النفوق التراكمي {0}% أكثر من {1} ضعف المعيار {2}% لليوم {3}."
+
+# Added from optima_poultry
+msgid "Current Flock"
+msgstr "القطيع الحالي"
+
+# Added from optima_poultry
+msgid "Cuts Delivered"
+msgstr "القطعيات المسلّمة"
+
+# Added from optima_poultry
+msgid "Cycles Run"
+msgstr "الدورات المنفذة"
+
+# Added from optima_poultry
+msgid "DOA %"
+msgstr "النافق عند الوصول (DOA%)"
+
+# Added from optima_poultry
+msgid "DOA % = Dead On Arrival ÷ Chicks Dispatched × 100"
+msgstr "النافق عند الوصول (DOA%) = النافق عند الوصول ÷ الكتاكيت المرسلة × 100"
+
+# Added from optima_poultry
+msgid "Daily Dashboard"
+msgstr "اللوحة اليومية"
+
+# Added from optima_poultry
+msgid "Daily Egg Collection"
+msgstr "جمع البيض اليومي"
+
+# Added from optima_poultry
+msgid "Daily Entries Approved By"
+msgstr "اعتماد اليوميات قبل الساعة"
+
+# Added from optima_poultry
+msgid "Daily Entries Created"
+msgstr "اليوميات المُنشأة"
+
+# Added from optima_poultry
+msgid "Daily Entry Board"
+msgstr "لوحة الإدخال اليومي"
+
+# Added from optima_poultry
+msgid "Daily Feed (kg)"
+msgstr "العلف اليومي (كجم)"
+
+# Added from optima_poultry
+msgid "Daily Feed Consumption (kg)"
+msgstr "استهلاك العلف اليومي (كجم)"
+
+# Added from optima_poultry
+msgid "Daily Feed per Bird (g)"
+msgstr "العلف اليومي للطائر (جم)"
+
+# Added from optima_poultry
+msgid "Daily Flock Entry"
+msgstr "يومية القطيع"
+
+# Added from optima_poultry
+msgid "Daily Mortality Trend"
+msgstr "اتجاه النفوق اليومي"
+
+# Added from optima_poultry
+msgid "Daily Screens"
+msgstr "الشاشات اليومية"
+
+# Added from optima_poultry
+msgid "Daily Summary"
+msgstr "الملخص اليومي"
+
+# Added from optima_poultry
+msgid "Daily entries are approved by this time. Before it, while today has no approved entry, the daily dashboard shows the last complete day instead of an empty today."
+msgstr "تُعتمد اليوميات قبل هذه الساعة. وقبلها، ما دام اليوم بلا يومية معتمدة، تعرض اللوحة اليومية آخر يوم مكتمل بدلاً من يوم فارغ."
+
+# Added from optima_poultry
+msgid "Daily entries up to this date were imported from a workbook, without stock movements."
+msgstr "اليوميات حتى هذا التاريخ مستوردة من ملف إكسل، بدون حركات مخزنية."
+
+# Added from optima_poultry
+msgid "Daily shed entry that works without internet"
+msgstr "يومية العنبر، وتعمل بدون إنترنت"
+
+# Added from optima_poultry
+msgid "Damp"
+msgstr "رطبة"
+
+# Added from optima_poultry
+msgid "Data Entry"
+msgstr "إدخال البيانات"
+
+# Added from optima_poultry
+msgid "Data Quality Notes"
+msgstr "ملاحظات جودة البيانات"
+
+# Added from optima_poultry
+msgid "Data Tier"
+msgstr "مستوى البيانات"
+
+# Added from optima_poultry
+msgid "Date is before the flock was placed on {0}."
+msgstr "التاريخ قبل تسكين القطيع في {0}."
+
+# Added from optima_poultry
+msgid "Date is in the future."
+msgstr "التاريخ في المستقبل."
+
+# Added from optima_poultry
+msgid "Day"
+msgstr "اليوم"
+
+# Added from optima_poultry
+msgid "Day 0. Records breeder age, which explains hatchability"
+msgstr "اليوم 0. يسجل عمر الأمهات الذي يفسر نسبة الفقس"
+
+# Added from optima_poultry
+msgid "Day 18. Gives fertility %"
+msgstr "اليوم 18. يعطي نسبة الخصوبة %"
+
+# Added from optima_poultry
+msgid "Day 21. Hatchability of set and of fertile"
+msgstr "اليوم 21. نسبة الفقس من المحمّل ومن المخصب"
+
+# Added from optima_poultry
+msgid "Day approved"
+msgstr "اعتُمدت"
+
+# Added from optima_poultry
+msgid "Day before"
+msgstr "قبل أمس"
+
+# Added from optima_poultry
+msgid "Day sent"
+msgstr "أُرسلت"
+
+# Added from optima_poultry
+msgid "Day {0}"
+msgstr "عمر {0} يوم"
+
+# Added from optima_poultry
+msgid "Days"
+msgstr "الأيام"
+
+# Added from optima_poultry
+msgid "Days Missing"
+msgstr "الأيام الناقصة"
+
+# Added from optima_poultry
+msgid "Days across, flocks down. Fill the gaps"
+msgstr "الأيام أفقياً والقطعان رأسياً. املأ الفراغات"
+
+# Added from optima_poultry
+msgid "Days in Store"
+msgstr "أيام التخزين"
+
+# Added from optima_poultry
+msgid "Days in the egg store. Hatchability falls ~1% per day beyond 7 days."
+msgstr "عدد الأيام في مخزن البيض. تنخفض نسبة الفقس حوالي 1% عن كل يوم بعد 7 أيام."
+
+# Added from optima_poultry
+msgid "Days since placement. Placement day = day 1."
+msgstr "الأيام منذ التسكين. يوم التسكين = اليوم 1."
+
+# Added from optima_poultry
+msgid "Days since the chicks were placed in the shed. Placement day = day 1."
+msgstr "الأيام منذ تسكين الكتاكيت في العنبر. يوم التسكين = اليوم 1."
+
+# Added from optima_poultry
+msgid "Days to Go"
+msgstr "الأيام المتبقية"
+
+# Added from optima_poultry
+msgid "Dead Germ"
+msgstr "جنين نافق"
+
+# Added from optima_poultry
+msgid "Dead birds"
+msgstr "الطيور النافقة"
+
+# Added from optima_poultry
+msgid "Dead in Shell"
+msgstr "نافق داخل القشرة"
+
+# Added from optima_poultry
+msgid "Dead on Arrival"
+msgstr "نافق عند الوصول"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Dear {0},"
+msgstr "عزيزي {0} ،"
+
+# Added from optima_poultry
+msgid "Deaths Before First Entry"
+msgstr "النفوق قبل أول يومية"
+
+# Added from optima_poultry
+msgid "Deaths exceed birds alive"
+msgstr "النفوق أكبر من الطيور الحية"
+
+# Added from optima_poultry
+msgid "Deep Litter"
+msgstr "فرشة عميقة"
+
+# Added from optima_poultry
+msgid "Default Bag Weight (kg)"
+msgstr "وزن الكيس الافتراضي (كجم)"
+
+# Added from optima_poultry
+msgid "Default Company"
+msgstr "الشركة الافتراضية"
+
+# Added from optima_poultry
+msgid "Default Egg Warehouse"
+msgstr "مستودع البيض الافتراضي"
+
+# Added from optima_poultry
+msgid "Delay (days)"
+msgstr "التأخير (أيام)"
+
+# Added from optima_poultry
+msgid "Delivery to Customer"
+msgstr "التسليم للعميل"
+
+# Added from optima_poultry
+msgid "Demo Scenario"
+msgstr "سيناريو العرض"
+
+# Added from optima_poultry
+msgid "Demo scenario file not found: {0}"
+msgstr "ملف سيناريو العرض غير موجود: {0}"
+
+# Added from optima_poultry
+msgid "Demo scenario is missing: {0}"
+msgstr "سيناريو العرض ينقصه: {0}"
+
+# Added from optima_poultry
+msgid "Depleted On"
+msgstr "تاريخ الإخراج"
+
+# Added from optima_poultry
+msgid "Depleted after the last week of its breeder workbook ({0})."
+msgstr "أُخرج القطيع بعد آخر أسبوع في ملف الأمهات ({0})."
+
+# Added from optima_poultry
+msgid "Depleting"
+msgstr "قيد الإخراج"
+
+# Added from optima_poultry
+msgid "Derived Dates"
+msgstr "التواريخ المحسوبة"
+
+# Added from optima_poultry
+msgid "Derived, never entered"
+msgstr "محسوب ولا يُدخل يدوياً"
+
+# Added from optima_poultry
+msgid "Destination"
+msgstr "الوجهة"
+
+# Added from optima_poultry
+msgid "Deviation"
+msgstr "انحراف"
+
+# Added from optima_poultry
+msgid "Differs from the workbook summary because of a data correction – see the notes"
+msgstr "يختلف عن ملخص الملف بسبب تصحيح بيانات – انظر الملاحظات"
+
+# Added from optima_poultry
+msgid "Diluent"
+msgstr "المذيب"
+
+# Added from optima_poultry
+msgid "Dirty / Stained"
+msgstr "متسخ / ملطخ"
+
+# Added from optima_poultry
+msgid "Disabled"
+msgstr "معطل"
+
+# Added from optima_poultry
+msgid "Disease"
+msgstr "المرض"
+
+# Added from optima_poultry
+msgid "Disease Name"
+msgstr "اسم المرض"
+
+# Added from optima_poultry
+msgid "Dispatch Date"
+msgstr "تاريخ الإرسال"
+
+# Added from optima_poultry
+msgid "Dispatch Time"
+msgstr "وقت الإرسال"
+
+# Added from optima_poultry
+msgid "Dispatching {0} chicks from a hatch of {1} saleable."
+msgstr "إرسال {0} كتكوت من فقسة بها {1} صالح للبيع."
+
+# Added from optima_poultry
+msgid "Distribution to {0}"
+msgstr "توزيع إلى {0}"
+
+# Added from optima_zatca
+msgid "District is required"
+msgstr "الحي مطلوب"
+
+# Added from optima_poultry
+msgid "Docs"
+msgstr "الدليل"
+
+# Added from optima_poultry
+msgid "Documents of these types are cancelled without a reason."
+msgstr "مستندات هذه الأنواع تُلغى بدون سبب."
+
+# Added from optima_poultry
+msgid "Done"
+msgstr "تم"
+
+# Added from optima_poultry
+msgid "Done On"
+msgstr "تم في"
+
+# Added from optima_poultry
+msgid "Dose"
+msgstr "الجرعة"
+
+# Added from optima_poultry
+msgid "Dose per Bird"
+msgstr "الجرعة لكل طائر"
+
+# Added from optima_poultry
+msgid "Dose/Bird"
+msgstr "الجرعة/طائر"
+
+# Added from optima_poultry
+msgid "Doses due, overdue, and what cannot be sold"
+msgstr "الجرعات المستحقة والمتأخرة، وما لا يجوز بيعه"
+
+# Added from optima_poultry
+msgid "Doses due, overdue, and what cannot be sold."
+msgstr "الجرعات المستحقة والمتأخرة، وما لا يجوز بيعه."
+
+# Added from optima_poultry
+msgid "Doses due, overdue, and which flocks cannot be sold"
+msgstr "الجرعات المستحقة والمتأخرة، والقطعان التي لا يجوز بيعها"
+
+# Added from optima_poultry
+msgid "Downtime Days"
+msgstr "أيام التوقف"
+
+# Added from optima_poultry
+msgid "Drinking Water"
+msgstr "ماء الشرب"
+
+# Added from optima_poultry
+msgid "Dry"
+msgstr "جافة"
+
+# Added from optima_poultry
+msgid "Dual Purpose"
+msgstr "ثنائي الغرض"
+
+# Added from optima_poultry
+msgid "Due"
+msgstr "مستحق"
+
+# Added from optima_poultry
+msgid "Due Today"
+msgstr "مستحق اليوم"
+
+# Added from optima_poultry
+msgid "Due today"
+msgstr "مستحق اليوم"
+
+# Added from optima_poultry
+msgid "Duplicate entry for the same flock and date"
+msgstr "إدخال مكرر للقطيع والتاريخ نفسيهما"
+
+# Added from optima_poultry
+msgid "Duration (seconds)"
+msgstr "المدة (ثوانٍ)"
+
+# Added from optima_poultry
+msgid "EEF"
+msgstr "مؤشر الكفاءة (EPEF)"
+
+# Added from optima_poultry
+msgid "EEF (European Efficiency Factor) = Livability % × Avg Weight kg ÷ (Age Days × FCR) × 100"
+msgstr "مؤشر الكفاءة (EPEF) = نسبة الحيوية % × متوسط الوزن كجم ÷ (العمر بالأيام × معامل التحويل FCR) × 100"
+
+# Added from optima_poultry
+msgid "EEF (European Efficiency Factor) = Livability % × Avg Weight kg ÷ (Age Days × FCR) × 100. Under 250 poor, 300 average, 350+ good."
+msgstr "مؤشر الكفاءة (EPEF) = نسبة الحيوية % × متوسط الوزن كجم ÷ (العمر بالأيام × معامل التحويل FCR) × 100. أقل من 250 ضعيف، و300 متوسط، و350 فأكثر جيد."
+
+# Added from optima_poultry
+msgid "EPEF"
+msgstr "معامل الكفاءة الأوروبي (EPEF)"
+
+# Added from optima_poultry
+msgid "EPEF (Information)"
+msgstr "معامل الكفاءة الأوروبي (EPEF) للعلم"
+
+# Added from optima_poultry
+msgid "EPEF at the last weighing"
+msgstr "معامل الكفاءة الأوروبي (EPEF) عند آخر وزن"
+
+# Added from optima_poultry
+msgid "ERPNext's traceability tag, one per flock — a tray of eggs traces back to its flock, feed and medicines."
+msgstr "وسم التتبع في ERPNext، واحد لكل قطيع، فيُتتبع طبق البيض حتى قطيعه وعلفه وأدويته."
+
+# Added from optima_hr
+msgid "Early Checkout"
+msgstr "الخروج المبكر"
+
+# Added from optima_poultry
+msgid "Early Dead %"
+msgstr "النافق المبكر %"
+
+# Added from optima_poultry
+msgid "Early Dead (day 1-7)"
+msgstr "النافق المبكر (اليوم 1-7)"
+
+# Added from optima_poultry
+msgid "Early Dead (day 1–7) % of eggs opened. Mostly early dead → egg storage or handling."
+msgstr "النافق المبكر (اليوم 1–7) % من البيض المفحوص. إذا غلب النافق المبكر ← التخزين أو التداول."
+
+# Added from optima_zatca
+msgid "Edit commercial register"
+msgstr "تعديل السجل التجاري"
+
+# Added from optima_poultry
+msgid "Egg Age"
+msgstr "عمر البيضة"
+
+# Added from optima_poultry
+msgid "Egg Age at Set (days)"
+msgstr "عمر البيض عند التحميل (أيام)"
+
+# Added from optima_poultry
+msgid "Egg Grade"
+msgstr "درجة البيض"
+
+# Added from optima_poultry
+msgid "Egg Intake"
+msgstr "استلام البيض"
+
+# Added from optima_poultry
+msgid "Egg Mass g/bird/day"
+msgstr "كتلة البيض جم/طائر/يوم"
+
+# Added from optima_poultry
+msgid "Egg Production"
+msgstr "إنتاج البيض"
+
+# Added from optima_poultry
+msgid "Egg Receipt"
+msgstr "استلام البيض"
+
+# Added from optima_poultry
+msgid "Egg Setting"
+msgstr "تحميل البيض"
+
+# Added from optima_poultry
+msgid "Egg Stock Entry"
+msgstr "حركة مخزون البيض"
+
+# Added from optima_poultry
+msgid "Egg Store"
+msgstr "مخزن البيض"
+
+# Added from optima_poultry
+msgid "Egg Totals"
+msgstr "إجماليات البيض"
+
+# Added from optima_poultry
+msgid "Egg Type"
+msgstr "نوع البيض"
+
+# Added from optima_poultry
+msgid "Egg Weight (g)"
+msgstr "وزن البيضة (جم)"
+
+# Added from optima_poultry
+msgid "Egg Wt g"
+msgstr "وزن البيضة جم"
+
+# Added from optima_poultry
+msgid "Egg handling / cracks"
+msgstr "تداول البيض / الكسور"
+
+# Added from optima_poultry
+msgid "Egg storage / age"
+msgstr "تخزين البيض / عمره"
+
+# Added from optima_poultry
+msgid "Egg storage, age or rough handling."
+msgstr "تخزين البيض أو عمره أو سوء تداوله."
+
+# Added from optima_poultry
+msgid "Egg store"
+msgstr "مخزن البيض"
+
+# Added from optima_poultry
+msgid "Egg store, machines, hatch results and breakouts"
+msgstr "مخزن البيض والماكينات ونتائج الفقس وتحليل البيض غير الفاقس"
+
+# Added from optima_poultry
+msgid "Eggs"
+msgstr "البيض"
+
+# Added from optima_poultry
+msgid "Eggs / Bird Housed"
+msgstr "البيض / طائر مسكّن"
+
+# Added from optima_poultry
+msgid "Eggs Broken Out"
+msgstr "البيض المفحوص"
+
+# Added from optima_poultry
+msgid "Eggs Collected Today"
+msgstr "البيض المجموع اليوم"
+
+# Added from optima_poultry
+msgid "Eggs Incubating"
+msgstr "البيض في التحضين"
+
+# Added from optima_poultry
+msgid "Eggs Received"
+msgstr "البيض المستلم"
+
+# Added from optima_poultry
+msgid "Eggs Set"
+msgstr "البيض المحمّل"
+
+# Added from optima_poultry
+msgid "Eggs Set (30 Days)"
+msgstr "البيض المحمّل (30 يوماً)"
+
+# Added from optima_poultry
+msgid "Eggs Set Today"
+msgstr "البيض المحمّل اليوم"
+
+# Added from optima_poultry
+msgid "Eggs Set from this Receipt"
+msgstr "البيض المحمّل من هذا الاستلام"
+
+# Added from optima_poultry
+msgid "Eggs Set per Week"
+msgstr "البيض المحمّل أسبوعياً"
+
+# Added from optima_poultry
+msgid "Eggs Today"
+msgstr "بيض اليوم"
+
+# Added from optima_poultry
+msgid "Eggs by Carton Class"
+msgstr "البيض حسب فئة الكرتون"
+
+# Added from optima_poultry
+msgid "Eggs hatched {0}"
+msgstr "بيض فقس {0}"
+
+# Added from optima_poultry
+msgid "Eggs in Store"
+msgstr "البيض في المخزن"
+
+# Added from optima_poultry
+msgid "Eggs laid that are not hatching eggs."
+msgstr "البيض المنتج غير الصالح للتفقيس."
+
+# Added from optima_poultry
+msgid "Eggs per Bird Housed"
+msgstr "البيض لكل طائر مسكّن"
+
+# Added from optima_poultry
+msgid "Eggs per Hen Housed"
+msgstr "البيض لكل دجاجة مسكّنة"
+
+# Added from optima_poultry
+msgid "Eggs per Hen Housed = Total Eggs ÷ Birds Placed"
+msgstr "البيض لكل دجاجة مسكّنة = إجمالي البيض ÷ الطيور المسكّنة"
+
+# Added from optima_poultry
+msgid "Eggs per Tray"
+msgstr "البيض في الطبق"
+
+# Added from optima_poultry
+msgid "Eggs set {0}"
+msgstr "بيض محمّل {0}"
+
+# Added from optima_poultry
+msgid "Eggs to customers today, with traceability"
+msgstr "من البيض إلى العملاء اليوم، مع التتبع"
+
+# Added from optima_poultry
+msgid "Eight, and when to read each."
+msgstr "ثمانية تقارير، ومتى يُقرأ كل منها."
+
+# Added from optima_hr
+msgid "Employee Account number"
+msgstr "رقم حساب الموظف"
+
+# Added from optima_hr
+msgid "Employee Advance Account not set in Optima HR Setting for this company."
+msgstr "حساب سلف الموظفين غير موجود في اعدادت التطبيق لهذه الشركة"
+
+# Added from optima_hr
+msgid "Employee Bank ID"
+msgstr "رقم الحساب البنكي"
+
+# Added from optima_hr
+msgid "Employee Basic Salary"
+msgstr "الراتب الاساسي للموظف"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Employee Journey"
+msgstr "دورة الموظف"
+
+# Added from optima_hr
+msgid "Employee Not have Salary Structure Assignment"
+msgstr "الموظف ليس لديه هيكل راتب محدد"
+
+# Added from optima_hr
+msgid "Employee Passport ID"
+msgstr "رقم جواز السفر"
+
+# Added from optima_hr
+msgid "Employee Penalty Report"
+msgstr "تقرير عقوبات الموظفين"
+
+# Added from optima_poultry
+msgid "Enable Breeder Operations"
+msgstr "تفعيل عمليات الأمهات"
+
+# Added from optima_poultry
+msgid "Enable Contract Farming"
+msgstr "تفعيل التربية التعاقدية"
+
+# Added from optima_poultry
+msgid "Enable Demo Engine"
+msgstr "تفعيل محرك العرض"
+
+# Added from optima_poultry
+msgid "Enable Egg Management"
+msgstr "تفعيل إدارة البيض"
+
+# Added from optima_poultry
+msgid "Enable Feed Mill"
+msgstr "تفعيل مصنع الأعلاف"
+
+# Added from optima_poultry
+msgid "Enable Hatchery"
+msgstr "تفعيل المفقس"
+
+# Added from optima_poultry
+msgid "Enable Processing"
+msgstr "تفعيل التجهيز"
+
+# Added from optima_poultry
+msgid "End date is before the start date."
+msgstr "تاريخ الانتهاء قبل تاريخ البدء."
+
+# Added from optima_poultry
+msgid "Enter <b>trays</b>; converted at 30 per tray."
+msgstr "أدخل <b>الأطباق</b>، وتُحوَّل على أساس 30 بيضة للطبق."
+
+# Added from optima_zatca
+msgid "Enter OTPs"
+msgstr "إدخال رموز التحقق"
+
+# Added from optima_poultry
+msgid "Enter the lot number printed on the carton, a flock, or any document of the chain: hatching egg receipt, egg setting, hatch entry, chick dispatch, delivery note or sales invoice."
+msgstr "أدخل رقم التشغيلة المطبوع على الكرتون، أو رقم قطيع، أو أي مستند في السلسلة: استلام بيض التفقيس، أو تحميل البيض، أو قيد الفقس، أو إرسال الكتاكيت، أو إشعار التسليم، أو فاتورة المبيعات."
+
+# Added from optima_poultry
+msgid "Entered on Device"
+msgstr "وقت الإدخال على الجهاز"
+
+# Added from optima_poultry
+msgid "Entered {0}, received {1}"
+msgstr "أُدخلت {0}، ووصلت {1}"
+
+# Added from optima_poultry
+msgid "Entries Pending"
+msgstr "إدخالات معلقة"
+
+# Added from optima_poultry
+msgid "Entries Submitted"
+msgstr "اليوميات المعتمدة"
+
+# Added from optima_poultry
+msgid "Entries Submitted Today"
+msgstr "اليوميات المعتمدة اليوم"
+
+# Added from optima_poultry
+msgid "Entry"
+msgstr "الإدخال"
+
+# Added from optima_poultry
+msgid "Entry Board"
+msgstr "لوحة الإدخال"
+
+# Added from optima_poultry
+msgid "Entry Source"
+msgstr "مصدر الإدخال"
+
+# Added from optima_poultry
+msgid "Entry is N days old; the limit is 30"
+msgstr "عمر الإدخال N يوماً والحد 30"
+
+# Added from optima_poultry
+msgid "Entry is {0} days old; the limit is {1}. A manager must raise it in Poultry Settings."
+msgstr "عمر الإدخال {0} يوماً والحد المسموح {1}. يجب أن يرفع المدير الحد في إعدادات الدواجن."
+
+# Added from optima_poultry
+msgid "Entry {0} already exists for this flock on {1}."
+msgstr "الإدخال {0} موجود مسبقاً لهذا القطيع بتاريخ {1}."
+
+# Added from optima_poultry
+msgid "Environment"
+msgstr "البيئة"
+
+# Added from optima_poultry
+msgid "Environment Controlled"
+msgstr "مغلق متحكم بالبيئة"
+
+# Added from optima_poultry
+msgid "Environmental"
+msgstr "بيئي"
+
+# Added from optima_poultry
+msgid "Error"
+msgstr "الخطأ"
+
+# Added from optima_poultry
+msgid "Every Day"
+msgstr "كل يوم"
+
+# Added from optima_poultry
+msgid "Every active flock against the last {0} days. A gap is a day nobody recorded — click it to enter that day."
+msgstr "كل قطيع نشط مقابل آخر {0} يوماً. الفراغ يوم لم يسجله أحد، اضغط عليه لإدخال ذلك اليوم."
+
+# Added from optima_poultry
+msgid "Every cancellation of a submitted document asks for a reason and records it on the document."
+msgstr "كل إلغاء لمستند معتمد يطلب سبباً ويسجله في المستند."
+
+# Added from optima_poultry
+msgid "Every flock is clear for sale."
+msgstr "كل القطعان صالحة للبيع."
+
+# Added from optima_poultry
+msgid "Every flock ranked by what needs attention"
+msgstr "كل القطعان مرتبة حسب ما يحتاج متابعة"
+
+# Added from optima_poultry
+msgid "Every morning at 10:00 (Riyadh time) users with the Poultry Manager role receive yesterday's figures against the standard, the alerts and the corrective actions."
+msgstr "كل صباح الساعة 10:00 (بتوقيت الرياض) يستلم مستخدمو دور مدير الدواجن أرقام الأمس مقابل المعيار، والتنبيهات، والإجراءات التصحيحية."
+
+# Added from optima_poultry
+msgid "Every short form, in plain words. No need to memorise — every calculated field also shows its own formula right under it on the form."
+msgstr "كل اختصار بكلمات بسيطة. لا حاجة للحفظ، فكل حقل محسوب يعرض معادلته تحته في النموذج."
+
+# Added from optima_poultry
+msgid "Every stage is linked to the one before it: open Traceability and enter a lot or a flock to follow it."
+msgstr "كل مرحلة مرتبطة بالمرحلة التي قبلها: افتح التتبع وأدخل رقم تشغيلة أو قطيع لتتبعه."
+
+# Added from optima_poultry
+msgid "Everything else fills itself: age, opening count (read from the ledger, not carried forward), closing count, mortality %, cumulative feed, feed per bird, water:feed and hen-day production. On submit it posts feed out of the shed, dead birds to the mortality account and eggs into the cold store."
+msgstr "كل ما عدا ذلك يُملأ تلقائياً: العمر، والعدد الافتتاحي (من السجل لا بالترحيل)، والعدد الختامي، والنفوق %، والعلف التراكمي، والعلف لكل طائر، ونسبة الماء:العلف، ونسبة الإنتاج (HD%). عند الاعتماد يُصرف العلف من العنبر، وتُرحَّل الطيور النافقة إلى حساب النفوق، ويُستلم البيض في المخزن المبرد."
+
+# Added from optima_poultry
+msgid "Everything is sent."
+msgstr "أُرسل كل شيء."
+
+# Added from optima_poultry
+msgid "Everything the flock earned, if not already on sales invoices."
+msgstr "كل ما حققه القطيع من إيراد، إن لم يكن مسجلاً في فواتير المبيعات."
+
+# Added from optima_poultry
+msgid "Excluded Document Types"
+msgstr "أنواع المستندات المستثناة"
+
+# Added from optima_poultry
+msgid "Exclusions"
+msgstr "الاستثناءات"
+
+# Added from optima_poultry
+msgid "Expected Performance"
+msgstr "الأداء المتوقع"
+
+# Added from optima_hr
+msgid "Expire Date"
+msgstr "تاريخ الانتهاء"
+
+# Added from optima_poultry
+msgid "Extra email addresses, one per line."
+msgstr "عناوين بريد إضافية، عنوان في كل سطر."
+
+# Added from optima_poultry
+msgid "Extras"
+msgstr "إضافات"
+
+# Added from optima_poultry
+msgid "Eye Drop"
+msgstr "تقطير بالعين"
+
+# Added from optima_poultry
+msgid "FCR"
+msgstr "معامل التحويل (FCR)"
+
+# Added from optima_poultry
+msgid "FCR (Feed Conversion Ratio) = Total Feed kg ÷ Total Live Weight kg. Lower is better."
+msgstr "معامل التحويل (FCR) = إجمالي العلف كجم ÷ إجمالي الوزن الحي كجم. الأقل أفضل."
+
+# Added from optima_poultry
+msgid "FCR (Feed Conversion Ratio) = Total Feed kg ÷ Total Live Weight kg. Lower is better; broilers 1.5–1.8."
+msgstr "معامل التحويل (FCR) = إجمالي العلف كجم ÷ إجمالي الوزن الحي كجم. الأقل أفضل، واللاحم بين 1.5 و1.8."
+
+# Added from optima_poultry
+msgid "FCR to Date"
+msgstr "معامل التحويل (FCR) حتى تاريخه"
+
+# Added from optima_poultry
+msgid "Farm"
+msgstr "المزرعة"
+
+# Added from optima_poultry
+msgid "Farm / Shed"
+msgstr "المزرعة / العنبر"
+
+# Added from optima_poultry
+msgid "Farm Comparison"
+msgstr "مقارنة المزارع"
+
+# Added from optima_poultry
+msgid "Farm Manager"
+msgstr "مدير المزرعة"
+
+# Added from optima_poultry
+msgid "Farm Name"
+msgstr "اسم المزرعة"
+
+# Added from optima_poultry
+msgid "Farm Structure"
+msgstr "هيكل المزرعة"
+
+# Added from optima_poultry
+msgid "Farm Supervisor"
+msgstr "مشرف المزرعة"
+
+# Added from optima_poultry
+msgid "Farm Type"
+msgstr "نوع المزرعة"
+
+# Added from optima_poultry
+msgid "Farm {0} holds {1} flock {2}. Its type cannot be set to {3}."
+msgstr "المزرعة {0} بها قطيع {1} رقم {2}. لا يمكن جعل نوعها {3}."
+
+# Added from optima_poultry
+msgid "Farm {0} is a {1} farm. A {2} flock cannot be placed on it."
+msgstr "المزرعة {0} مزرعة {1}. لا يمكن تسكين قطيع {2} فيها."
+
+# Added from optima_poultry
+msgid "Farm {0} is a {1} farm. Its sheds cannot be of type {2}."
+msgstr "المزرعة {0} مزرعة {1}. لا يمكن أن تكون عنابرها من نوع {2}."
+
+# Added from optima_poultry
+msgid "Feed"
+msgstr "العلف"
+
+# Added from optima_poultry
+msgid "Feed Before First Entry (kg)"
+msgstr "العلف قبل أول يومية (كجم)"
+
+# Added from optima_poultry
+msgid "Feed Consumption and FCR Trend"
+msgstr "استهلاك العلف واتجاه معامل التحويل (FCR)"
+
+# Added from optima_poultry
+msgid "Feed Cost"
+msgstr "تكلفة العلف"
+
+# Added from optima_poultry
+msgid "Feed Cost / Dozen"
+msgstr "تكلفة العلف / دستة"
+
+# Added from optima_poultry
+msgid "Feed Issued (30 Days)"
+msgstr "العلف المصروف (30 يوماً)"
+
+# Added from optima_poultry
+msgid "Feed Issued (kg)"
+msgstr "العلف المصروف (كجم)"
+
+# Added from optima_poultry
+msgid "Feed Issued Today"
+msgstr "العلف المصروف اليوم"
+
+# Added from optima_poultry
+msgid "Feed Issued Today (kg)"
+msgstr "العلف المصروف اليوم (كجم)"
+
+# Added from optima_poultry
+msgid "Feed Issued to {0}"
+msgstr "العلف المصروف إلى {0}"
+
+# Added from optima_poultry
+msgid "Feed Mill"
+msgstr "مصنع الأعلاف"
+
+# Added from optima_poultry
+msgid "Feed Share"
+msgstr "حصة العلف"
+
+# Added from optima_poultry
+msgid "Feed Stock Entry"
+msgstr "حركة مخزون العلف"
+
+# Added from optima_poultry
+msgid "Feed Today"
+msgstr "علف اليوم"
+
+# Added from optima_poultry
+msgid "Feed Totals"
+msgstr "إجماليات العلف"
+
+# Added from optima_poultry
+msgid "Feed Type"
+msgstr "نوع العلف"
+
+# Added from optima_poultry
+msgid "Feed Used (30 Days) kg"
+msgstr "العلف المستهلك (30 يوماً) كجم"
+
+# Added from optima_poultry
+msgid "Feed above 250 g per bird per day"
+msgstr "علف أكثر من 250 جم للطائر في اليوم"
+
+# Added from optima_poultry
+msgid "Feed and Cost"
+msgstr "العلف والتكلفة"
+
+# Added from optima_poultry
+msgid "Feed and Eggs"
+msgstr "العلف والبيض"
+
+# Added from optima_poultry
+msgid "Feed cost and the FCR it bought."
+msgstr "تكلفة العلف ومعامل التحويل (FCR) الناتج عنها."
+
+# Added from optima_poultry
+msgid "Feed drawn per week"
+msgstr "العلف المسحوب أسبوعياً"
+
+# Added from optima_poultry
+msgid "Feed kg"
+msgstr "العلف كجم"
+
+# Added from optima_poultry
+msgid "Feed on Hand"
+msgstr "العلف الموجود"
+
+# Added from optima_poultry
+msgid "Feed per Bird (g)"
+msgstr "العلف لكل طائر (جم)"
+
+# Added from optima_poultry
+msgid "Feed per Bird = Feed kg × 1000 ÷ Birds Alive. Over 250 g/day raises a warning."
+msgstr "العلف لكل طائر = العلف كجم × 1000 ÷ الطيور الحية. أكثر من 250 جم/يوم يعطي تحذيراً."
+
+# Added from optima_poultry
+msgid "Feed programme refers to unknown item {0}"
+msgstr "برنامج العلف يشير إلى صنف غير معروف {0}"
+
+# Added from optima_poultry
+msgid "Feed to {0}"
+msgstr "علف إلى {0}"
+
+# Added from optima_poultry
+msgid "Feed type"
+msgstr "نوع العلف"
+
+# Added from optima_poultry
+msgid "Feed was never received into that <b>shed's</b> warehouse."
+msgstr "لم يُستلم العلف في مستودع <b>ذلك العنبر</b>."
+
+# Added from optima_poultry
+msgid "Feed works out to {0} g per bird today. Please confirm the bag count."
+msgstr "العلف اليوم يساوي {0} جم لكل طائر. يرجى تأكيد عدد الأكياس."
+
+# Added from optima_poultry
+msgid "Feed/Day (g)"
+msgstr "العلف/يوم (جم)"
+
+# Added from optima_poultry
+msgid "Female"
+msgstr "أنثى"
+
+# Added from optima_poultry
+msgid "Female Body Weight (g)"
+msgstr "وزن الإناث (جم)"
+
+# Added from optima_poultry
+msgid "Female Breed"
+msgstr "سلالة الإناث"
+
+# Added from optima_poultry
+msgid "Female Feed"
+msgstr "علف الإناث"
+
+# Added from optima_poultry
+msgid "Female average weight (g)"
+msgstr "متوسط وزن الإناث (جم)"
+
+# Added from optima_poultry
+msgid "Females"
+msgstr "الإناث"
+
+# Added from optima_poultry
+msgid "Females Alive"
+msgstr "الإناث الحية"
+
+# Added from optima_poultry
+msgid "Females Housed"
+msgstr "الإناث المسكّنة"
+
+# Added from optima_poultry
+msgid "Females Left"
+msgstr "الإناث المتبقية"
+
+# Added from optima_poultry
+msgid "Fertile"
+msgstr "مخصب"
+
+# Added from optima_poultry
+msgid "Fertile = Eggs Set − Clear − Dead Germ − Contaminated"
+msgstr "المخصب = البيض المحمّل − الرائق − الجنين النافق − الملوث"
+
+# Added from optima_poultry
+msgid "Fertile Eggs"
+msgstr "البيض المخصب"
+
+# Added from optima_poultry
+msgid "Fertile Eggs = Eggs Set − Clears/Dead removed at candling."
+msgstr "البيض المخصب = البيض المحمّل − الرائق/النافق المستبعد في الفحص الضوئي."
+
+# Added from optima_poultry
+msgid "Fertile eggs ÷ eggs set. A breeder-flock and mating problem, not an incubation one."
+msgstr "البيض المخصب ÷ البيض المحمّل. مشكلة قطيع الأمهات والتزاوج، لا مشكلة تحضين."
+
+# Added from optima_poultry
+msgid "Fertility"
+msgstr "الخصوبة"
+
+# Added from optima_poultry
+msgid "Fertility %"
+msgstr "الخصوبة %"
+
+# Added from optima_poultry
+msgid "Fertility % (Hatchery Report)"
+msgstr "الخصوبة % (تقرير المفقس)"
+
+# Added from optima_poultry
+msgid "Fertility % / Standard"
+msgstr "الخصوبة % / المعيار"
+
+# Added from optima_poultry
+msgid "Fertility % = Fertile Eggs ÷ Eggs Set × 100"
+msgstr "الخصوبة % = البيض المخصب ÷ البيض المحمّل × 100"
+
+# Added from optima_poultry
+msgid "Fertility % = Fertile Eggs ÷ Eggs Set × 100. A breeder-flock number, not a machine number."
+msgstr "الخصوبة % = البيض المخصب ÷ البيض المحمّل × 100. رقم يخص قطيع الأمهات لا الماكينة."
+
+# Added from optima_poultry
+msgid "Fertility % per Setting"
+msgstr "الخصوبة % لكل تحميل"
+
+# Added from optima_poultry
+msgid "Fertility (Last 8 Settings)"
+msgstr "الخصوبة (آخر 8 تحميلات)"
+
+# Added from optima_poultry
+msgid "Fertility {0}%"
+msgstr "الخصوبة {0}%"
+
+# Added from optima_poultry
+msgid "Field"
+msgstr "الحقل"
+
+# Added from optima_poultry
+msgid "Field App"
+msgstr "تطبيق الميدان"
+
+# Added from optima_hr
+msgid "Field in Salary Slip"
+msgstr "اسم العمود في المرتبات"
+
+# Added from optima_poultry
+msgid "Figures of {0} against the breed standard"
+msgstr "أرقام يوم {0} مقابل معيار السلالة"
+
+# Added from optima_poultry
+msgid "Final Counts"
+msgstr "الأعداد النهائية"
+
+# Added from optima_poultry
+msgid "Finished hatches"
+msgstr "الفقسات المنتهية"
+
+# Added from optima_poultry
+msgid "First Recorded Date"
+msgstr "أول تاريخ مسجّل"
+
+# Added from optima_poultry
+msgid "Flock"
+msgstr "القطيع"
+
+# Added from optima_poultry
+msgid "Flock 360"
+msgstr "القطيع 360"
+
+# Added from optima_poultry
+msgid "Flock Closure"
+msgstr "إغلاق القطيع"
+
+# Added from optima_poultry
+msgid "Flock Egg Detail"
+msgstr "تفاصيل بيض القطيع"
+
+# Added from optima_poultry
+msgid "Flock Feed Detail"
+msgstr "تفاصيل علف القطيع"
+
+# Added from optima_poultry
+msgid "Flock Mortality Detail"
+msgstr "تفاصيل نفوق القطيع"
+
+# Added from optima_poultry
+msgid "Flock Name"
+msgstr "اسم القطيع"
+
+# Added from optima_poultry
+msgid "Flock Operations"
+msgstr "عمليات القطيع"
+
+# Added from optima_poultry
+msgid "Flock Performance"
+msgstr "أداء القطيع"
+
+# Added from optima_poultry
+msgid "Flock Performance vs Standard"
+msgstr "أداء القطيع مقابل المعيار"
+
+# Added from optima_poultry
+msgid "Flock Reports"
+msgstr "تقارير القطيع"
+
+# Added from optima_poultry
+msgid "Flock Status"
+msgstr "حالة القطيع"
+
+# Added from optima_poultry
+msgid "Flock Type"
+msgstr "نوع القطيع"
+
+# Added from optima_poultry
+msgid "Flock Vaccination Plan"
+msgstr "خطة تحصين القطيع"
+
+# Added from optima_poultry
+msgid "Flock Vaccination Plan Detail"
+msgstr "تفاصيل خطة تحصين القطيع"
+
+# Added from optima_poultry
+msgid "Flock has daily entries and cannot be deleted."
+msgstr "للقطيع يوميات مسجلة ولا يمكن حذفه."
+
+# Added from optima_poultry
+msgid "Flock in the Workbook"
+msgstr "القطيع في الملف"
+
+# Added from optima_poultry
+msgid "Flock is required"
+msgstr "القطيع مطلوب"
+
+# Added from optima_poultry
+msgid "Flock is under withdrawal for {0} until {1} and cannot be sold."
+msgstr "القطيع في فترة السحب بسبب {0} حتى {1} ولا يجوز بيعه."
+
+# Added from optima_poultry
+msgid "Flock list"
+msgstr "قائمة القطعان"
+
+# Added from optima_poultry
+msgid "Flock {0} is already closed."
+msgstr "القطيع {0} مغلق مسبقاً."
+
+# Added from optima_poultry
+msgid "Flock {0} is already placed."
+msgstr "القطيع {0} مسكّن مسبقاً."
+
+# Added from optima_poultry
+msgid "Flock {0} is {1}. Daily entries are only accepted for a placed flock."
+msgstr "حالة القطيع {0} هي {1}. تُقبل اليوميات للقطيع المسكّن فقط."
+
+# Added from optima_poultry
+msgid "Flock {0}: {1}, clears {2}"
+msgstr "القطيع {0}: {1}، تنتهي فترة السحب {2}"
+
+# Added from optima_poultry
+msgid "Flocks"
+msgstr "القطعان"
+
+# Added from optima_poultry
+msgid "Flocks by Status"
+msgstr "القطعان حسب الحالة"
+
+# Added from optima_poultry
+msgid "Flocks in Production"
+msgstr "القطعان في الإنتاج"
+
+# Added from optima_poultry
+msgid "Flocks, daily entries, weighings and closure"
+msgstr "القطعان واليوميات والأوزان والإغلاق"
+
+# Added from optima_poultry
+msgid "Floor Area (sqft)"
+msgstr "المساحة (قدم مربع)"
+
+# Added from optima_poultry
+msgid "Floor Eggs"
+msgstr "بيض الأرضية"
+
+# Added from optima_poultry
+msgid "Followed lot {0} of Stock Entry {1}."
+msgstr "تم تتبع التشغيلة {0} من قيد المخزون {1}."
+
+# Added from optima_poultry
+msgid "Followed lot {0} of {1} {2}."
+msgstr "تم تتبع التشغيلة {0} من {1} {2}."
+
+# Added from optima_poultry
+msgid "For a depleted flock: a Flock Closure is made on the last date in the workbook."
+msgstr "لقطيع أُخرج: يُنشأ إغلاق القطيع في آخر تاريخ في الملف."
+
+# Added from optima_poultry
+msgid "For a flock taken over mid-cycle: what happened before its first entry in the system. Counted in every total."
+msgstr "لقطيع بدأ تسجيله في منتصف الدورة: ما حدث قبل أول يومية له في النظام، ويدخل في كل الإجماليات."
+
+# Added from optima_poultry
+msgid "Formaldehyde and potassium permanganate, standard practice"
+msgstr "الفورمالدهيد وبرمنجنات البوتاسيوم، وهي الممارسة المعتادة"
+
+# Added from optima_poultry
+msgid "Forward to the customers"
+msgstr "تقدماً إلى العملاء"
+
+# Added from optima_poultry
+msgid "Fowl Pox"
+msgstr "جدري الطيور"
+
+# Added from optima_poultry
+msgid "Free Range"
+msgstr "تربية حرة"
+
+# Added from optima_hr
+msgid "Fri"
+msgstr "جمعة"
+
+# Added from optima_poultry
+msgid "Friable"
+msgstr "مفككة"
+
+# Added from optima_poultry
+msgid "From"
+msgstr "من"
+
+# Added from optima_poultry
+msgid "From Date"
+msgstr "من تاريخ"
+
+# Added from optima_poultry
+msgid "From empty shed to closed batch — the whole life of one flock, in order."
+msgstr "من العنبر الفارغ حتى الدفعة المغلقة: حياة القطيع كاملة بالترتيب."
+
+# Added from optima_poultry
+msgid "From the workbook's Prophylaxis sheet: {0} ({1})"
+msgstr "من شيت برنامج التحصين في الملف: {0} ({1})"
+
+# Added from optima_poultry
+msgid "From {0}"
+msgstr "من {0}"
+
+# Added from optima_poultry
+msgid "Frozen at placement so history stays comparable"
+msgstr "مثبّت عند التسكين لتبقى المقارنة التاريخية صحيحة"
+
+# Added from optima_poultry
+msgid "Full meaning"
+msgstr "المعنى الكامل"
+
+# Added from optima_poultry
+msgid "Fumigated on Arrival"
+msgstr "تم التبخير عند الوصول"
+
+# Added from optima_poultry
+msgid "Fumigation Time"
+msgstr "وقت التبخير"
+
+# Added from optima_zatca
+msgid "GCC ID"
+msgstr "رقم GCC"
+
+# Added from core (old optima_zatca Arabic)
+msgid "GROUP_CONCAT"
+msgstr "ضم المجموعات"
+
+# Added from optima_poultry
+msgid "Generated On"
+msgstr "تاريخ التوليد"
+
+# Added from optima_poultry
+msgid "Generated at placement with real due dates"
+msgstr "تُنشأ عند التسكين بتواريخ استحقاق فعلية"
+
+# Added from optima_poultry
+msgid "Generates realistic daily data for a demo site. Leave off on a real company."
+msgstr "يولّد بيانات يومية واقعية لموقع عرض. اتركه معطلاً في الشركات الحقيقية."
+
+# Added from optima_zatca
+msgid "Get OTP from Fatoora"
+msgstr "احصل على رمز التحقق من بوابة فاتورة"
+
+# Added from optima_zatca
+msgid "Get started"
+msgstr "ابدأ الآن"
+
+# Added from optima_poultry
+msgid "Go To"
+msgstr "انتقل إلى"
+
+# Added from optima_poultry
+msgid "Grade A Chicks"
+msgstr "كتاكيت درجة أولى"
+
+# Added from optima_poultry
+msgid "Grade B Chicks"
+msgstr "كتاكيت درجة ثانية"
+
+# Added from optima_poultry
+msgid "Grade Code"
+msgstr "رمز الدرجة"
+
+# Added from optima_poultry
+msgid "Grade Name"
+msgstr "اسم الدرجة"
+
+# Added from optima_poultry
+msgid "Graded and fumigated on arrival"
+msgstr "تم الفرز والتبخير عند الوصول"
+
+# Added from optima_poultry
+msgid "Grading on Arrival"
+msgstr "الفرز عند الوصول"
+
+# Added from optima_poultry
+msgid "Green: better than standard. Amber: within 3%. Red: worse than standard."
+msgstr "الأخضر: أفضل من المعيار. البرتقالي: في حدود 3%. الأحمر: أسوأ من المعيار."
+
+# Added from optima_poultry
+msgid "Grower"
+msgstr "المربي"
+
+# Added from optima_poultry
+msgid "Grower Mash"
+msgstr "علف نامي ناعم"
+
+# Added from optima_poultry
+msgid "Growing"
+msgstr "في النمو"
+
+# Added from optima_hr
+msgid "Guarantor Address"
+msgstr "عنوان الكفيل"
+
+# Added from optima_hr
+msgid "Guarantor Data"
+msgstr "بيانات الكفيل"
+
+# Added from optima_hr
+msgid "Guarantor Email"
+msgstr "البريد الالكتروني للكفيل"
+
+# Added from optima_hr
+msgid "Guarantor Name"
+msgstr "اسم الكفيل"
+
+# Added from optima_hr
+msgid "Guarantor Number"
+msgstr "رقم جوال الكفيل"
+
+# Added from optima_hr
+msgid "Guarantor Phone"
+msgstr "رقم هاتف الكفيل"
+
+# Added from optima_poultry
+msgid "HD %"
+msgstr "نسبة الإنتاج (HD%)"
+
+# Added from optima_poultry
+msgid "HD % (7 Days)"
+msgstr "نسبة الإنتاج (HD%) آخر 7 أيام"
+
+# Added from optima_poultry
+msgid "HD % {0}"
+msgstr "نسبة الإنتاج (HD%) {0}"
+
+# Added from optima_poultry
+msgid "HD %, % of Standard"
+msgstr "نسبة الإنتاج (HD%)، % من المعيار"
+
+# Added from optima_poultry
+msgid "HD Production %"
+msgstr "نسبة الإنتاج (HD%)"
+
+# Added from optima_poultry
+msgid "HDP"
+msgstr "نسبة الإنتاج (HD%)"
+
+# Added from optima_poultry
+msgid "HDP %"
+msgstr "نسبة الإنتاج (HD%)"
+
+# Added from optima_poultry
+msgid "HDP (Hen-Day Production) % = Eggs Laid Today ÷ Hens Alive Today × 100"
+msgstr "نسبة الإنتاج (HD%) = البيض المنتج اليوم ÷ الدجاج الحي اليوم × 100"
+
+# Added from optima_poultry
+msgid "HDP (Hen-Day Production) % = Eggs Today ÷ Hens Alive × 100"
+msgstr "نسبة الإنتاج (HD%) = بيض اليوم ÷ الدجاج الحي × 100"
+
+# Added from optima_poultry
+msgid "HE % {0}"
+msgstr "نسبة بيض التفقيس (HE%) {0}"
+
+# Added from core (old optima_zatca Arabic)
+msgid "HR Dashboard"
+msgstr "لوحدة معلومات الموارد البشرية"
+
+# Added from optima_poultry
+msgid "Handling"
+msgstr "التداول"
+
+# Added from optima_poultry
+msgid "Harvest of {0} to {1}"
+msgstr "إخراج {0} إلى {1}"
+
+# Added from optima_poultry
+msgid "Has Alert"
+msgstr "به تنبيه"
+
+# Added from optima_poultry
+msgid "Hatch %"
+msgstr "نسبة الفقس %"
+
+# Added from optima_poultry
+msgid "Hatch % (Hatchery Report)"
+msgstr "الفقس % (تقرير المفقس)"
+
+# Added from optima_poultry
+msgid "Hatch % (Hatchery Reports)"
+msgstr "الفقس % (تقارير المفقس)"
+
+# Added from optima_poultry
+msgid "Hatch Date"
+msgstr "تاريخ الفقس"
+
+# Added from optima_poultry
+msgid "Hatch Due"
+msgstr "موعد الفقس"
+
+# Added from optima_poultry
+msgid "Hatch Entry"
+msgstr "قيد الفقس"
+
+# Added from optima_poultry
+msgid "Hatch Result"
+msgstr "نتيجة الفقس"
+
+# Added from optima_poultry
+msgid "Hatch of Fertile %"
+msgstr "الفقس من المخصب %"
+
+# Added from optima_poultry
+msgid "Hatch of Set"
+msgstr "الفقس من المحمّل"
+
+# Added from optima_poultry
+msgid "Hatch of Set %"
+msgstr "الفقس من المحمّل %"
+
+# Added from optima_poultry
+msgid "Hatch of Set % / Standard"
+msgstr "الفقس من المحمّل % / المعيار"
+
+# Added from optima_poultry
+msgid "Hatch of Set % per Setting"
+msgstr "الفقس من المحمّل % لكل تحميل"
+
+# Added from optima_poultry
+msgid "Hatch of Set (Last 8 Settings)"
+msgstr "الفقس من المحمّل (آخر 8 تحميلات)"
+
+# Added from optima_poultry
+msgid "Hatch of set {0}%"
+msgstr "الفقس من المحمّل {0}%"
+
+# Added from optima_poultry
+msgid "Hatchability of Fertile %"
+msgstr "نسبة الفقس من المخصب %"
+
+# Added from optima_poultry
+msgid "Hatchability of Fertile % = Chicks Hatched ÷ Fertile Eggs × 100. Judges the machine and handling."
+msgstr "نسبة الفقس من المخصب % = الكتاكيت الفاقسة ÷ البيض المخصب × 100. تقيس أداء الماكينة والتداول."
+
+# Added from optima_poultry
+msgid "Hatchability of Set %"
+msgstr "نسبة الفقس من المحمّل %"
+
+# Added from optima_poultry
+msgid "Hatchability of Set % = Chicks Hatched ÷ Eggs Set × 100. The commercial number."
+msgstr "نسبة الفقس من المحمّل % = الكتاكيت الفاقسة ÷ البيض المحمّل × 100. وهو الرقم التجاري."
+
+# Added from optima_poultry
+msgid "Hatchability of fertile %"
+msgstr "نسبة الفقس من المخصب %"
+
+# Added from optima_poultry
+msgid "Hatchability of set %"
+msgstr "نسبة الفقس من المحمّل %"
+
+# Added from optima_poultry
+msgid "Hatched"
+msgstr "فاقس"
+
+# Added from optima_poultry
+msgid "Hatcher"
+msgstr "ماكينة الفقس"
+
+# Added from optima_poultry
+msgid "Hatcher Humidity %"
+msgstr "رطوبة ماكينة الفقس %"
+
+# Added from optima_poultry
+msgid "Hatcher Temp (C)"
+msgstr "حرارة ماكينة الفقس (م)"
+
+# Added from optima_poultry
+msgid "Hatcher humidity"
+msgstr "رطوبة ماكينة الفقس"
+
+# Added from optima_poultry
+msgid "Hatcher humidity or ventilation."
+msgstr "رطوبة ماكينة الفقس أو تهويتها."
+
+# Added from optima_poultry
+msgid "Hatchery"
+msgstr "المفقس"
+
+# Added from optima_poultry
+msgid "Hatchery Board"
+msgstr "لوحة المفقس"
+
+# Added from optima_poultry
+msgid "Hatchery Dashboard"
+msgstr "لوحة المفقس"
+
+# Added from optima_poultry
+msgid "Hatchery Machine"
+msgstr "ماكينة المفقس"
+
+# Added from optima_poultry
+msgid "Hatchery Performance"
+msgstr "أداء المفقس"
+
+# Added from optima_poultry
+msgid "Hatchery Reports"
+msgstr "تقارير المفقس"
+
+# Added from optima_poultry
+msgid "Hatchery and Operations"
+msgstr "المفقس والعمليات"
+
+# Added from optima_poultry
+msgid "Hatchery word"
+msgstr "مصطلح المفقس"
+
+# Added from optima_poultry
+msgid "Hatching Egg"
+msgstr "بيض تفقيس"
+
+# Added from optima_poultry
+msgid "Hatching Egg %"
+msgstr "نسبة بيض التفقيس (HE%)"
+
+# Added from optima_poultry
+msgid "Hatching Egg % (7 Days)"
+msgstr "نسبة بيض التفقيس (HE%) آخر 7 أيام"
+
+# Added from optima_poultry
+msgid "Hatching Egg Grade"
+msgstr "درجة بيض التفقيس"
+
+# Added from optima_poultry
+msgid "Hatching Egg Item"
+msgstr "صنف بيض التفقيس"
+
+# Added from optima_poultry
+msgid "Hatching Egg Receipt"
+msgstr "استلام بيض التفقيس"
+
+# Added from optima_poultry
+msgid "Hatching Eggs"
+msgstr "بيض التفقيس"
+
+# Added from optima_poultry
+msgid "Hatching Eggs Collected"
+msgstr "بيض التفقيس المجموع"
+
+# Added from optima_poultry
+msgid "Hatching Eggs Received"
+msgstr "بيض التفقيس المستلم"
+
+# Added from optima_poultry
+msgid "Hatching Eggs Today"
+msgstr "بيض التفقيس اليوم"
+
+# Added from optima_poultry
+msgid "Hatching Eggs per Hen"
+msgstr "بيض التفقيس لكل دجاجة"
+
+# Added from optima_poultry
+msgid "Hatching Eggs per Hen Housed"
+msgstr "بيض التفقيس لكل دجاجة مسكّنة"
+
+# Added from optima_poultry
+msgid "Hatching Eggs per Hen, % of Standard"
+msgstr "بيض التفقيس لكل دجاجة، % من المعيار"
+
+# Added from optima_poultry
+msgid "Hatching This Week"
+msgstr "الفقس هذا الأسبوع"
+
+# Added from optima_poultry
+msgid "Hatching eggs to {0}"
+msgstr "بيض تفقيس إلى {0}"
+
+# Added from optima_poultry
+msgid "Hatching eggs ÷ total eggs × 100"
+msgstr "بيض التفقيس ÷ إجمالي البيض × 100"
+
+# Added from optima_poultry
+msgid "Health"
+msgstr "الصحة"
+
+# Added from optima_poultry
+msgid "Health Masters"
+msgstr "البيانات الأساسية للصحة"
+
+# Added from optima_poultry
+msgid "Health Reports"
+msgstr "تقارير الصحة"
+
+# Added from optima_poultry
+msgid "Health and Compliance"
+msgstr "الصحة والالتزام"
+
+# Added from optima_poultry
+msgid "Health and withdrawal"
+msgstr "الصحة وفترة السحب"
+
+# Added from optima_poultry
+msgid "Heat Stress"
+msgstr "الإجهاد الحراري"
+
+# Added from optima_poultry
+msgid "Help"
+msgstr "المساعدة"
+
+# Added from optima_poultry
+msgid "Hen-Day Production %"
+msgstr "نسبة إنتاج الدجاجة اليومي (HD%)"
+
+# Added from optima_poultry
+msgid "Hen-Day Production vs Standard"
+msgstr "نسبة الإنتاج (HD%) مقابل المعيار"
+
+# Added from optima_poultry
+msgid "Hide details"
+msgstr "إخفاء التفاصيل"
+
+# Added from optima_poultry
+msgid "Highest HDP % this flock has reached."
+msgstr "أعلى نسبة إنتاج (HD%) وصل إليها هذا القطيع."
+
+# Added from optima_poultry
+msgid "History Imported Until"
+msgstr "السجل مستورد حتى"
+
+# Added from optima_poultry
+msgid "Housed in Production On"
+msgstr "تاريخ التسكين في عنبر الإنتاج"
+
+# Added from optima_poultry
+msgid "Houses"
+msgstr "العنابر"
+
+# Added from optima_poultry
+msgid "Housing"
+msgstr "الإيواء"
+
+# Added from optima_poultry
+msgid "Housing System"
+msgstr "نظام الإيواء"
+
+# Added from optima_zatca
+msgid "How many commercial registers?"
+msgstr "كم عدد السجلات التجارية؟"
+
+# Added from optima_poultry
+msgid "How similar the birds' weights are. High = the flock grows together."
+msgstr "مدى تقارب أوزان الطيور. المرتفع = القطيع ينمو معاً."
+
+# Added from optima_poultry
+msgid "How to Use Poultry"
+msgstr "طريقة استخدام الدواجن"
+
+# Added from optima_poultry
+msgid "How to use Optima Poultry"
+msgstr "طريقة استخدام أوبتيما للدواجن"
+
+# Added from optima_poultry
+msgid "Hubbard Workbook House"
+msgstr "عنبر في ملف Hubbard"
+
+# Added from optima_poultry
+msgid "Hubbard Workbook Import"
+msgstr "استيراد ملف Hubbard"
+
+# Added from optima_poultry
+msgid "Hubbard Workbook Note"
+msgstr "ملاحظة على ملف Hubbard"
+
+# Added from optima_poultry
+msgid "Humidity %"
+msgstr "الرطوبة %"
+
+# Added from optima_poultry
+msgid "Hygiene and fumigation."
+msgstr "النظافة والتبخير."
+
+# Added from optima_zatca
+msgid "I confirm this data is correct"
+msgstr "أؤكد صحة هذه البيانات"
+
+# Added from optima_hr
+msgid "Identification"
+msgstr "بيانات التعريف"
+
+# Added from optima_hr
+msgid "Identification Place Of Issue"
+msgstr "مكان الاصدار"
+
+# Added from optima_poultry
+msgid "Import"
+msgstr "استيراد"
+
+# Added from optima_poultry
+msgid "Import queued"
+msgstr "تمت جدولة الاستيراد"
+
+# Added from optima_poultry
+msgid "In Store"
+msgstr "في المخزن"
+
+# Added from optima_zatca
+msgid "In progress"
+msgstr "قيد التنفيذ"
+
+# Added from optima_poultry
+msgid "In the machines"
+msgstr "في الماكينات"
+
+# Added from optima_poultry
+msgid "In-Ovo"
+msgstr "داخل البيضة"
+
+# Added from optima_poultry
+msgid "In-Ovo / Hatchery Vaccinated"
+msgstr "محصّن داخل البيضة / في المفقس"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Incoming Bills (Purchase Invoice)"
+msgstr "الفواتير الواردة (فاتورة الشراء)"
+
+# Added from optima_poultry
+msgid "Inconclusive"
+msgstr "غير حاسم"
+
+# Added from optima_poultry
+msgid "Incubation"
+msgstr "التحضين"
+
+# Added from optima_poultry
+msgid "Incubation Days"
+msgstr "أيام التحضين"
+
+# Added from optima_poultry
+msgid "Indicator"
+msgstr "المؤشر"
+
+# Added from optima_poultry
+msgid "Infectious Bronchitis"
+msgstr "التهاب الشعب الهوائية المعدي"
+
+# Added from optima_poultry
+msgid "Infectious Bursal Disease"
+msgstr "الجامبورو (التهاب جراب فابريشيا المعدي)"
+
+# Added from optima_poultry
+msgid "Infertile %"
+msgstr "غير المخصب %"
+
+# Added from optima_poultry
+msgid "Infertile % of eggs opened. Mostly infertile → breeder flock (males, mating ratio, age)."
+msgstr "غير المخصب % من البيض المفحوص. إذا غلب غير المخصب ← قطيع الأمهات (الذكور، نسبة التزاوج، العمر)."
+
+# Added from optima_poultry
+msgid "Infertile (true clears)"
+msgstr "غير مخصب (رائق فعلي)"
+
+# Added from optima_poultry
+msgid "Injection"
+msgstr "حقن"
+
+# Added from optima_poultry
+msgid "Insufficient stock on a feed issue"
+msgstr "رصيد غير كافٍ عند صرف العلف"
+
+# Added from optima_zatca
+msgid "Integration with ZATCA"
+msgstr "الربط مع هيئة الزكاة والضريبة والجمارك"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Interview Round"
+msgstr "جولة المقابلة"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Interview Round {0} is only applicable for the Designation {1}"
+msgstr "جولة المقابلة {0} تنطبق فقط على التعيين {1}"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Interview Round {0} is only for Designation {1}. Job Applicant has applied for the role {2}"
+msgstr "جولة المقابلة {0} مخصصة فقط للتعيين {1}. تقدم طالب الوظيفة للوظيفة {2}"
+
+# Added from optima_poultry
+msgid "Intramuscular"
+msgstr "في العضل"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Invalid Token"
+msgstr "رمز غير صحيح"
+
+# Added from optima_zatca
+msgid "Iqama Number"
+msgstr "رقم Iqama"
+
+# Added from optima_hr
+msgid "Is Account Total In Salary Effect"
+msgstr "هو يدخل في حساب الاجمالي في مؤثرات الرواتب"
+
+# Added from optima_zatca
+msgid "Is Debit Note"
+msgstr "هو ليس مدين"
+
+# Added from optima_poultry
+msgid "Is Default for Strain"
+msgstr "افتراضي للخط"
+
+# Added from optima_hr
+msgid "Is Salary Structure Assignment Componant"
+msgstr "هو من مكونات تعين هيكل الرواتب"
+
+# Added from optima_hr
+msgid "Is Saudi Arabia"
+msgstr "المملكة العربية السعودية"
+
+# Added from optima_hr
+msgid "Is vacation"
+msgstr "هي اجازة"
+
+# Added from optima_hr
+msgid "Is vacationer"
+msgstr "هو مجاز"
+
+# Added from optima_zatca
+msgid "Item Name Too Short"
+msgstr "اسم الصنف قصير جدًا"
+
+# Added from optima_zatca
+msgid "Item Name must have at least {0} characters for ZATCA. Fix it on these rows, and on the Item for future invoices: {1}"
+msgstr "يجب ألا يقل اسم الصنف عن {0} أحرف حسب متطلبات هيئة الزكاة والضريبة والجمارك. عدّله في هذه الصفوف، وفي الصنف نفسه للفواتير القادمة: {1}"
+
+# Added from optima_zatca
+msgid "Item Tax Template Missing"
+msgstr "قالب ضريبة الصنف غير محدد"
+
+# Added from optima_zatca
+msgid "Item Tax Template is missing on these rows. Set it on each row, and on the Item or its Item Group for future invoices: {0}"
+msgstr "قالب ضريبة الصنف غير محدد في هذه الصفوف. حدّده في كل صف، وفي الصنف أو مجموعة الأصناف للفواتير القادمة: {0}"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Job Applicants are not allowed to appear twice for the same Interview round. Interview {0} already scheduled for Job Applicant {1}"
+msgstr "لا يُسمح للمتقدمين للوظيفة بالظهور مرتين في نفس جولة المقابلة الشخصية. تمت جدولة المقابلة {0} بالفعل لمقدم طلب الوظيفة {1}"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Job Application Route"
+msgstr "مسار التقدم للوظيفة"
+
+# Added from optima_poultry
+msgid "Killed"
+msgstr "ميت (مقتول)"
+
+# Added from optima_poultry
+msgid "Last 7 days"
+msgstr "آخر 7 أيام"
+
+# Added from optima_poultry
+msgid "Last 8 Settings Against the Standard"
+msgstr "آخر 8 تحميلات مقابل المعيار"
+
+# Added from optima_poultry
+msgid "Last Cleaned On"
+msgstr "آخر تنظيف في"
+
+# Added from optima_poultry
+msgid "Last Depleted On"
+msgstr "آخر إخراج في"
+
+# Added from optima_poultry
+msgid "Last Generated Date"
+msgstr "آخر تاريخ مولّد"
+
+# Added from optima_poultry
+msgid "Last Generated Phase"
+msgstr "آخر فترة مولّدة"
+
+# Added from optima_poultry
+msgid "Last Recorded Date"
+msgstr "آخر تاريخ مسجّل"
+
+# Added from optima_poultry
+msgid "Last attempt"
+msgstr "آخر محاولة"
+
+# Added from optima_poultry
+msgid "Last complete day: {0}"
+msgstr "آخر يوم مكتمل: {0}"
+
+# Added from optima_poultry
+msgid "Last successful sync"
+msgstr "آخر مزامنة ناجحة"
+
+# Added from optima_hr
+msgid "Late Checkin"
+msgstr "الخول المتأخر"
+
+# Added from optima_poultry
+msgid "Late Dead %"
+msgstr "النافق المتأخر %"
+
+# Added from optima_poultry
+msgid "Late Dead (day 15-18)"
+msgstr "النافق المتأخر (اليوم 15-18)"
+
+# Added from optima_poultry
+msgid "Late Dead (day 15–18) % of eggs opened. Mostly late dead → setter temperature."
+msgstr "النافق المتأخر (اليوم 15–18) % من البيض المفحوص. إذا غلب النافق المتأخر ← حرارة ماكينة التحضين."
+
+# Added from optima_poultry
+msgid "Layer"
+msgstr "بياض"
+
+# Added from optima_poultry
+msgid "Layer Dashboard"
+msgstr "لوحة البياض"
+
+# Added from optima_poultry
+msgid "Layer Flock"
+msgstr "قطيع البياض"
+
+# Added from optima_poultry
+msgid "Layer Hatching Egg"
+msgstr "بيض تفقيس بياض"
+
+# Added from optima_poultry
+msgid "Layer Phase-1"
+msgstr "علف بياض المرحلة 1"
+
+# Added from optima_poultry
+msgid "Layer Phase-2"
+msgstr "علف بياض المرحلة 2"
+
+# Added from optima_poultry
+msgid "Layer Production Curve"
+msgstr "منحنى إنتاج البياض"
+
+# Added from optima_poultry
+msgid "Layer Standard Schedule"
+msgstr "جدول تحصين البياض المعتاد"
+
+# Added from optima_poultry
+msgid "Layer chicks are sexed; broilers are usually sold straight run"
+msgstr "كتاكيت البياض تُجنَّس، واللاحم يباع عادة دون تجنيس"
+
+# Added from optima_poultry
+msgid "Laying"
+msgstr "في الإنتاج"
+
+# Added from optima_poultry
+msgid "Laying Since"
+msgstr "بداية الإنتاج"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Leave and Expense Claim Settings"
+msgstr "إعدادات مطالبة الإجازة والمصروفات"
+
+# Added from optima_poultry
+msgid "Leave empty to create one from the workbook's breeds."
+msgstr "اتركه فارغاً ليُنشأ من سلالات الملف."
+
+# Added from optima_poultry
+msgid "Leave empty to offer it for both breeders and layers"
+msgstr "اتركه فارغاً ليظهر للأمهات والبياض معاً"
+
+# Added from optima_poultry
+msgid "Leg Weakness Culled"
+msgstr "فرز لضعف الأرجل"
+
+# Added from optima_poultry
+msgid "Light Hours"
+msgstr "ساعات الإضاءة"
+
+# Added from optima_poultry
+msgid "Likely Cause"
+msgstr "السبب المرجح"
+
+# Added from optima_poultry
+msgid "Litter Condition"
+msgstr "حالة الفرشة"
+
+# Added from optima_poultry
+msgid "Litter of {0} to compost"
+msgstr "فرشة {0} إلى السماد العضوي"
+
+# Added from optima_poultry
+msgid "Livability"
+msgstr "الحيوية"
+
+# Added from optima_poultry
+msgid "Livability %"
+msgstr "نسبة الحيوية %"
+
+# Added from optima_poultry
+msgid "Livability % = 100 − Mortality % (birds still alive, as % of placed)"
+msgstr "نسبة الحيوية % = 100 − النفوق % (الطيور الحية كنسبة من المسكّن)"
+
+# Added from optima_poultry
+msgid "Livability % = Birds Accounted ÷ Birds Placed × 100 (100 − mortality)"
+msgstr "نسبة الحيوية % = الطيور المحسوبة ÷ الطيور المسكّنة × 100 (100 − النفوق)"
+
+# Added from optima_poultry
+msgid "Live"
+msgstr "حي"
+
+# Added from optima_poultry
+msgid "Live Birds"
+msgstr "الطيور الحية"
+
+# Added from optima_poultry
+msgid "Live Demo"
+msgstr "العرض الحي"
+
+# Added from optima_poultry
+msgid "Live Weight"
+msgstr "الوزن الحي"
+
+# Added from optima_poultry
+msgid "Live Weight Sold (kg)"
+msgstr "الوزن الحي المباع (كجم)"
+
+# Added from optima_zatca
+msgid "Live invoices, with legal effect"
+msgstr "فواتير حقيقية ذات أثر نظامي"
+
+# Added from optima_poultry
+msgid "Live kg"
+msgstr "كجم حي"
+
+# Added from optima_poultry
+msgid "Live or Killed"
+msgstr "حي أو ميت"
+
+# Added from optima_poultry
+msgid "Load"
+msgstr "الحمولة"
+
+# Added from optima_poultry
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+# Added from optima_poultry
+msgid "Location"
+msgstr "الموقع"
+
+# Added from optima_poultry
+msgid "Log"
+msgstr "السجل"
+
+# Added from optima_poultry
+msgid "Log in"
+msgstr "تسجيل الدخول"
+
+# Added from optima_poultry
+msgid "Losses"
+msgstr "الفاقد"
+
+# Added from optima_poultry
+msgid "Losses Today"
+msgstr "فاقد اليوم"
+
+# Added from optima_poultry
+msgid "Lot, Flock or Document"
+msgstr "التشغيلة أو القطيع أو المستند"
+
+# Added from core (old optima_zatca Arabic)
+msgid "MATCH"
+msgstr "تطابق"
+
+# Added from optima_zatca
+msgid "MHRSD license"
+msgstr "رخصة MHRSD"
+
+# Added from optima_zatca
+msgid "MISA license"
+msgstr "رخصة MISA"
+
+# Added from optima_zatca
+msgid "MOMRAH license"
+msgstr "رخصة MOMRAH"
+
+# Added from optima_poultry
+msgid "Machine Name"
+msgstr "اسم الماكينة"
+
+# Added from optima_poultry
+msgid "Machines"
+msgstr "الماكينات"
+
+# Added from optima_zatca
+msgid "Main CRN"
+msgstr "سجل تجاري رئيسي"
+
+# Added from optima_poultry
+msgid "Male"
+msgstr "ذكر"
+
+# Added from optima_poultry
+msgid "Male Avg Body Weight (g)"
+msgstr "متوسط وزن الذكور (جم)"
+
+# Added from optima_poultry
+msgid "Male Body Weight (g)"
+msgstr "وزن الذكور (جم)"
+
+# Added from optima_poultry
+msgid "Male Body Wt (g)"
+msgstr "وزن الذكور (جم)"
+
+# Added from optima_poultry
+msgid "Male Breed"
+msgstr "سلالة الذكور"
+
+# Added from optima_poultry
+msgid "Male Cumulative Mortality %"
+msgstr "النفوق التراكمي للذكور %"
+
+# Added from optima_poultry
+msgid "Male Feed"
+msgstr "علف الذكور"
+
+# Added from optima_poultry
+msgid "Male Feed/Day (g)"
+msgstr "علف الذكور/يوم (جم)"
+
+# Added from optima_poultry
+msgid "Male Mortality %"
+msgstr "نفوق الذكور %"
+
+# Added from optima_poultry
+msgid "Male Mortality (Cumulative)"
+msgstr "نفوق الذكور (تراكمي)"
+
+# Added from optima_poultry
+msgid "Male Mortality Threshold (%)"
+msgstr "حد نفوق الذكور (%)"
+
+# Added from optima_poultry
+msgid "Male Standard Weight (g)"
+msgstr "الوزن المعياري للذكور (جم)"
+
+# Added from optima_poultry
+msgid "Male average weight (g)"
+msgstr "متوسط وزن الذكور (جم)"
+
+# Added from optima_poultry
+msgid "Male cumulative mortality {0}% is above the {1}% threshold."
+msgstr "النفوق التراكمي للذكور {0}% أعلى من الحد {1}%."
+
+# Added from optima_poultry
+msgid "Male standard: line {0}."
+msgstr "معيار الذكور: الخط {0}."
+
+# Added from optima_poultry
+msgid "Male standard: no line for {0} in the workbook, used {1}."
+msgstr "معيار الذكور: لا يوجد خط لـ {0} في الملف، استُخدم {1}."
+
+# Added from optima_poultry
+msgid "Males"
+msgstr "الذكور"
+
+# Added from optima_poultry
+msgid "Males Added (Spiking)"
+msgstr "ذكور مضافة (Spiking)"
+
+# Added from optima_poultry
+msgid "Males Alive"
+msgstr "الذكور الحية"
+
+# Added from optima_poultry
+msgid "Males Housed"
+msgstr "الذكور المسكّنة"
+
+# Added from optima_poultry
+msgid "Males Left"
+msgstr "الذكور المتبقية"
+
+# Added from optima_poultry
+msgid "Males Weighed"
+msgstr "الذكور الموزونة"
+
+# Added from optima_poultry
+msgid "Males added to the flock are not imported"
+msgstr "الذكور المضافة إلى القطيع لا تُستورد"
+
+# Added from optima_poultry
+msgid "Malpositioned"
+msgstr "وضع خاطئ للجنين"
+
+# Added from optima_poultry
+msgid "Management"
+msgstr "الإدارة"
+
+# Added from optima_poultry
+msgid "Mandatory"
+msgstr "إلزامي"
+
+# Added from optima_poultry
+msgid "Map the workbook's houses to sheds first."
+msgstr "اربط عنابر الملف بعنابر النظام أولاً."
+
+# Added from optima_poultry
+msgid "Marek's Disease"
+msgstr "مرض ماريك"
+
+# Added from optima_poultry
+msgid "Margin = Total Revenue − Total Cost"
+msgstr "الهامش = إجمالي الإيراد − إجمالي التكلفة"
+
+# Added from optima_poultry
+msgid "Max Backdate Days"
+msgstr "أقصى أيام للإدخال بتاريخ سابق"
+
+# Added from optima_poultry
+msgid "Max Temp (C)"
+msgstr "الحرارة العظمى (م)"
+
+# Added from optima_poultry
+msgid "Max Weight (g)"
+msgstr "أقصى وزن (جم)"
+
+# Added from optima_poultry
+msgid "Max temp (C)"
+msgstr "الحرارة العظمى (م)"
+
+# Added from optima_poultry
+msgid "Medication"
+msgstr "العلاج"
+
+# Added from optima_poultry
+msgid "Medication Entry"
+msgstr "قيد العلاج"
+
+# Added from optima_poultry
+msgid "Medication and Withdrawal"
+msgstr "العلاج وفترة السحب"
+
+# Added from optima_poultry
+msgid "Message"
+msgstr "الرسالة"
+
+# Added from optima_poultry
+msgid "Mid Dead (day 8-14)"
+msgstr "النافق المتوسط (اليوم 8-14)"
+
+# Added from optima_poultry
+msgid "Min Temp (C)"
+msgstr "الحرارة الصغرى (م)"
+
+# Added from optima_poultry
+msgid "Min Weight (g)"
+msgstr "أقل وزن (جم)"
+
+# Added from optima_poultry
+msgid "Min temp (C)"
+msgstr "الحرارة الصغرى (م)"
+
+# Added from optima_poultry
+msgid "Minimum Characters"
+msgstr "الحد الأدنى للأحرف"
+
+# Added from optima_poultry
+msgid "Misshapen / Double Yolk"
+msgstr "مشوه / مزدوج الصفار"
+
+# Added from optima_hr
+msgid "Missing Company Settings In Optima HR Setting : {0}"
+msgstr "إعدادات الشركة المفقودة في إعدادات التطبيق: {0}"
+
+# Added from optima_poultry
+msgid "Missing — click to enter"
+msgstr "ناقص، اضغط للإدخال"
+
+# Added from optima_poultry
+msgid "Modules, tiers, alert thresholds, costing"
+msgstr "الوحدات والمستويات وحدود التنبيه واحتساب التكلفة"
+
+# Added from optima_hr
+msgid "Mon"
+msgstr "اثنين"
+
+# Added from optima_hr
+msgid "Month View"
+msgstr "العرض الشهري"
+
+# Added from optima_poultry
+msgid "More chicks than eggs set."
+msgstr "عدد الكتاكيت أكبر من البيض المحمّل."
+
+# Added from optima_poultry
+msgid "More hatching eggs than eggs laid: set to the eggs laid"
+msgstr "بيض التفقيس أكثر من البيض المنتج: عُدّل إلى البيض المنتج"
+
+# Added from optima_zatca
+msgid "More info"
+msgstr "مزيد من المعلومات"
+
+# Added from optima_poultry
+msgid "More than 5% of the flock lost in a day"
+msgstr "فقد أكثر من 5% من القطيع في يوم واحد"
+
+# Added from optima_poultry
+msgid "More than hatched"
+msgstr "أكثر من الفاقس"
+
+# Added from optima_poultry
+msgid "Mortality"
+msgstr "النفوق"
+
+# Added from optima_poultry
+msgid "Mortality %"
+msgstr "النفوق %"
+
+# Added from optima_poultry
+msgid "Mortality % = (Died + Culled) ÷ Birds Placed × 100"
+msgstr "النفوق % = (النافق + المفروز) ÷ الطيور المسكّنة × 100"
+
+# Added from optima_poultry
+msgid "Mortality % Today"
+msgstr "نفوق اليوم %"
+
+# Added from optima_poultry
+msgid "Mortality % Today = (Mortality + Culls) ÷ Opening Qty × 100"
+msgstr "نفوق اليوم % = (النفوق + الفرز) ÷ الكمية الافتتاحية × 100"
+
+# Added from optima_poultry
+msgid "Mortality / Culls"
+msgstr "النفوق / الفرز"
+
+# Added from optima_poultry
+msgid "Mortality Analysis"
+msgstr "تحليل النفوق"
+
+# Added from optima_poultry
+msgid "Mortality Detail"
+msgstr "تفاصيل النفوق"
+
+# Added from optima_poultry
+msgid "Mortality Details"
+msgstr "تفاصيل النفوق"
+
+# Added from optima_poultry
+msgid "Mortality Expense Account"
+msgstr "حساب مصروف النفوق"
+
+# Added from optima_poultry
+msgid "Mortality Reason"
+msgstr "سبب النفوق"
+
+# Added from optima_poultry
+msgid "Mortality Spike Threshold (%/day)"
+msgstr "حد قفزة النفوق (%/يوم)"
+
+# Added from optima_poultry
+msgid "Mortality Stock Entry"
+msgstr "حركة مخزون النفوق"
+
+# Added from optima_poultry
+msgid "Mortality Today"
+msgstr "النفوق اليوم"
+
+# Added from optima_poultry
+msgid "Mortality and culls by reason"
+msgstr "النفوق والفرز حسب السبب"
+
+# Added from optima_poultry
+msgid "Mortality and feed. Everything else is derived"
+msgstr "النفوق والعلف، وكل ما عداهما محسوب"
+
+# Added from optima_poultry
+msgid "Mortality {0}% today is above the alert limit of {1}%."
+msgstr "نفوق اليوم {0}% أعلى من حد التنبيه {1}%."
+
+# Added from optima_poultry
+msgid "Mortality {0}% today is above the {1}% spike threshold."
+msgstr "نفوق اليوم {0}% أعلى من حد القفزة {1}%."
+
+# Added from optima_poultry
+msgid "Mostly <b>early dead</b> (day 1-7)"
+msgstr "أغلبه <b>نافق مبكر</b> (اليوم 1-7)"
+
+# Added from optima_poultry
+msgid "Mostly <b>infertile</b>"
+msgstr "أغلبه <b>غير مخصب</b>"
+
+# Added from optima_poultry
+msgid "Mostly <b>late dead</b> (day 15-18)"
+msgstr "أغلبه <b>نافق متأخر</b> (اليوم 15-18)"
+
+# Added from optima_poultry
+msgid "Moved from {0} to {1}"
+msgstr "نقل من {0} إلى {1}"
+
+# Added from optima_poultry
+msgid "Moved to the production house(s) on {0}; imported from a breeder workbook."
+msgstr "نُقل إلى عنبر (عنابر) الإنتاج في {0}؛ مستورد من ملف أمهات."
+
+# Added from optima_poultry
+msgid "Multi Stage"
+msgstr "متعددة المراحل"
+
+# Added from optima_zatca
+msgid "Multiple CRNs"
+msgstr "سجلات تجارية متعددة"
+
+# Added from core (old optima_zatca Arabic)
+msgid "My Settings"
+msgstr "إعداداتي"
+
+# Added from optima_poultry
+msgid "My sheds"
+msgstr "عنابري"
+
+# Added from optima_zatca
+msgid "National ID"
+msgstr "الهوية الوطنية"
+
+# Added from optima_zatca
+msgid "National address"
+msgstr "العنوان الوطني"
+
+# Added from optima_hr
+msgid "Nationality"
+msgstr "الجنسية"
+
+# Added from optima_poultry
+msgid "Native"
+msgstr "بلدي"
+
+# Added from optima_poultry
+msgid "Network"
+msgstr "الشبكة"
+
+# Added from optima_poultry
+msgid "New Breakout Analysis"
+msgstr "تحليل جديد للبيض غير الفاقس"
+
+# Added from core (old optima_zatca Arabic)
+msgid "New Customer"
+msgstr "عميل جديد"
+
+# Added from optima_poultry
+msgid "New Daily Entry"
+msgstr "يومية جديدة"
+
+# Added from optima_poultry
+msgid "New Egg Setting"
+msgstr "تحميل بيض جديد"
+
+# Added from optima_poultry
+msgid "New Flock"
+msgstr "قطيع جديد"
+
+# Added from optima_poultry
+msgid "New Purchase Receipt"
+msgstr "إشعار استلام مشتريات جديد"
+
+# Added from optima_poultry
+msgid "New Sales Invoice"
+msgstr "فاتورة مبيعات جديدة"
+
+# Added from optima_poultry
+msgid "New entry"
+msgstr "إدخال جديد"
+
+# Added from optima_zatca
+msgid "New sales invoice"
+msgstr "فاتورة مبيعات جديدة"
+
+# Added from optima_poultry
+msgid "Newcastle Disease"
+msgstr "مرض نيوكاسل"
+
+# Added from optima_poultry
+msgid "Newcastle Suspected"
+msgstr "اشتباه نيوكاسل"
+
+# Added from optima_poultry
+msgid "Next"
+msgstr "التالي"
+
+# Added from optima_poultry
+msgid "Next 7 Days"
+msgstr "الأيام السبعة القادمة"
+
+# Added from optima_zatca
+msgid "No Optima Zatca Setting of commercial register {0} is ticked Use for Invoices"
+msgstr "لا يوجد إعداد Optima Zatca للسجل التجاري {0} محدد عليه خيار استخدام للفواتير"
+
+# Added from optima_poultry
+msgid "No Prophylaxis sheet."
+msgstr "لا يوجد شيت برنامج التحصين."
+
+# Added from optima_hr
+msgid "No Shifts assigned for Employee: {0} in time: {1}"
+msgstr "لا يوجد تعين للورديات عند الموظف {0} في الوقت {1}"
+
+# Added from optima_poultry
+msgid "No active flock is assigned to you."
+msgstr "لا يوجد قطيع نشط مخصص لك."
+
+# Added from optima_poultry
+msgid "No active flocks of this type."
+msgstr "لا توجد قطعان نشطة من هذا النوع."
+
+# Added from optima_poultry
+msgid "No active flocks."
+msgstr "لا توجد قطعان نشطة."
+
+# Added from optima_hr
+msgid "No address added yet."
+msgstr "لا عناويين مضافة"
+
+# Added from optima_poultry
+msgid "No alerts raised in the last 7 days."
+msgstr "لا توجد تنبيهات في آخر 7 أيام."
+
+# Added from optima_poultry
+msgid "No alerts. Every shed is within its standard."
+msgstr "لا توجد تنبيهات. كل العنابر ضمن معيارها."
+
+# Added from optima_poultry
+msgid "No breakout recorded yet."
+msgstr "لم يُسجل تحليل للبيض غير الفاقس بعد."
+
+# Added from optima_hr
+msgid "No contacts added yet."
+msgstr "لا جهات اتصال مضافة"
+
+# Added from optima_poultry
+msgid "No daily entries recorded for this flock yet."
+msgstr "لم تُسجل يوميات لهذا القطيع بعد."
+
+# Added from optima_poultry
+msgid "No data yet."
+msgstr "لا توجد بيانات بعد."
+
+# Added from optima_poultry
+msgid "No deaths, feed as last approved day: {0} kg"
+msgstr "بدون نفوق، والعلف مثل آخر يوم معتمد: {0} كجم"
+
+# Added from optima_poultry
+msgid "No eggs in store."
+msgstr "لا يوجد بيض في المخزن."
+
+# Added from optima_poultry
+msgid "No entries yet."
+msgstr "لا توجد يوميات بعد."
+
+# Added from optima_poultry
+msgid "No feed issued."
+msgstr "لم يُصرف علف."
+
+# Added from optima_poultry
+msgid "No file"
+msgstr "لا يوجد ملف"
+
+# Added from optima_poultry
+msgid "No flock has been closed yet."
+msgstr "لم يُغلق أي قطيع بعد."
+
+# Added from optima_poultry
+msgid "No flocks yet."
+msgstr "لا توجد قطعان بعد."
+
+# Added from optima_poultry
+msgid "No flocks yet. Create one to see this view."
+msgstr "لا توجد قطعان بعد. أنشئ قطيعاً لترى هذه الشاشة."
+
+# Added from optima_poultry
+msgid "No medication recorded."
+msgstr "لا يوجد علاج مسجل."
+
+# Added from optima_poultry
+msgid "No mortality recorded."
+msgstr "لا يوجد نفوق مسجل."
+
+# Added from optima_poultry
+msgid "No vaccination plan for this flock."
+msgstr "لا توجد خطة تحصين لهذا القطيع."
+
+# Added from optima_poultry
+msgid "No weighing yet"
+msgstr "لا يوجد وزن بعد"
+
+# Added from optima_poultry
+msgid "None recorded yet"
+msgstr "لم يُسجَّل بعد"
+
+# Added from optima_zatca
+msgid "Not Connected"
+msgstr "غير مرتبط"
+
+# Added from optima_zatca
+msgid "Not connected"
+msgstr "غير مرتبط"
+
+# Added from optima_poultry
+msgid "Not entered"
+msgstr "لم تُدخل"
+
+# Added from optima_poultry
+msgid "Not permitted"
+msgstr "غير مسموح"
+
+# Added from optima_poultry
+msgid "Not sent – error"
+msgstr "لم تُرسل – خطأ"
+
+# Added from optima_poultry
+msgid "Not specified"
+msgstr "غير محدد"
+
+# Added from optima_poultry
+msgid "Not yet"
+msgstr "لم تتم بعد"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Note: On checking Is Mandatory the accounting dimension will become mandatory against that specific account for all accounting transactions"
+msgstr "ملاحظة: عند الفحص إلزامي ، سيصبح البعد المحاسبي إلزاميًا مقابل هذا الحساب المحدد لجميع المعاملات المحاسبية"
+
+# Added from optima_poultry
+msgid "Notes"
+msgstr "ملاحظات"
+
+# Added from optima_poultry
+msgid "Notes and Alerts"
+msgstr "الملاحظات والتنبيهات"
+
+# Added from optima_poultry
+msgid "Nothing found for {0}. Enter a lot (batch) number, a flock or a document number."
+msgstr "لا توجد نتيجة لـ {0}. أدخل رقم تشغيلة أو قطيع أو رقم مستند."
+
+# Added from optima_poultry
+msgid "Nothing found."
+msgstr "لا توجد نتيجة."
+
+# Added from optima_poultry
+msgid "Nothing has left this point yet."
+msgstr "لم يخرج شيء من هذه النقطة بعد."
+
+# Added from optima_poultry
+msgid "Nothing hatched yet."
+msgstr "لم يفقس شيء بعد."
+
+# Added from optima_poultry
+msgid "Nothing here. Good."
+msgstr "لا شيء هنا، وهذا جيد."
+
+# Added from optima_poultry
+msgid "Nothing in stock."
+msgstr "لا يوجد شيء في المخزون."
+
+# Added from optima_poultry
+msgid "Nothing in this period."
+msgstr "لا شيء في هذه الفترة."
+
+# Added from optima_poultry
+msgid "Nothing incubating."
+msgstr "لا يوجد بيض في التحضين."
+
+# Added from optima_poultry
+msgid "Nothing new today"
+msgstr "لا جديد اليوم"
+
+# Added from optima_poultry
+msgid "Nothing overdue. Every planned dose is done."
+msgstr "لا يوجد متأخر. تم إعطاء كل الجرعات المخططة."
+
+# Added from optima_poultry
+msgid "Nothing recorded yet."
+msgstr "لم يُسجل شيء بعد."
+
+# Added from optima_poultry
+msgid "Nothing waiting for approval."
+msgstr "لا يوجد ما ينتظر الاعتماد."
+
+# Added from optima_poultry
+msgid "Nothing yet."
+msgstr "لا شيء بعد."
+
+# Added from optima_poultry
+msgid "Notifiable Disease"
+msgstr "مرض واجب الإبلاغ"
+
+# Added from optima_poultry
+msgid "Number"
+msgstr "الرقم"
+
+# Added from optima_poultry
+msgid "Nutrition of breeders"
+msgstr "تغذية الأمهات"
+
+# Added from optima_zatca
+msgid "OTP for {0}"
+msgstr "رمز التحقق لـ {0}"
+
+# Added from optima_zatca
+msgid "OTP must be 6 digits"
+msgstr "يجب أن يتكون رمز التحقق من 6 أرقام"
+
+# Added from optima_poultry
+msgid "Occupancy %"
+msgstr "نسبة الإشغال %"
+
+# Added from optima_poultry
+msgid "Occupied"
+msgstr "مشغول"
+
+# Added from optima_poultry
+msgid "Offline"
+msgstr "غير متصل بالإنترنت"
+
+# Added from optima_poultry
+msgid "Offline: last update {0}"
+msgstr "بدون اتصال: آخر تحديث {0}"
+
+# Added from optima_poultry
+msgid "Once per site, in this order."
+msgstr "مرة واحدة لكل موقع، بهذا الترتيب."
+
+# Added from optima_poultry
+msgid "One action does seven things."
+msgstr "إجراء واحد يقوم بسبعة أشياء."
+
+# Added from optima_zatca
+msgid "One code per commercial register, from the Fatoora portal."
+msgstr "رمز واحد لكل سجل تجاري، من بوابة فاتورة."
+
+# Added from optima_zatca
+msgid "One code per commercial register, from the Fatoora simulation portal."
+msgstr "رمز واحد لكل سجل تجاري، من بوابة المحاكاة في فاتورة."
+
+# Added from optima_zatca
+msgid "One commercial register"
+msgstr "سجل تجاري واحد"
+
+# Added from optima_poultry
+msgid "One flock, end to end, against its standard"
+msgstr "قطيع واحد من البداية للنهاية مقابل معياره"
+
+# Added from optima_poultry
+msgid "One generated phase of the live demo: done, or failed and rolled back."
+msgstr "فترة واحدة مولّدة من العرض الحي: تمت، أو فشلت وأُلغيت بالكامل."
+
+# Added from optima_poultry
+msgid "One per flock per day. Enter only what you have."
+msgstr "واحدة لكل قطيع في اليوم. أدخل ما لديك فقط."
+
+# Added from optima_poultry
+msgid "One place for sales, purchases, stock and every other screen."
+msgstr "مكان واحد للمبيعات والمشتريات والمخزون وكل الشاشات الأخرى."
+
+# Added from optima_poultry
+msgid "One shed, one warehouse, one flock"
+msgstr "عنبر واحد ومستودع واحد وقطيع واحد"
+
+# Added from optima_poultry
+msgid "One {0} house per workbook."
+msgstr "عنبر {0} واحد لكل ملف."
+
+# Added from optima_poultry
+msgid "Online"
+msgstr "متصل بالإنترنت"
+
+# Added from optima_zatca
+msgid "Only a setting with a production CSID can be used for invoices"
+msgstr "لا يُستخدم للفواتير إلا إعداد لديه شهادة CSID للإنتاج"
+
+# Added from optima_poultry
+msgid "Only a supervisor can approve daily entries."
+msgstr "اعتماد اليوميات للمشرف فقط."
+
+# Added from optima_poultry
+msgid "Only an entry that is not approved can be returned."
+msgstr "لا تُعاد إلا يومية غير معتمدة."
+
+# Added from optima_poultry
+msgid "Only letters and digits count, in any language. Dots, dashes and spaces do not."
+msgstr "تُحسب الحروف والأرقام فقط بأي لغة، ولا تُحسب النقاط والشرطات والمسافات."
+
+# Added from optima_poultry
+msgid "Open Alerts (7 Days)"
+msgstr "التنبيهات المفتوحة (7 أيام)"
+
+# Added from optima_poultry
+msgid "Open Flock"
+msgstr "فتح القطيع"
+
+# Added from optima_poultry
+msgid "Open Flock 360"
+msgstr "فتح القطيع 360"
+
+# Added from optima_poultry
+msgid "Open Flock List"
+msgstr "فتح قائمة القطعان"
+
+# Added from optima_poultry
+msgid "Open it when"
+msgstr "افتحها عندما"
+
+# Added from optima_poultry
+msgid "Open the <b>Control Tower</b>. Red cards first — an alert fired or the flock cannot be sold. Amber means today's entry is not in yet."
+msgstr "افتح <b>برج المراقبة</b>. البطاقات الحمراء أولاً: صدر تنبيه أو لا يجوز بيع القطيع. البرتقالي يعني أن يومية اليوم لم تُدخل بعد."
+
+# Added from optima_poultry
+msgid "Open the <b>Daily Entry Board</b> and fill any gaps from yesterday. A grey square is a day nobody recorded; click it to enter that day."
+msgstr "افتح <b>لوحة الإدخال اليومي</b> واملأ أي فراغ من الأمس. المربع الرمادي يوم لم يسجله أحد، اضغط عليه لإدخال ذلك اليوم."
+
+# Added from optima_poultry
+msgid "Opening History"
+msgstr "السجل الافتتاحي"
+
+# Added from optima_poultry
+msgid "Opening Qty"
+msgstr "الكمية الافتتاحية"
+
+# Added from optima_poultry
+msgid "Opening flock refers to unknown farm {0}"
+msgstr "القطيع الافتتاحي يشير إلى مزرعة غير معروفة {0}"
+
+# Added from optima_poultry
+msgid "Opening hatching eggs"
+msgstr "رصيد افتتاحي لبيض التفقيس"
+
+# Added from optima_poultry
+msgid "Optima Poultry"
+msgstr "أوبتيما للدواجن"
+
+# Added from optima_poultry
+msgid "Optional. A typed shed accepts only flocks of that type; Mixed or empty accepts any type."
+msgstr "اختياري. العنبر المحدد النوع يقبل قطعان نوعه فقط، والعنبر المتنوع أو بلا نوع يقبل أي نوع."
+
+# Added from optima_poultry
+msgid "Optional. Broiler, Layer, Rearing or Breeder allows only flocks of that type on the farm; Mixed or empty allows any type."
+msgstr "اختياري. نوع لاحم أو بياض أو تربية أو أمهات يسمح بقطعان ذلك النوع فقط في المزرعة، والمتنوعة أو بلا نوع تسمح بأي نوع."
+
+# Added from optima_poultry
+msgid "Optional. The live-bird item of the flocks (for their batch and later stock)."
+msgstr "اختياري. صنف الطيور الحية للقطعان (لتشغيلتها ولمخزونها لاحقاً)."
+
+# Added from optima_poultry
+msgid "Optional. Weekly weighing is enough."
+msgstr "اختياري. الوزن الأسبوعي يكفي."
+
+# Added from optima_poultry
+msgid "Other Areas"
+msgstr "أقسام أخرى"
+
+# Added from optima_poultry
+msgid "Other Eggs Grade"
+msgstr "درجة باقي البيض"
+
+# Added from optima_zatca
+msgid "Other ID"
+msgstr "رقم اخر"
+
+# Added from optima_poultry
+msgid "Outside the alert limits"
+msgstr "خارج حدود التنبيه"
+
+# Added from optima_poultry
+msgid "Outside the plausible range: left out"
+msgstr "خارج المدى المعقول: لم يُحتسب"
+
+# Added from optima_poultry
+msgid "Overdue (days)"
+msgstr "التأخير (أيام)"
+
+# Added from optima_poultry
+msgid "Overdue Vaccinations"
+msgstr "التحصينات المتأخرة"
+
+# Added from optima_poultry
+msgid "Overdue — give these first"
+msgstr "متأخر، أعطها أولاً"
+
+# Added from optima_poultry
+msgid "Own Farm"
+msgstr "مزرعة ذاتية"
+
+# Added from optima_poultry
+msgid "Own Hatchery"
+msgstr "مفقس ذاتي"
+
+# Added from core (old optima_zatca Arabic)
+msgid "PRLE-.####"
+msgstr "PRLE -. ####"
+
+# Added from optima_poultry
+msgid "Parent Flock Age (weeks)"
+msgstr "عمر قطيع الأمهات (أسابيع)"
+
+# Added from optima_zatca
+msgid "Passport ID"
+msgstr "رقم جواز السفر"
+
+# Added from optima_poultry
+msgid "Peak Production %"
+msgstr "ذروة الإنتاج %"
+
+# Added from optima_hr
+msgid "Penalty"
+msgstr "الجزاء"
+
+# Added from optima_hr
+msgid "Penalty Description"
+msgstr "وصف الجزاء"
+
+# Added from optima_hr
+msgid "Penalty Type"
+msgstr "نوع الجزاء"
+
+# Added from optima_poultry
+msgid "Percentages"
+msgstr "النسب"
+
+# Added from optima_poultry
+msgid "Performance vs Standard"
+msgstr "الأداء مقابل المعيار"
+
+# Added from optima_zatca
+msgid "Phase 1"
+msgstr "المرحلة الأولى"
+
+# Added from optima_zatca
+msgid "Phase 2"
+msgstr "المرحلة الثانية"
+
+# Added from optima_poultry
+msgid "Photo of a problem (optional)"
+msgstr "صورة لمشكلة (اختياري)"
+
+# Added from optima_poultry
+msgid "Pick the customer."
+msgstr "اختر العميل."
+
+# Added from optima_poultry
+msgid "Pick the destination farm."
+msgstr "اختر المزرعة المستلمة."
+
+# Added from optima_poultry
+msgid "Pipped, Not Hatched"
+msgstr "نقر القشرة ولم يفقس"
+
+# Added from optima_poultry
+msgid "Place Flock"
+msgstr "تسكين القطيع"
+
+# Added from optima_poultry
+msgid "Place a flock"
+msgstr "تسكين قطيع"
+
+# Added from optima_poultry
+msgid "Place {0} birds in {1}?<br><br>This creates the batch, snapshots the breed standard, opens the costing project, generates the vaccination plan, marks the shed occupied and receives the chicks into stock."
+msgstr "تسكين {0} طائر في {1}؟<br><br>سيتم إنشاء التشغيلة، وتثبيت معيار السلالة، وفتح مشروع التكلفة، وإنشاء خطة التحصين، وتعليم العنبر مشغولاً، واستلام الكتاكيت في المخزون."
+
+# Added from optima_poultry
+msgid "Placed"
+msgstr "مسكّن"
+
+# Added from optima_poultry
+msgid "Placed Female"
+msgstr "الإناث المسكّنة"
+
+# Added from optima_poultry
+msgid "Placed Male"
+msgstr "الذكور المسكّنة"
+
+# Added from optima_poultry
+msgid "Placed On"
+msgstr "تاريخ التسكين"
+
+# Added from optima_poultry
+msgid "Placed Qty"
+msgstr "الكمية المسكّنة"
+
+# Added from optima_poultry
+msgid "Placed {0}"
+msgstr "سُكّن في {0}"
+
+# Added from optima_poultry
+msgid "Placement Date"
+msgstr "تاريخ التسكين"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Places"
+msgstr "أماكن"
+
+# Added from optima_poultry
+msgid "Placing flock..."
+msgstr "جارٍ تسكين القطيع..."
+
+# Added from optima_poultry
+msgid "Placing more birds than the shed's capacity gives a <b>warning, not a block</b> — overcrowding is a business decision. Placing a second flock in an occupied shed <b>is blocked</b>: all-in all-out is a biosecurity requirement."
+msgstr "تسكين طيور أكثر من سعة العنبر يعطي <b>تحذيراً لا منعاً</b>، فالكثافة الزائدة قرار إداري. أما تسكين قطيع ثانٍ في عنبر مشغول <b>فممنوع</b>، لأن الدخول الكلي والخروج الكلي شرط للأمن الحيوي."
+
+# Added from optima_poultry
+msgid "Placing {0} birds in a shed rated for {1}."
+msgstr "تسكين {0} طائر في عنبر سعته {1}."
+
+# Added from optima_poultry
+msgid "Plan"
+msgstr "الخطة"
+
+# Added from optima_hr
+msgid "Please Set {0} In Optima HR Setting"
+msgstr "يرجى ضبط {0} في إعدادات التطبيق"
+
+# Added from optima_poultry
+msgid "Post Stock Entries on Daily Entry"
+msgstr "ترحيل حركات المخزون من اليومية"
+
+# Added from optima_zatca
+msgid "Postal code"
+msgstr "الرمز البريدي"
+
+# Added from optima_zatca
+msgid "Postal code must be 5 digits"
+msgstr "يجب أن يتكون الرمز البريدي من 5 أرقام"
+
+# Added from optima_hr
+msgid "Posting Data"
+msgstr "الى تاريخ"
+
+# Added from optima_poultry
+msgid "Poultry"
+msgstr "الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Accounts"
+msgstr "حسابات الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Analytics"
+msgstr "تحليلات الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Control Tower"
+msgstr "برج مراقبة الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Daily Summary"
+msgstr "الملخص اليومي للدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Daily Summary {0}"
+msgstr "الملخص اليومي للدواجن {0}"
+
+# Added from optima_poultry
+msgid "Poultry Demo Day"
+msgstr "يوم عرض الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Disease"
+msgstr "أمراض الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Health"
+msgstr "صحة الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Manager"
+msgstr "مدير الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Medication"
+msgstr "أدوية الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Settings"
+msgstr "إعدادات الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Setup"
+msgstr "إعداد الدواجن"
+
+# Added from optima_poultry
+msgid "Poultry Worker"
+msgstr "عامل العنبر"
+
+# Added from optima_poultry
+msgid "Pre-warm Hours"
+msgstr "ساعات التسخين المسبق"
+
+# Added from optima_poultry
+msgid "Predation"
+msgstr "افتراس"
+
+# Added from optima_poultry
+msgid "Prescribed By"
+msgstr "وصفه"
+
+# Added from optima_poultry
+msgid "Preview Daily Summary"
+msgstr "معاينة الملخص اليومي"
+
+# Added from optima_poultry
+msgid "Print"
+msgstr "طباعة"
+
+# Added from optima_zatca
+msgid "Private Key"
+msgstr "مفتاح سري"
+
+# Added from optima_poultry
+msgid "Processing"
+msgstr "التجهيز"
+
+# Added from optima_poultry
+msgid "Product Lot"
+msgstr "تشغيلة المنتج"
+
+# Added from optima_poultry
+msgid "Production"
+msgstr "الإنتاج"
+
+# Added from optima_zatca
+msgctxt "onboarding"
+msgid "Production"
+msgstr "التشغيل الفعلي"
+
+# Added from optima_poultry
+msgid "Production Chain"
+msgstr "سلسلة الإنتاج"
+
+# Added from optima_poultry
+msgid "Production Deviation Threshold (%)"
+msgstr "حد انحراف الإنتاج (%)"
+
+# Added from optima_poultry
+msgid "Production Flock"
+msgstr "قطيع الإنتاج"
+
+# Added from optima_zatca
+msgid "Production certificate refused"
+msgstr "رُفض طلب شهادة الإنتاج"
+
+# Added from optima_poultry
+msgid "Production flock {0}: {1} days."
+msgstr "قطيع الإنتاج {0}: {1} يوماً."
+
+# Added from optima_poultry
+msgid "Production {0}% is below the standard {1}% by more than {2}%."
+msgstr "الإنتاج {0}% أقل من المعيار {1}% بأكثر من {2}%."
+
+# Added from optima_poultry
+msgid "Production {0}% is more than {1}% below the standard {2}% for day {3}."
+msgstr "الإنتاج {0}% أقل بأكثر من {1}% من المعيار {2}% لليوم {3}."
+
+# Added from optima_poultry
+msgid "Products Delivered"
+msgstr "المنتجات المسلّمة"
+
+# Added from optima_poultry
+msgid "Project"
+msgstr "المشروع"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Promotion"
+msgstr "ترقيه"
+
+# Added from optima_poultry
+msgid "Prophylaxis sheet: no vaccination table found."
+msgstr "شيت برنامج التحصين: لم يوجد جدول تحصينات."
+
+# Added from optima_poultry
+msgid "Prophylaxis {0} on {1}: a treatment, not a vaccination, skipped."
+msgstr "برنامج التحصين {0} في {1}: علاج وليس تحصيناً، تم تخطيه."
+
+# Added from optima_poultry
+msgid "Prophylaxis {0} on {1}: route «{2}» not recognised, skipped."
+msgstr "برنامج التحصين {0} في {1}: طريقة الإعطاء «{2}» غير معروفة، تم تخطيه."
+
+# Added from optima_poultry
+msgid "Prophylaxis {0}: no date, skipped."
+msgstr "برنامج التحصين {0}: بدون تاريخ، تم تخطيه."
+
+# Added from optima_poultry
+msgid "Prophylaxis {0}: no vaccine name, skipped."
+msgstr "برنامج التحصين {0}: بدون اسم لقاح، تم تخطيه."
+
+# Added from optima_zatca
+msgid "Public Key"
+msgstr "المفتاح العمومي"
+
+# Added from optima_poultry
+msgid "Pullet Chick Mash"
+msgstr "علف كتاكيت تربية ناعم"
+
+# Added from optima_poultry
+msgid "Pullet Grower Mash"
+msgstr "علف نامي تربية ناعم"
+
+# Added from optima_poultry
+msgid "Pullet Rearing Schedule"
+msgstr "جدول تحصين التربية"
+
+# Added from optima_poultry
+msgid "Purchase Receipts"
+msgstr "سندات الاستلام"
+
+# Added from optima_poultry
+msgid "Purchased DOC"
+msgstr "كتاكيت عمر يوم مشتراة"
+
+# Added from optima_poultry
+msgid "Purchases Today"
+msgstr "مشتريات اليوم"
+
+# Added from optima_poultry
+msgid "Purchases today"
+msgstr "مشتريات اليوم"
+
+# Added from optima_zatca
+msgid "QR code only"
+msgstr "رمز QR فقط"
+
+# Added from core (old optima_zatca Arabic)
+msgid "QZ Tray Connection Active!"
+msgstr "اتصال مشاهدة QZ بالموقع!"
+
+# Added from optima_poultry
+msgid "Qty"
+msgstr "الكمية"
+
+# Added from optima_poultry
+msgid "Qty (kg)"
+msgstr "الكمية (كجم)"
+
+# Added from optima_poultry
+msgid "Quantity (kg)"
+msgstr "الكمية (كجم)"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Quarter Day"
+msgstr "ربع يوم"
+
+# Added from optima_poultry
+msgid "Queued for {0} recipients"
+msgstr "أُضيف إلى قائمة الإرسال لـ {0} مستلمين"
+
+# Added from optima_poultry
+msgid "Raise <i>Max Backdate Days</i> in Poultry Settings."
+msgstr "ارفع <i>أقصى أيام للإدخال بتاريخ سابق</i> في إعدادات الدواجن."
+
+# Added from optima_poultry
+msgid "Rank"
+msgstr "مرتبة"
+
+# Added from optima_poultry
+msgid "Ranking batches by EEF, with cost per kg."
+msgstr "ترتيب الدفعات حسب مؤشر الكفاءة (EPEF)، مع تكلفة الكيلوجرام."
+
+# Added from optima_poultry
+msgid "Read Workbook"
+msgstr "قراءة الملف"
+
+# Added from optima_poultry
+msgid "Read it when"
+msgstr "اقرأه عندما"
+
+# Added from optima_poultry
+msgid "Reading"
+msgstr "القراءة"
+
+# Added from optima_poultry
+msgid "Rearing"
+msgstr "تربية"
+
+# Added from optima_poultry
+msgid "Rearing Flock"
+msgstr "قطيع التربية"
+
+# Added from optima_poultry
+msgid "Rearing flock {0}: {1} days."
+msgstr "قطيع التربية {0}: {1} يوماً."
+
+# Added from optima_zatca
+msgid "Reason For issuance"
+msgstr "سبب صدور الفاتورة"
+
+# Added from optima_poultry
+msgid "Receipt Date"
+msgstr "تاريخ الاستلام"
+
+# Added from optima_poultry
+msgid "Receive Hatching Eggs"
+msgstr "استلام بيض التفقيس"
+
+# Added from optima_poultry
+msgid "Receive Into"
+msgstr "الاستلام في"
+
+# Added from optima_poultry
+msgid "Received at"
+msgstr "وقت الوصول"
+
+# Added from optima_poultry
+msgid "Received at the Hatchery"
+msgstr "المستلم في المفقس"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Recent"
+msgstr "حديث"
+
+# Added from optima_poultry
+msgid "Recent Daily Entries"
+msgstr "آخر اليوميات"
+
+# Added from optima_poultry
+msgid "Recent invoices"
+msgstr "آخر الفواتير"
+
+# Added from optima_poultry
+msgid "Recent medication"
+msgstr "آخر العلاجات"
+
+# Added from optima_poultry
+msgid "Recent purchase receipts"
+msgstr "آخر إشعارات استلام المشتريات"
+
+# Added from optima_poultry
+msgid "Recomputed, never incremented"
+msgstr "يُعاد حسابه ولا يُجمع تراكمياً"
+
+# Added from optima_poultry
+msgid "Record a <b>Medication Entry</b> and the system sets <b>withdrawal clear date = end date + withdrawal days</b>. Until that date the flock is flagged on every dashboard, listed in the Withdrawal Period Alert report, and <b>any Delivery Note or Sales Invoice carrying its batch is blocked on submit</b>, naming the drug and the date it clears."
+msgstr "سجّل <b>قيد علاج</b> فيحدد النظام <b>تاريخ انتهاء فترة السحب = تاريخ الانتهاء + أيام فترة السحب</b>. حتى ذلك التاريخ يظهر القطيع معلَّماً في كل اللوحات وفي تقرير تنبيه فترة السحب، و<b>يُمنع اعتماد أي إشعار تسليم أو فاتورة مبيعات تحمل تشغيلته</b> مع ذكر اسم الدواء وتاريخ انتهاء فترة السحب."
+
+# Added from optima_poultry
+msgid "Record a Medication"
+msgstr "تسجيل علاج"
+
+# Added from optima_poultry
+msgid "Record a Vaccination"
+msgstr "تسجيل تحصين"
+
+# Added from optima_poultry
+msgid "Record a normal day: no deaths, no culls, same feed as the last approved day?"
+msgstr "تسجيل يوم عادي: بدون نفوق ولا فرز، والعلف مثل آخر يوم معتمد؟"
+
+# Added from optima_poultry
+msgid "Record today's entries: mortality and feed at minimum."
+msgstr "سجّل يوميات اليوم: النفوق والعلف على الأقل."
+
+# Added from optima_poultry
+msgid "Recorded"
+msgstr "مسجل"
+
+# Added from optima_poultry
+msgid "Recorded For"
+msgstr "يُسجَّل لـ"
+
+# Added from optima_poultry
+msgid "Recorded with an alert"
+msgstr "مسجل مع تنبيه"
+
+# Added from optima_zatca
+msgid "Reference Invoice"
+msgstr "فاتورة مرجعية"
+
+# Added from optima_poultry
+msgid "References"
+msgstr "المراجع"
+
+# Added from optima_poultry
+msgid "Refresh"
+msgstr "تحديث"
+
+# Added from optima_poultry
+msgid "Region"
+msgstr "منطقة"
+
+# Added from optima_zatca
+msgid "Register your commercial registers and get certified for e-invoicing."
+msgstr "سجّل سجلاتك التجارية واحصل على شهادات الفوترة الإلكترونية."
+
+# Added from optima_zatca
+msgid "Registers you add appear here."
+msgstr "تظهر هنا السجلات التي تضيفها."
+
+# Added from optima_zatca
+msgid "Registration Type"
+msgstr "نوع الرخصة"
+
+# Added from optima_poultry
+msgid "Rejects exceed the eggs received."
+msgstr "المرفوض أكثر من البيض المستلم."
+
+# Added from optima_poultry
+msgid "Remarks"
+msgstr "ملاحظات"
+
+# Added from optima_poultry
+msgid "Removed at candling {0}"
+msgstr "مستبعد في الفحص الضوئي {0}"
+
+# Added from optima_hr
+msgid "Repeat Status"
+msgstr "حالة التكرار"
+
+# Added from optima_poultry
+msgid "Report"
+msgstr "التقرير"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Request"
+msgstr "طلب"
+
+# Added from optima_zatca
+msgid "Requesting compliance certificate"
+msgstr "جارٍ طلب شهادة الامتثال"
+
+# Added from optima_zatca
+msgid "Requesting production certificate"
+msgstr "جارٍ طلب شهادة الإنتاج"
+
+# Added from optima_poultry
+msgid "Requires Post Mortem"
+msgstr "يتطلب تشريحاً"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Restricted"
+msgstr "محدد"
+
+# Added from optima_poultry
+msgid "Result"
+msgstr "النتيجة"
+
+# Added from optima_zatca
+msgid "Resume {0}"
+msgstr "استكمال {0}"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Resync"
+msgstr "المزامنة"
+
+# Added from optima_poultry
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+# Added from optima_hr
+msgid "Return Amount"
+msgstr "المبلغ المسترد"
+
+# Added from optima_hr
+msgid "Return in One Payment"
+msgstr "استرداد دفعة واحدة"
+
+# Added from optima_poultry
+msgid "Returned for Correction"
+msgstr "أُعيدت للتصحيح"
+
+# Added from optima_poultry
+msgid "Returned for correction"
+msgstr "أُعيدت للتصحيح"
+
+# Added from optima_poultry
+msgid "Returned for correction: {0}"
+msgstr "أُعيدت للتصحيح: {0}"
+
+# Added from optima_poultry
+msgid "Returned to the worker."
+msgstr "أُعيدت إلى العامل."
+
+# Added from optima_poultry
+msgid "Revenue (30 Days)"
+msgstr "الإيراد (30 يوماً)"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Round Name"
+msgstr "اسم مستدير"
+
+# Added from optima_poultry
+msgid "Route"
+msgstr "طريقة الإعطاء"
+
+# Added from optima_hr
+msgid "Row {0}# Paid Amount cannot be greater than Final Result"
+msgstr "الصف {0}# لا يمكن أن يكون المبلغ المدفوع أكبر من النتيجة النهائية"
+
+# Added from optima_hr
+msgid "Row {0}# Paid Amount cannot be greater than Total Dues amount"
+msgstr "الصف {0}# لا يمكن أن يكون المبلغ المدفوع أكبر من إجمالي مبلغ المستحقات،"
+
+# Added from optima_poultry
+msgid "Row {0}: shed {1} belongs to another company."
+msgstr "السطر {0}: العنبر {1} تابع لشركة أخرى."
+
+# Added from optima_poultry
+msgid "Row {0}: shed {1} is a {2} shed, not a {3} house."
+msgstr "السطر {0}: العنبر {1} عنبر {2} وليس عنبر {3}."
+
+# Added from optima_poultry
+msgid "Rows Skipped"
+msgstr "الأسطر المتخطاة"
+
+# Added from optima_poultry
+msgid "Rule"
+msgstr "القاعدة"
+
+# Added from optima_poultry
+msgid "Runt / Weak Bird Culled"
+msgstr "فرز طائر متقزم / ضعيف"
+
+# Added from optima_zatca
+msgid "SAR"
+msgstr "الريال السعودي"
+
+# Added from optima_hr
+msgid "SSA Name"
+msgstr "اسم الحقل في تعين هيكل الرواتب"
+
+# Added from optima_hr
+msgid "Salary Component in Setting is required"
+msgstr "مكون الراتب في اعدادات التطبيق مطلوب"
+
+# Added from optima_hr
+msgid "Salary Effect"
+msgstr "مؤثرات الرواتب"
+
+# Added from optima_hr
+msgid "Salary Slip Export Configuration"
+msgstr "اعدادات تصدير المرتب"
+
+# Added from optima_poultry
+msgid "Sale blocked with a drug name"
+msgstr "منع البيع مع ذكر اسم دواء"
+
+# Added from optima_poultry
+msgid "Saleable"
+msgstr "صالح للبيع"
+
+# Added from optima_poultry
+msgid "Saleable %"
+msgstr "الصالح للبيع %"
+
+# Added from optima_poultry
+msgid "Saleable Chick %"
+msgstr "الكتاكيت الصالحة للبيع %"
+
+# Added from optima_poultry
+msgid "Saleable Chick % = Healthy Saleable Chicks ÷ Chicks Hatched × 100"
+msgstr "الكتاكيت الصالحة للبيع % = الكتاكيت السليمة الصالحة للبيع ÷ الكتاكيت الفاقسة × 100"
+
+# Added from optima_poultry
+msgid "Saleable Chicks"
+msgstr "الكتاكيت الصالحة للبيع"
+
+# Added from optima_poultry
+msgid "Saleable chick %"
+msgstr "الكتاكيت الصالحة للبيع %"
+
+# Added from optima_poultry
+msgid "Saleable ÷ hatched, after cripples and culls."
+msgstr "الصالح للبيع ÷ الفاقس، بعد استبعاد المعاق والمفروز."
+
+# Added from optima_poultry
+msgid "Sales"
+msgstr "المبيعات"
+
+# Added from optima_poultry
+msgid "Sales & Purchases"
+msgstr "المبيعات والمشتريات"
+
+# Added from optima_poultry
+msgid "Sales Invoice"
+msgstr "فاتورة مبيعات"
+
+# Added from optima_poultry
+msgid "Sales Today"
+msgstr "مبيعات اليوم"
+
+# Added from optima_poultry
+msgid "Sales today"
+msgstr "مبيعات اليوم"
+
+# Added from optima_poultry
+msgid "Sales, purchases, stock and every other screen in one place"
+msgstr "المبيعات والمشتريات والمخزون وكل الشاشات الأخرى في مكان واحد"
+
+# Added from optima_poultry
+msgid "Sales, purchases, stock and every screen"
+msgstr "المبيعات والمشتريات والمخزون وكل الشاشات"
+
+# Added from optima_poultry
+msgid "Sales, purchases, stock and every screen in one place"
+msgstr "المبيعات والمشتريات والمخزون وكل الشاشات في مكان واحد"
+
+# Added from optima_poultry
+msgid "Sales, {0} to {1}"
+msgstr "المبيعات من {0} إلى {1}"
+
+# Added from optima_poultry
+msgid "Sample"
+msgstr "العينة"
+
+# Added from optima_poultry
+msgid "Sample Size"
+msgstr "حجم العينة"
+
+# Added from optima_poultry
+msgid "Sample size (birds)"
+msgstr "حجم العينة (طائر)"
+
+# Added from optima_zatca
+msgctxt "onboarding"
+msgid "Sandbox"
+msgstr "بيئة المطورين"
+
+# Added from optima_hr
+msgid "Sat"
+msgstr "سبت"
+
+# Added from optima_poultry
+msgid "Save"
+msgstr "حفظ"
+
+# Added from optima_poultry
+msgid "Saved on device"
+msgstr "محفوظة على الجهاز"
+
+# Added from optima_poultry
+msgid "Saved on the device. It will be sent when there is signal."
+msgstr "حُفظت على الجهاز، وستُرسل عند توفر الشبكة."
+
+# Added from optima_poultry
+msgid "Saved. Sending to the supervisor…"
+msgstr "حُفظت، وجارٍ إرسالها للمشرف…"
+
+# Added from optima_poultry
+msgid "Saved: nothing new today."
+msgstr "حُفظت: لا جديد اليوم."
+
+# Added from optima_poultry
+msgid "Screen"
+msgstr "الشاشة"
+
+# Added from optima_poultry
+msgid "Screens"
+msgstr "الشاشات"
+
+# Added from optima_zatca
+msgid "Secondary no"
+msgstr "الرقم الفرعي"
+
+# Added from optima_zatca
+msgid "Secondary no is required"
+msgstr "الرقم الفرعي مطلوب"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Select Interview Round First"
+msgstr "حدد جولة المقابلة أولا"
+
+# Added from optima_poultry
+msgid "Select a flock."
+msgstr "اختر قطيعاً."
+
+# Added from optima_poultry
+msgid "Select a layer flock."
+msgstr "اختر قطيع بياض."
+
+# Added from optima_poultry
+msgid "Selected range"
+msgstr "الفترة المختارة"
+
+# Added from optima_poultry
+msgid "Send Daily Summary Now"
+msgstr "إرسال الملخص اليومي الآن"
+
+# Added from optima_poultry
+msgid "Send Daily Summary at 10:00"
+msgstr "إرسال الملخص اليومي الساعة 10:00"
+
+# Added from optima_poultry
+msgid "Send back"
+msgstr "إعادة"
+
+# Added from optima_poultry
+msgid "Send back to the worker"
+msgstr "إعادة للعامل"
+
+# Added from optima_zatca
+msgid "Send to ZATCA signs this commercial register's invoices with the one setting that has this ticked. Ticking it here unticks it on the register's other settings."
+msgstr "يوقّع الإرسال إلى الهيئة فواتير هذا السجل التجاري بالإعداد الوحيد المحدد عليه هذا الخيار. تحديده هنا يلغي تحديده في إعدادات السجل الأخرى."
+
+# Added from optima_poultry
+msgid "Sent back"
+msgstr "أُعيدت"
+
+# Added from optima_poultry
+msgid "Set Date"
+msgstr "تاريخ التحميل"
+
+# Added from optima_poultry
+msgid "Set up a farm"
+msgstr "إعداد مزرعة"
+
+# Added from optima_poultry
+msgid "Sets the withdrawal date that blocks sales"
+msgstr "يحدد تاريخ انتهاء فترة السحب الذي يمنع البيع قبله"
+
+# Added from optima_poultry
+msgid "Settable"
+msgstr "صالح للتحميل"
+
+# Added from optima_poultry
+msgid "Settable %"
+msgstr "الصالح للتحميل %"
+
+# Added from optima_poultry
+msgid "Settable % = Settable Eggs ÷ Eggs Received × 100 (after door grading)."
+msgstr "الصالح للتحميل % = البيض الصالح للتحميل ÷ البيض المستلم × 100 (بعد الفرز عند الاستلام)."
+
+# Added from optima_poultry
+msgid "Settable Eggs"
+msgstr "البيض الصالح للتحميل"
+
+# Added from optima_poultry
+msgid "Setter"
+msgstr "ماكينة التحضين"
+
+# Added from optima_poultry
+msgid "Setter Humidity %"
+msgstr "رطوبة ماكينة التحضين %"
+
+# Added from optima_poultry
+msgid "Setter Temp (C)"
+msgstr "حرارة ماكينة التحضين (م)"
+
+# Added from optima_poultry
+msgid "Setter temperature"
+msgstr "حرارة ماكينة التحضين"
+
+# Added from optima_poultry
+msgid "Setter temperature."
+msgstr "حرارة ماكينة التحضين."
+
+# Added from optima_poultry
+msgid "Setters and hatchers, capacity and staging"
+msgstr "ماكينات التحضين والفقس، والسعة والمراحل"
+
+# Added from optima_poultry
+msgid "Setting"
+msgstr "التحميل"
+
+# Added from optima_poultry
+msgid "Setting to dispatch, and the three numbers it is judged on."
+msgstr "من التحميل حتى الإرسال، والأرقام الثلاثة التي يُقاس بها."
+
+# Added from optima_poultry
+msgid "Setting, candling, hatch and chick dispatch"
+msgstr "التحميل والفحص الضوئي والفقس وإرسال الكتاكيت"
+
+# Added from optima_poultry
+msgid "Settlement"
+msgstr "التسوية"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Setup Wizard"
+msgstr "معالج الإعدادات"
+
+# Added from optima_poultry
+msgid "Sex"
+msgstr "الجنس"
+
+# Added from optima_poultry
+msgid "Sexed at Hatchery"
+msgstr "مُجنَّس في المفقس"
+
+# Added from optima_poultry
+msgid "Share of Losses %"
+msgstr "الحصة من الفاقد %"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Shared with everyone"
+msgstr "مشترك مع الجميع"
+
+# Added from optima_poultry
+msgid "Shed"
+msgstr "العنبر"
+
+# Added from optima_poultry
+msgid "Shed Code"
+msgstr "رمز العنبر"
+
+# Added from optima_poultry
+msgid "Shed Type"
+msgstr "نوع العنبر"
+
+# Added from optima_poultry
+msgid "Shed Utilisation and Downtime"
+msgstr "استغلال العنابر وأيام التوقف"
+
+# Added from optima_poultry
+msgid "Shed already holds active flock X"
+msgstr "العنبر به قطيع نشط X"
+
+# Added from optima_poultry
+msgid "Shed {0} already holds active flock {1}. All-in all-out is enforced."
+msgstr "العنبر {0} به القطيع النشط {1}. نظام الدخول الكلي والخروج الكلي مطبق."
+
+# Added from optima_poultry
+msgid "Shed {0} holds {1} flock {2}. Its type cannot be set to {3}."
+msgstr "العنبر {0} به قطيع {1} رقم {2}. لا يمكن جعل نوعه {3}."
+
+# Added from optima_poultry
+msgid "Shed {0} is a {1} shed. A {2} flock cannot be placed in it."
+msgstr "العنبر {0} عنبر {1}. لا يمكن تسكين قطيع {2} فيه."
+
+# Added from optima_poultry
+msgid "Shed {0} of this farm is of type {1}. The farm type cannot be {2}."
+msgstr "العنبر {0} في هذه المزرعة من نوع {1}. لا يمكن أن يكون نوع المزرعة {2}."
+
+# Added from optima_poultry
+msgid "Sheds Needing Attention"
+msgstr "عنابر تحتاج انتباهاً"
+
+# Added from optima_poultry
+msgid "Sheds Occupied"
+msgstr "العنابر المشغولة"
+
+# Added from optima_poultry
+msgid "Sheds and standards updated"
+msgstr "آخر تحديث للعنابر والمعايير"
+
+# Added from optima_poultry
+msgid "Sheds that need attention"
+msgstr "عنابر تحتاج انتباهاً"
+
+# Added from optima_poultry
+msgid "Sheds with an Alert"
+msgstr "عنابر عليها تنبيه"
+
+# Added from optima_poultry
+msgid "Sheet {0} does not have the expected columns."
+msgstr "الشيت {0} لا يحتوي على الأعمدة المتوقعة."
+
+# Added from optima_zatca
+msgid "Short Address"
+msgstr "العنوان المختصر"
+
+# Added from optima_zatca
+msgid "Short address"
+msgstr "العنوان المختصر"
+
+# Added from optima_zatca
+msgid "Short address is required"
+msgstr "العنوان المختصر مطلوب"
+
+# Added from optima_zatca
+msgctxt "onboarding"
+msgid "Simulation"
+msgstr "المحاكاة"
+
+# Added from optima_poultry
+msgid "Single Stage"
+msgstr "مرحلة واحدة"
+
+# Added from optima_poultry
+msgid "Sites, capacity and biosecurity zone"
+msgstr "المواقع والسعة ومنطقة الأمن الحيوي"
+
+# Added from optima_poultry
+msgid "Slat"
+msgstr "أرضية شرائح"
+
+# Added from optima_poultry
+msgid "Slaughter"
+msgstr "الذبح"
+
+# Added from optima_poultry
+msgid "Slaughter output to {0}"
+msgstr "إنتاج المسلخ إلى {0}"
+
+# Added from optima_poultry
+msgid "Smothering"
+msgstr "الاختناق بالتكدس"
+
+# Added from optima_poultry
+msgid "Sold and bought today, this week, this month"
+msgstr "المباع والمشترى اليوم وهذا الأسبوع وهذا الشهر"
+
+# Added from optima_poultry
+msgid "Source"
+msgstr "المصدر"
+
+# Added from optima_poultry
+msgid "Source Breeder Flock"
+msgstr "قطيع الأمهات المصدر"
+
+# Added from optima_poultry
+msgid "Source Flock"
+msgstr "القطيع المصدر"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Source and Rating"
+msgstr "المصدر و التقييم"
+
+# Added from optima_poultry
+msgid "Spray"
+msgstr "رش"
+
+# Added from optima_poultry
+msgid "Standard %"
+msgstr "المعيار %"
+
+# Added from optima_poultry
+msgid "Standard Chick Weight (g)"
+msgstr "وزن الكتكوت المعياري (جم)"
+
+# Added from optima_poultry
+msgid "Standard ERPNext"
+msgstr "ERPNext القياسي"
+
+# Added from optima_poultry
+msgid "Standard FCR"
+msgstr "معامل التحويل المعياري (FCR)"
+
+# Added from optima_poultry
+msgid "Standard Fertility %"
+msgstr "الخصوبة المعيارية %"
+
+# Added from optima_poultry
+msgid "Standard HD % (Same Age)"
+msgstr "نسبة الإنتاج المعيارية (HD%) عند العمر نفسه"
+
+# Added from optima_poultry
+msgid "Standard HDP"
+msgstr "نسبة الإنتاج المعيارية (HD%)"
+
+# Added from optima_poultry
+msgid "Standard HDP %"
+msgstr "نسبة الإنتاج المعيارية (HD%)"
+
+# Added from optima_poultry
+msgid "Standard Hatch of Set %"
+msgstr "الفقس المعياري من المحمّل %"
+
+# Added from optima_poultry
+msgid "Standard Hatching Egg %"
+msgstr "نسبة بيض التفقيس المعيارية (HE%)"
+
+# Added from optima_poultry
+msgid "Standard Hatching Eggs per Hen"
+msgstr "بيض التفقيس المعياري لكل دجاجة"
+
+# Added from optima_poultry
+msgid "Standard Mortality %"
+msgstr "النفوق المعياري %"
+
+# Added from optima_poultry
+msgid "Standard Name"
+msgstr "اسم المعيار"
+
+# Added from optima_poultry
+msgid "Standard Snapshot"
+msgstr "نسخة المعيار"
+
+# Added from optima_poultry
+msgid "Standard Weight"
+msgstr "الوزن المعياري"
+
+# Added from optima_poultry
+msgid "Standard Weight (g)"
+msgstr "الوزن المعياري (جم)"
+
+# Added from optima_poultry
+msgid "Standard by Age"
+msgstr "المعيار حسب العمر"
+
+# Added from optima_poultry
+msgid "Standard g"
+msgstr "المعيار جم"
+
+# Added from optima_poultry
+msgid "Standard {0}%"
+msgstr "المعيار {0}%"
+
+# Added from optima_poultry
+msgid "Standards are snapshotted"
+msgstr "المعايير مثبّتة"
+
+# Added from optima_hr
+msgid "Start Data"
+msgstr "من تاريخ"
+
+# Added from optima_poultry
+msgid "Start Here"
+msgstr "ابدأ من هنا"
+
+# Added from optima_hr
+msgid "Start Work Date cannot be less than End Work Date"
+msgstr "تاريخ بداية العمل لايمكن ان يكون اقل من تاريخ انتهاء العمل"
+
+# Added from optima_poultry
+msgid "Start here"
+msgstr "ابدأ من هنا"
+
+# Added from optima_poultry
+msgid "Starting Point"
+msgstr "نقطة البداية"
+
+# Added from optima_hr
+msgid "Status Must be Approved"
+msgstr "يجب الموافقة على الحالة"
+
+# Added from optima_poultry
+msgid "Std Cum Feed kg"
+msgstr "العلف التراكمي المعياري كجم"
+
+# Added from optima_poultry
+msgid "Std HDP %"
+msgstr "نسبة الإنتاج المعيارية (HD%)"
+
+# Added from optima_poultry
+msgid "Std Mort %"
+msgstr "النفوق المعياري %"
+
+# Added from optima_poultry
+msgid "Std Wt g"
+msgstr "الوزن المعياري جم"
+
+# Added from optima_poultry
+msgid "Still in Store"
+msgstr "ما زال في المخزن"
+
+# Added from optima_poultry
+msgid "Stock Balance disagrees with the flock"
+msgstr "أرصدة المخزون لا تطابق القطيع"
+
+# Added from optima_poultry
+msgid "Stock Entry {0} belongs to flock {1}."
+msgstr "قيد المخزون {0} يخص القطيع {1}."
+
+# Added from optima_poultry
+msgid "Stock Value"
+msgstr "قيمة المخزون"
+
+# Added from optima_poultry
+msgid "Stock on Hand"
+msgstr "المخزون الموجود"
+
+# Added from optima_poultry
+msgid "Storage Temp (C)"
+msgstr "حرارة التخزين (م)"
+
+# Added from optima_poultry
+msgid "Store Humidity %"
+msgstr "رطوبة المخزن %"
+
+# Added from optima_poultry
+msgid "Store Temp (C)"
+msgstr "حرارة المخزن (م)"
+
+# Added from optima_poultry
+msgid "Strain"
+msgstr "الخط"
+
+# Added from optima_poultry
+msgid "Strain Name"
+msgstr "اسم الخط"
+
+# Added from optima_zatca
+msgid "Street"
+msgstr "الشارع"
+
+# Added from optima_zatca
+msgid "Street is required"
+msgstr "الشارع مطلوب"
+
+# Added from optima_poultry
+msgid "Subcutaneous"
+msgstr "تحت الجلد"
+
+# Added from optima_hr
+msgid "Sun"
+msgstr "أحد"
+
+# Added from optima_poultry
+msgid "Supervisor Comment"
+msgstr "تعليق المشرف"
+
+# Added from optima_poultry
+msgid "Supervisor:"
+msgstr "المشرف:"
+
+# Added from optima_poultry
+msgid "Sync"
+msgstr "المزامنة"
+
+# Added from optima_poultry
+msgid "Sync now"
+msgstr "مزامنة الآن"
+
+# Added from optima_poultry
+msgid "Sync status"
+msgstr "حالة المزامنة"
+
+# Added from optima_poultry
+msgid "Syncing…"
+msgstr "جارٍ المزامنة…"
+
+# Added from optima_poultry
+msgid "System Manager"
+msgstr "مدير النظام"
+
+# Added from optima_poultry
+msgid "Table eggs collected"
+msgstr "بيض المائدة المجموع"
+
+# Added from optima_poultry
+msgid "Table eggs sold"
+msgstr "بيض المائدة المباع"
+
+# Added from optima_poultry
+msgid "Take photo"
+msgstr "التقاط صورة"
+
+# Added from optima_poultry
+msgid "Target curve a flock is measured against"
+msgstr "المنحنى المستهدف الذي يُقاس عليه القطيع"
+
+# Added from optima_zatca
+msgid "Tax ID missing for {} in the company document"
+msgstr "المعرّف الضريبي مفقود لـ {} في مستند الشركة"
+
+# Added from optima_zatca
+msgid "Tax Identification Number"
+msgstr "رقم التعريف الضريبي"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Telephony"
+msgstr "مكالمة تلفونية"
+
+# Added from optima_poultry
+msgid "Temperature, humidity, litter, light hours. Optional."
+msgstr "الحرارة والرطوبة والفرشة وساعات الإضاءة. اختياري."
+
+# Added from optima_zatca
+msgid "Test invoice rejected"
+msgstr "رُفضت فاتورة اختبار"
+
+# Added from optima_zatca
+msgid "Test invoice {0} of {1}"
+msgstr "فاتورة الاختبار {0} من {1}"
+
+# Added from optima_zatca
+msgid "Test invoices"
+msgstr "فواتير الاختبار"
+
+# Added from optima_poultry
+msgid "The <b>flock is the spine</b>. Feed, mortality, eggs, vaccines and cost all hang off it. Nothing is entered twice."
+msgstr "<b>القطيع هو العمود الفقري</b>. العلف والنفوق والبيض واللقاحات والتكلفة كلها ترتبط به، ولا يُدخل شيء مرتين."
+
+# Added from optima_poultry
+msgid "The Identity sheet has no female breed."
+msgstr "شيت البيانات الأساسية (Identity) لا يحتوي على سلالة الإناث."
+
+# Added from optima_poultry
+msgid "The Identity sheet has no flock hatch date."
+msgstr "شيت البيانات الأساسية (Identity) لا يحتوي على تاريخ فقس القطيع."
+
+# Added from optima_poultry
+msgid "The Identity sheet has no housing date or number of females housed."
+msgstr "شيت البيانات الأساسية (Identity) لا يحتوي على تاريخ التسكين أو عدد الإناث المسكّنة."
+
+# Added from optima_hr
+msgid "The Maximum Permission Hours {0}"
+msgstr "الحد الأقصى لساعات الأذونات {0}"
+
+# Added from optima_hr
+msgid "The Maximum Permsission Available {0}"
+msgstr "الحد الأقصى المسموح به من الأذونات {0}"
+
+# Added from optima_hr
+msgid "The Maximum Working Hours have been Exhausted {0}"
+msgstr "لقد تم استنفاد الحد الأقصى لساعات العمل {0}"
+
+# Added from optima_poultry
+msgid "The Standards sheet does not have the expected columns ({0})."
+msgstr "شيت المعايير لا يحتوي على الأعمدة المتوقعة ({0})."
+
+# Added from optima_poultry
+msgid "The Standards sheet is empty."
+msgstr "شيت المعايير فارغ."
+
+# Added from optima_poultry
+msgid "The app drives standard documents; it never replaces them."
+msgstr "النظام يُنشئ مستندات ERPNext القياسية ولا يستبدلها."
+
+# Added from optima_poultry
+msgid "The breed company's target weight / feed / eggs for each age (Cobb, Ross…). Your flock is always compared against it."
+msgstr "أهداف الشركة المنتجة للسلالة من الوزن والعلف والبيض لكل عمر (Cobb وRoss…). يُقارن قطيعك بها دائماً."
+
+# Added from optima_poultry
+msgid "The breed standard is frozen onto the flock at placement, so editing a master later never rewrites history."
+msgstr "يُثبَّت معيار السلالة على القطيع عند التسكين، فتعديل البيانات الأساسية لاحقاً لا يغيّر التاريخ."
+
+# Added from optima_poultry
+msgid "The breed standard's target weight for this age."
+msgstr "الوزن المستهدف في معيار السلالة لهذا العمر."
+
+# Added from optima_poultry
+msgid "The breeder flock workbook (.xls, .xlsx or .xlsm) with the Identity, Rearing data, Prod. Data, Standards and Prophylaxis sheets."
+msgstr "ملف إكسل قطيع الأمهات (.xls أو .xlsx أو .xlsm) وفيه شيتات Identity وRearing data وProd. Data والمعايير وProphylaxis."
+
+# Added from optima_poultry
+msgid "The breeder flock — males, mating ratio, age."
+msgstr "قطيع الأمهات: الذكور، ونسبة التزاوج، والعمر."
+
+# Added from optima_poultry
+msgid "The daily entry"
+msgstr "اليومية"
+
+# Added from optima_poultry
+msgid "The demo company abbreviation must be DEMO."
+msgstr "اختصار شركة العرض يجب أن يكون DEMO."
+
+# Added from optima_poultry
+msgid "The demo engine is switched off in Poultry Settings."
+msgstr "محرك العرض غير مفعّل في إعدادات الدواجن."
+
+# Added from optima_poultry
+msgid "The first mandatory number. Add a detail row to say why."
+msgstr "الرقم الإلزامي الأول. أضف سطر تفاصيل لتوضيح السبب."
+
+# Added from optima_poultry
+msgid "The five-minute morning routine."
+msgstr "روتين الصباح في خمس دقائق."
+
+# Added from optima_poultry
+msgid "The flock is inside a withdrawal window; the message gives the clear date."
+msgstr "القطيع داخل فترة السحب، والرسالة تذكر تاريخ انتهائها."
+
+# Added from optima_poultry
+msgid "The full cycle, step by step"
+msgstr "الدورة الكاملة خطوة بخطوة"
+
+# Added from optima_poultry
+msgid "The guide, with a button to every screen"
+msgstr "الدليل، مع زر لكل شاشة"
+
+# Added from optima_poultry
+msgid "The hatchery dispatch these chicks came from (traceability)."
+msgstr "إرسال المفقس الذي جاءت منه هذه الكتاكيت (للتتبع)."
+
+# Added from optima_poultry
+msgid "The highest-value control in the system."
+msgstr "أهم ضابط في النظام."
+
+# Added from optima_poultry
+msgid "The import is already running."
+msgstr "الاستيراد يعمل بالفعل."
+
+# Added from optima_poultry
+msgid "The import runs in the background. Reload the page to see the result."
+msgstr "الاستيراد يعمل في الخلفية. أعد تحميل الصفحة لرؤية النتيجة."
+
+# Added from optima_poultry
+msgid "The messages you are most likely to hit."
+msgstr "الرسائل التي ستقابلها غالباً."
+
+# Added from optima_poultry
+msgid "The morning check. Every flock as a card, worst first."
+msgstr "فحص الصباح. كل قطيع في بطاقة، والأسوأ أولاً."
+
+# Added from optima_poultry
+msgid "The screens"
+msgstr "الشاشات"
+
+# Added from optima_poultry
+msgid "The second. Enter <b>bags</b> — the system converts to kg."
+msgstr "الرقم الثاني. أدخل <b>الأكياس</b> ويحوّلها النظام إلى كيلوجرام."
+
+# Added from optima_poultry
+msgid "The spine - everything hangs off it"
+msgstr "العمود الفقري، وكل شيء يرتبط به"
+
+# Added from optima_poultry
+msgid "The standard explanation for hatchability variation"
+msgstr "التفسير المعتاد لتفاوت نسبة الفقس"
+
+# Added from optima_poultry
+msgid "The system will argue when"
+msgstr "سيعترض النظام عندما"
+
+# Added from optima_poultry
+msgid "The unhatched residue, opened and classified"
+msgstr "البيض غير الفاقس بعد فتحه وتصنيفه"
+
+# Added from optima_poultry
+msgid "The vaccination plan is generated at placement. Record the real event as a <b>Vaccination Entry</b> including the <b>vial batch and serial</b> — that is what an audit asks for. Submitting it closes the matching planned dose, so compliance reporting reflects reality."
+msgstr "تُنشأ خطة التحصين عند التسكين. سجّل ما حدث فعلاً في <b>قيد تحصين</b> مع <b>تشغيلة القارورة ورقمها التسلسلي</b>، فهذا ما يطلبه التدقيق. اعتماده يُغلق الجرعة المخططة المقابلة، فيعكس تقرير الالتزام الواقع."
+
+# Added from optima_poultry
+msgid "The workbook has no sheet {0}."
+msgstr "الملف لا يحتوي على شيت {0}."
+
+# Added from optima_poultry
+msgid "The workbook's count differs from its deaths and culls added up"
+msgstr "عدد الطيور في الملف يختلف عن مجموع النافق والمستبعد فيه"
+
+# Added from optima_zatca
+msgid "The {0} environment is not offered on this site"
+msgstr "البيئة {0} غير متاحة في هذا الموقع"
+
+# Added from optima_hr
+msgid "There is no leave due for this employee"
+msgstr "لايوجد مستحقات اجازات لهذا الموظف"
+
+# Added from optima_poultry
+msgid "These birds or eggs are inside a medication withdrawal period and cannot be sold:"
+msgstr "هذه الطيور أو البيض داخل فترة السحب ولا يجوز بيعها:"
+
+# Added from optima_zatca
+msgid "These details are already in a ZATCA certificate, so they are sent as they are."
+msgstr "هذه البيانات مضمَّنة في شهادة لدى الهيئة، لذا تُرسل كما هي."
+
+# Added from optima_poultry
+msgid "These eggs have been in store {0} days. Hatchability falls roughly a point a day past the first week."
+msgstr "هذا البيض في المخزن منذ {0} يوماً. تنخفض نسبة الفقس نقطة تقريباً عن كل يوم بعد الأسبوع الأول."
+
+# Added from optima_zatca
+msgid "This CRN is already added"
+msgstr "رقم السجل التجاري هذا مضاف مسبقًا"
+
+# Added from optima_zatca
+msgid "This CRN is already registered"
+msgstr "رقم السجل التجاري هذا مسجل مسبقًا"
+
+# Added from optima_poultry
+msgid "This app needs JavaScript."
+msgstr "هذا التطبيق يحتاج إلى JavaScript."
+
+# Added from optima_poultry
+msgid "This day is approved by the supervisor. Changes are no longer accepted."
+msgstr "اعتمد المشرف هذا اليوم، ولم يعد التعديل ممكناً."
+
+# Added from optima_poultry
+msgid "This entry is outside the alert limits. Write a remark: what happened and what was done."
+msgstr "هذه اليومية خارج حدود التنبيه. اكتب ملاحظة: ماذا حدث وما الإجراء الذي اتُّخذ."
+
+# Added from optima_poultry
+msgid "This entry was cancelled on the server. Your copy was not applied."
+msgstr "أُلغيت هذه اليومية في النظام، ولم تُطبَّق نسختك."
+
+# Added from optima_poultry
+msgid "This is the start of the chain."
+msgstr "هذه بداية السلسلة."
+
+# Added from optima_hr
+msgid "Thu"
+msgstr "خميس"
+
+# Added from optima_poultry
+msgid "Tier 1"
+msgstr "المستوى 1"
+
+# Added from optima_poultry
+msgid "Tier 1 = mortality and feed only. Tier 2 adds eggs, weight, water. Tier 3 adds environment."
+msgstr "المستوى 1 = النفوق والعلف فقط. المستوى 2 يضيف البيض والوزن والماء. المستوى 3 يضيف البيئة."
+
+# Added from optima_poultry
+msgid "Tier 2"
+msgstr "المستوى 2"
+
+# Added from optima_poultry
+msgid "Tier 3"
+msgstr "المستوى 3"
+
+# Added from optima_poultry
+msgid "Time the entry was saved on the phone"
+msgstr "وقت حفظ اليومية على الجوال"
+
+# Added from optima_poultry
+msgid "Time the server received it"
+msgstr "وقت وصولها إلى النظام"
+
+# Added from optima_poultry
+msgid "To"
+msgstr "إلى"
+
+# Added from optima_poultry
+msgid "To Date"
+msgstr "إلى تاريخ"
+
+# Added from optima_poultry
+msgid "To Farm"
+msgstr "إلى المزرعة"
+
+# Added from optima_poultry
+msgid "To Shed"
+msgstr "إلى العنبر"
+
+# Added from optima_hr
+msgid "To Time Must be Greater Than From Time"
+msgstr "يجب أن يكون بداية الوقت اكبر من نهاية الوقت"
+
+# Added from optima_poultry
+msgid "To approve"
+msgstr "للاعتماد"
+
+# Added from optima_poultry
+msgid "To {0}"
+msgstr "إلى {0}"
+
+# Added from optima_poultry
+msgid "Today"
+msgstr "اليوم"
+
+# Added from optima_poultry
+msgid "Today on the Farms"
+msgstr "اليوم في المزارع"
+
+# Added from optima_poultry
+msgid "Today per flock type, against the breed standard"
+msgstr "اليوم لكل نوع قطيع، مقابل معيار السلالة"
+
+# Added from optima_poultry
+msgid "Today's board"
+msgstr "لوحة اليوم"
+
+# Added from optima_poultry
+msgid "Today's entry is not in yet."
+msgstr "يومية اليوم لم تُدخل بعد."
+
+# Added from optima_poultry
+msgid "Today's entry not in yet"
+msgstr "يومية اليوم لم تُدخل بعد"
+
+# Added from optima_poultry
+msgid "Top customers"
+msgstr "أكبر العملاء"
+
+# Added from optima_poultry
+msgid "Top suppliers"
+msgstr "أكبر الموردين"
+
+# Added from optima_poultry
+msgid "Total Culls"
+msgstr "إجمالي الفرز"
+
+# Added from optima_poultry
+msgid "Total Eggs"
+msgstr "إجمالي البيض"
+
+# Added from optima_poultry
+msgid "Total Feed (kg)"
+msgstr "إجمالي العلف (كجم)"
+
+# Added from optima_poultry
+msgid "Total Live Weight (kg)"
+msgstr "إجمالي الوزن الحي (كجم)"
+
+# Added from optima_poultry
+msgid "Total Live Weight Sold (kg)"
+msgstr "إجمالي الوزن الحي المباع (كجم)"
+
+# Added from optima_poultry
+msgid "Total Mortality"
+msgstr "إجمالي النفوق"
+
+# Added from optima_poultry
+msgid "Total Revenue"
+msgstr "إجمالي الإيراد"
+
+# Added from optima_poultry
+msgid "Total Sold / Depleted"
+msgstr "إجمالي المباع / المُخرَج"
+
+# Added from optima_poultry
+msgid "Total Weight (g)"
+msgstr "الوزن الإجمالي (جم)"
+
+# Added from optima_poultry
+msgid "Total {0} eggs"
+msgstr "الإجمالي {0} بيضة"
+
+# Added from optima_poultry
+msgid "Totals are re-added from the daily entries each time. Cancel a wrong day and every total corrects itself."
+msgstr "تُعاد الإجماليات من اليوميات في كل مرة. ألغِ اليوم الخاطئ فيُصحَّح كل إجمالي تلقائياً."
+
+# Added from optima_poultry
+msgid "Trace"
+msgstr "تتبع"
+
+# Added from optima_poultry
+msgid "Trace from here"
+msgstr "التتبع من هنا"
+
+# Added from optima_poultry
+msgid "Traceability"
+msgstr "التتبع"
+
+# Added from optima_poultry
+msgid "Traceability - required on audit"
+msgstr "التتبع، وهو مطلوب عند التدقيق"
+
+# Added from optima_poultry
+msgid "Transfer Due"
+msgstr "موعد النقل"
+
+# Added from optima_poultry
+msgid "Transferred In"
+msgstr "منقول إلى"
+
+# Added from optima_poultry
+msgid "Transit Hours"
+msgstr "ساعات النقل"
+
+# Added from optima_poultry
+msgid "Transit Temp (C)"
+msgstr "حرارة النقل (م)"
+
+# Added from optima_poultry
+msgid "Trays"
+msgstr "الأطباق"
+
+# Added from optima_poultry
+msgid "Treatment"
+msgstr "المعالجة"
+
+# Added from optima_hr
+msgid "Tue"
+msgstr "ثلاثاء"
+
+# Added from optima_poultry
+msgid "Turning"
+msgstr "التقليب"
+
+# Added from optima_poultry
+msgid "Turning."
+msgstr "التقليب."
+
+# Added from optima_poultry
+msgid "Turns per Day"
+msgstr "مرات التقليب في اليوم"
+
+# Added from optima_poultry
+msgid "Two numbers a day are mandatory: <b>mortality</b> and <b>feed</b>. From those, plus the placement details and the breed standard, the system works out livability, FCR, ADG, EEF, HDP and full costing. Everything else is optional — give more and you get more, give only the two numbers and you still get a complete picture."
+msgstr "رقمان يومياً إلزاميان: <b>النفوق</b> و<b>العلف</b>. منهما ومن بيانات التسكين ومعيار السلالة يحسب النظام الحيوية ومعامل التحويل (FCR) والزيادة اليومية (ADG) ومؤشر الكفاءة (EPEF) ونسبة الإنتاج (HD%) والتكلفة كاملة. كل ما عداهما اختياري: كلما أدخلت أكثر حصلت على أكثر، وبالرقمين فقط تحصل على صورة كاملة."
+
+# Added from optima_poultry
+msgid "Type"
+msgstr "النوع"
+
+# Added from optima_poultry
+msgid "Typical Age (days)"
+msgstr "العمر المعتاد (أيام)"
+
+# Added from optima_poultry
+msgid "Typical Cycle (days)"
+msgstr "الدورة المعتادة (أيام)"
+
+# Added from core (old optima_zatca Arabic)
+msgid "Unavailable"
+msgstr "غير متاح"
+
+# Added from optima_poultry
+msgid "Under Repair"
+msgstr "تحت الصيانة"
+
+# Added from optima_poultry
+msgid "Under Withdrawal"
+msgstr "في فترة السحب"
+
+# Added from optima_poultry
+msgid "Under withdrawal"
+msgstr "في فترة السحب"
+
+# Added from optima_poultry
+msgid "Undersized"
+msgstr "صغير الحجم"
+
+# Added from optima_poultry
+msgid "Understood – keep the supervisor's version"
+msgstr "فهمت – تُعتمد نسخة المشرف"
+
+# Added from optima_poultry
+msgid "Uniformity %"
+msgstr "التجانس %"
+
+# Added from optima_poultry
+msgid "Unknown"
+msgstr "غير معروف"
+
+# Added from optima_poultry
+msgid "Unknown flock"
+msgstr "قطيع غير معروف"
+
+# Added from optima_poultry
+msgid "Unusually High Feed"
+msgstr "علف مرتفع بشكل غير معتاد"
+
+# Added from optima_poultry
+msgid "Unusually High Mortality"
+msgstr "نفوق مرتفع بشكل غير معتاد"
+
+# Added from optima_zatca
+msgid "Use for Invoices"
+msgstr "استخدام للفواتير"
+
+# Added from optima_poultry
+msgid "Use «Read Workbook» to list the workbook's houses, then choose the shed of each one."
+msgstr "استخدم «قراءة الملف» لعرض عنابر الملف، ثم اختر العنبر المقابل لكل منها."
+
+# Added from optima_zatca
+msgid "Used for invoices"
+msgstr "تُستخدم لتوقيع الفواتير"
+
+# Added from optima_poultry
+msgid "Usually humidity or ventilation in the hatcher"
+msgstr "غالباً الرطوبة أو التهوية في ماكينة الفقس"
+
+# Added from optima_zatca
+msgid "VAT Amount (SAR)"
+msgstr "مبلغ ضريبة القيمة المضافة (ريال سعودي)"
+
+# Added from optima_zatca
+msgid "VAT number"
+msgstr "الرقم الضريبي"
+
+# Added from optima_zatca
+msgid "VAT number must be 15 digits, starting and ending with 3"
+msgstr "يجب أن يتكون الرقم الضريبي من 15 رقمًا، يبدأ وينتهي بالرقم 3"
+
+# Added from optima_zatca
+msgid "VAT on Purchases"
+msgstr "ضريبة القيمة المضافة (المدخلات)"
+
+# Added from optima_zatca
+msgid "VAT on Sales"
+msgstr "ضريبة القيمة المضافة (المخرجات)"
+
+# Added from optima_poultry
+msgid "Vaccinated in the hatchery before dispatch"
+msgstr "تم التحصين في المفقس قبل الإرسال"
+
+# Added from optima_poultry
+msgid "Vaccination"
+msgstr "التحصين"
+
+# Added from optima_poultry
+msgid "Vaccination & Health"
+msgstr "التحصين والصحة"
+
+# Added from optima_poultry
+msgid "Vaccination Compliance"
+msgstr "الالتزام بالتحصين"
+
+# Added from optima_poultry
+msgid "Vaccination Entry"
+msgstr "قيد التحصين"
+
+# Added from optima_poultry
+msgid "Vaccination Plan"
+msgstr "خطة التحصين"
+
+# Added from optima_poultry
+msgid "Vaccination Schedule Detail"
+msgstr "تفاصيل جدول التحصين"
+
+# Added from optima_poultry
+msgid "Vaccination Schedule Template"
+msgstr "قالب جدول التحصين"
+
+# Added from optima_poultry
+msgid "Vaccination {0} on {1}: no imported flock on that date, skipped."
+msgstr "التحصين {0} في {1}: لا يوجد قطيع مستورد في ذلك التاريخ، تم تخطيه."
+
+# Added from optima_poultry
+msgid "Vaccinations Created"
+msgstr "التحصينات المُنشأة"
+
+# Added from optima_poultry
+msgid "Vaccinations Overdue"
+msgstr "تحصينات متأخرة"
+
+# Added from optima_poultry
+msgid "Vaccine"
+msgstr "اللقاح"
+
+# Added from optima_poultry
+msgid "Vaccine Name"
+msgstr "اسم اللقاح"
+
+# Added from optima_poultry
+msgid "Vaccine doses for {0}"
+msgstr "جرعات لقاح لـ {0}"
+
+# Added from optima_poultry
+msgid "Value"
+msgstr "القيمة"
+
+# Added from optima_poultry
+msgid "Value Used"
+msgstr "القيمة المستخدمة"
+
+# Added from optima_poultry
+msgid "Value of Birds on Hand"
+msgstr "قيمة الطيور الموجودة"
+
+# Added from optima_poultry
+msgid "Values in the workbook that were impossible or out of range, and what the import used instead. Totals that include them differ from the workbook's Summary."
+msgstr "قيم في الملف مستحيلة أو خارج المدى، وما استخدمه الاستيراد بدلاً منها. المجاميع التي تشملها تختلف عن ملخص الملف."
+
+# Added from optima_poultry
+msgid "Variance"
+msgstr "الانحراف"
+
+# Added from optima_poultry
+msgid "Variance %"
+msgstr "الانحراف %"
+
+# Added from optima_poultry
+msgid "Variance % = (Actual − Standard) ÷ Standard × 100. Negative = under target."
+msgstr "الانحراف % = (الفعلي − المعيار) ÷ المعيار × 100. السالب = أقل من المستهدف."
+
+# Added from optima_poultry
+msgid "Vehicle No"
+msgstr "رقم المركبة"
+
+# Added from optima_poultry
+msgid "Versus Standard"
+msgstr "مقابل المعيار"
+
+# Added from optima_poultry
+msgid "Veterinarian"
+msgstr "الطبيب البيطري"
+
+# Added from optima_poultry
+msgid "Vial Batch No"
+msgstr "رقم تشغيلة القارورة"
+
+# Added from optima_poultry
+msgid "Vial Serial No"
+msgstr "الرقم التسلسلي للقارورة"
+
+# Added from optima_poultry
+msgid "View"
+msgstr "عرض"
+
+# Added from core (old optima_zatca Arabic)
+msgid "View General Ledger"
+msgstr "مشاهدة ملف دفتر الأستاذ العام"
+
+# Added from optima_poultry
+msgid "Village"
+msgstr "القرية"
+
+# Added from optima_poultry
+msgid "Waiting days after a medicine before birds or eggs may be sold. The app blocks sales until the clear date."
+msgstr "أيام الانتظار بعد الدواء قبل جواز بيع الطيور أو البيض. يمنع النظام البيع حتى تاريخ انتهائها."
+
+# Added from optima_poultry
+msgid "Waiting to send"
+msgstr "بانتظار الإرسال"
+
+# Added from optima_poultry
+msgid "Warning; confirm and continue"
+msgstr "تحذير، أكّد وتابع"
+
+# Added from optima_poultry
+msgid "Wastage %"
+msgstr "الهدر %"
+
+# Added from optima_poultry
+msgid "Watch the <b>egg store age</b>. Hatchability falls roughly a point a day past the first week, so the board flags anything sitting too long."
+msgstr "راقب <b>عمر البيض في المخزن</b>. تنخفض نسبة الفقس نقطة تقريباً عن كل يوم بعد الأسبوع الأول، لذلك تعلّم اللوحة كل ما بقي طويلاً."
+
+# Added from optima_poultry
+msgid "Water (litres)"
+msgstr "الماء (لتر)"
+
+# Added from optima_poultry
+msgid "Water : Feed"
+msgstr "الماء : العلف"
+
+# Added from optima_poultry
+msgid "Water : Feed = Water Litres ÷ Feed kg. Healthy birds drink 1.6–2.0× their feed."
+msgstr "الماء : العلف = الماء باللتر ÷ العلف بالكيلوجرام. الطيور السليمة تشرب من 1.6 إلى 2.0 ضعف علفها."
+
+# Added from optima_poultry
+msgid "Water and Weight"
+msgstr "الماء والوزن"
+
+# Added from optima_poultry
+msgid "Water and temperature"
+msgstr "الماء والحرارة"
+
+# Added from optima_poultry
+msgid "Water, weight, uniformity"
+msgstr "الماء والوزن والتجانس"
+
+# Added from optima_poultry
+msgid "Water:Feed"
+msgstr "الماء:العلف"
+
+# Added from optima_poultry
+msgid "Water:Feed Alert Factor"
+msgstr "معامل تنبيه الماء:العلف"
+
+# Added from optima_poultry
+msgid "Water:feed {0} is above {1}x the standard {2}."
+msgstr "نسبة الماء:العلف {0} أعلى من {1} ضعف المعيار {2}."
+
+# Added from optima_poultry
+msgid "Weak or sick birds you removed on purpose (not natural death)."
+msgstr "الطيور الضعيفة أو المريضة التي استبعدتها عمداً (ليست نفوقاً طبيعياً)."
+
+# Added from optima_hr
+msgid "Wed"
+msgstr "أربعاء"
+
+# Added from optima_poultry
+msgid "Week"
+msgstr "الأسبوع"
+
+# Added from optima_poultry
+msgid "Week {0}: fertility {1}% left out."
+msgstr "الأسبوع {0}: الخصوبة {1}% لم تُستورد."
+
+# Added from optima_poultry
+msgid "Week {0}: hatch {1}% left out."
+msgstr "الأسبوع {0}: الفقس {1}% لم يُستورد."
+
+# Added from optima_poultry
+msgid "Week {0}: the workbook has {1} females left, the entries {2}."
+msgstr "الأسبوع {0}: الإناث المتبقية في الملف {1}، وفي اليوميات {2}."
+
+# Added from optima_poultry
+msgid "Week {0}: the workbook has {1} males left, the entries {2}."
+msgstr "الأسبوع {0}: في الملف {1} ذكراً متبقياً، وفي اليوميات {2}."
+
+# Added from optima_poultry
+msgid "Week {0}: {1} hatching eggs but {2} eggs laid; hatching eggs set to {2}."
+msgstr "الأسبوع {0}: بيض التفقيس {1} أكبر من البيض المنتج {2}؛ اعتُمد بيض التفقيس {2}."
+
+# Added from optima_poultry
+msgid "Week {0}: {1} males added (spiking) not imported."
+msgstr "الأسبوع {0}: إضافة {1} ذكراً (Spiking) لم تُستورد."
+
+# Added from optima_poultry
+msgid "Weekly Mort %"
+msgstr "النفوق الأسبوعي %"
+
+# Added from optima_poultry
+msgid "Weekly hatch of this flock's eggs as reported by the hatchery (imported history)."
+msgstr "نسبة الفقس الأسبوعية لبيض هذا القطيع كما أبلغ بها المفقس (سجل مستورد)."
+
+# Added from optima_poultry
+msgid "Weighed at Age (days)"
+msgstr "عمر آخر وزن (يوم)"
+
+# Added from optima_poultry
+msgid "Weighing"
+msgstr "الوزن"
+
+# Added from optima_poultry
+msgid "Weight"
+msgstr "الوزن"
+
+# Added from optima_poultry
+msgid "Weight Deviation Threshold (%)"
+msgstr "حد انحراف الوزن (%)"
+
+# Added from optima_poultry
+msgid "Weight vs Standard %"
+msgstr "الوزن مقابل المعيار %"
+
+# Added from optima_poultry
+msgid "Wet"
+msgstr "مبتلة"
+
+# Added from optima_poultry
+msgid "What did you see in the shed?"
+msgstr "ماذا لاحظت في العنبر؟"
+
+# Added from optima_poultry
+msgid "What each one is for."
+msgstr "الغرض من كل منها."
+
+# Added from optima_poultry
+msgid "What happens"
+msgstr "ما يحدث"
+
+# Added from optima_poultry
+msgid "What it means"
+msgstr "المعنى"
+
+# Added from optima_poultry
+msgid "What it means for you"
+msgstr "ماذا يعني لك"
+
+# Added from optima_poultry
+msgid "What lands in ERPNext"
+msgstr "ما يُسجَّل في ERPNext"
+
+# Added from optima_poultry
+msgid "What should the worker correct?"
+msgstr "ما الذي يجب أن يصححه العامل؟"
+
+# Added from optima_poultry
+msgid "What the breakout shows"
+msgstr "ما يظهره تحليل البيض غير الفاقس"
+
+# Added from optima_poultry
+msgid "What the system is doing for you, in one page."
+msgstr "ما يقوم به النظام لك، في صفحة واحدة."
+
+# Added from optima_poultry
+msgid "What to do"
+msgstr "ماذا تفعل"
+
+# Added from optima_poultry
+msgid "What we bought"
+msgstr "ما اشتريناه"
+
+# Added from optima_poultry
+msgid "What we sold"
+msgstr "ما بعناه"
+
+# Added from optima_poultry
+msgid "What went out and came in, today and this month."
+msgstr "ما خرج وما دخل، اليوم وهذا الشهر."
+
+# Added from optima_poultry
+msgid "What went out and what came in, today and this month"
+msgstr "ما خرج وما دخل، اليوم وهذا الشهر"
+
+# Added from optima_zatca
+msgid "WhatsApp support"
+msgstr "الدعم عبر واتساب"
+
+# Added from optima_poultry
+msgid "When something blocks you"
+msgstr "عندما يمنعك شيء"
+
+# Added from optima_poultry
+msgid "Where the eggs came from - drives breeder age on the setting"
+msgstr "مصدر البيض، ومنه يُحدد عمر الأمهات في التحميل"
+
+# Added from optima_poultry
+msgid "Where to look"
+msgstr "أين تبحث"
+
+# Added from optima_zatca
+msgid "Which phase is your company in?"
+msgstr "في أي مرحلة شركتك؟"
+
+# Added from optima_poultry
+msgid "Which sheds are earning and which sit empty."
+msgstr "أي العنابر تنتج وأيها فارغ."
+
+# Added from optima_poultry
+msgid "Why birds died — last 30 days"
+msgstr "أسباب النفوق، آخر 30 يوماً"
+
+# Added from optima_poultry
+msgid "Why eggs did not hatch"
+msgstr "لماذا لم يفقس البيض"
+
+# Added from optima_poultry
+msgid "Wing Web"
+msgstr "جناح (وخز)"
+
+# Added from optima_poultry
+msgid "Withdrawal Clear Date"
+msgstr "تاريخ انتهاء فترة السحب"
+
+# Added from optima_poultry
+msgid "Withdrawal Days"
+msgstr "أيام فترة السحب"
+
+# Added from optima_poultry
+msgid "Withdrawal Period Active"
+msgstr "فترة السحب سارية"
+
+# Added from optima_poultry
+msgid "Withdrawal Period Alert"
+msgstr "تنبيه فترة السحب"
+
+# Added from optima_poultry
+msgid "Withdrawal — cannot be sold"
+msgstr "فترة السحب، لا يجوز البيع"
+
+# Added from optima_poultry
+msgid "Within limits"
+msgstr "ضمن الحدود"
+
+# Added from optima_poultry
+msgid "Word"
+msgstr "المصطلح"
+
+# Added from optima_poultry
+msgid "Words and formulas"
+msgstr "المصطلحات والمعادلات"
+
+# Added from optima_poultry
+msgid "Workbook"
+msgstr "الملف"
+
+# Added from optima_poultry
+msgid "Workbook Farm"
+msgstr "المزرعة في الملف"
+
+# Added from optima_poultry
+msgid "Workbook File"
+msgstr "ملف الإكسل"
+
+# Added from optima_poultry
+msgid "Workbook House"
+msgstr "العنبر في الملف"
+
+# Added from optima_poultry
+msgid "Worker's Remark"
+msgstr "ملاحظة العامل"
+
+# Added from optima_poultry
+msgid "Worker:"
+msgstr "العامل:"
+
+# Added from optima_poultry
+msgid "Write a clear reason of at least {0} characters"
+msgstr "اكتب سبباً واضحاً لا يقل عن {0} حرفاً"
+
+# Added from optima_poultry
+msgid "Write a remark first."
+msgstr "اكتب الملاحظة أولاً."
+
+# Added from optima_poultry
+msgid "Write what needs correcting."
+msgstr "اكتب ما يحتاج إلى تصحيح."
+
+# Added from optima_poultry
+msgid "Written for the people who run the farm, not for the people who built it."
+msgstr "مكتوب لمن يدير المزرعة، لا لمن بنى النظام."
+
+# Added from optima_poultry
+msgid "Wrong Farm Type"
+msgstr "نوع مزرعة غير مناسب"
+
+# Added from optima_poultry
+msgid "Wrong Shed Type"
+msgstr "نوع عنبر غير مناسب"
+
+# Added from optima_poultry
+msgid "Wt Var %"
+msgstr "انحراف الوزن %"
+
+# Added from optima_poultry
+msgid "Yesterday is missing"
+msgstr "يومية أمس ناقصة"
+
+# Added from optima_poultry
+msgid "Yesterday's entry is missing – enter it"
+msgstr "يومية أمس ناقصة – أدخلها الآن"
+
+# Added from optima_poultry
+msgid "You want one flock end to end, plotted against its standard."
+msgstr "تريد قطيعاً واحداً من البداية للنهاية مقابل معياره."
+
+# Added from optima_poultry
+msgid "You want the day-by-day story of one flock."
+msgstr "تريد قصة قطيع واحد يوماً بيوم."
+
+# Added from optima_poultry
+msgid "Your day"
+msgstr "يومك"
+
+# Added from optima_poultry
+msgid "Your session has ended. Log in again."
+msgstr "انتهت الجلسة. سجّل الدخول مرة أخرى."
+
+# Added from optima_poultry
+msgid "Your session has ended. Your entries are safe on this phone."
+msgstr "انتهت الجلسة. يومياتك محفوظة على هذا الجوال."
+
+# Added from optima_zatca
+msgid "ZATCA's developer portal accepts the OTP 123345."
+msgstr "تقبل بوابة المطورين لدى الهيئة رمز التحقق 123345."
+
+# Added from optima_zatca
+msgid "ZATCA's developer portal, for testing this app"
+msgstr "بوابة المطورين لدى الهيئة، لاختبار هذا التطبيق"
+
+# Added from optima_poultry
+msgid "accumulated cost in live flocks"
+msgstr "التكلفة المتراكمة في القطعان الحية"
+
+# Added from optima_poultry
+msgid "across {0} flocks"
+msgstr "في {0} قطيع"
+
+# Added from core (old optima_zatca Arabic)
+msgid "added"
+msgstr "وأضاف"
+
+# Added from optima_poultry
+msgid "alert above {0}%"
+msgstr "تنبيه فوق {0}%"
+
+# Added from optima_poultry
+msgid "all-in all-out"
+msgstr "الدخول الكلي والخروج الكلي"
+
+# Added from core (old optima_zatca Arabic)
+msgid "assignees"
+msgstr "المحال إليهم"
+
+# Added from optima_poultry
+msgid "at valuation rate"
+msgstr "بمعدل التقييم"
+
+# Added from optima_poultry
+msgid "average"
+msgstr "متوسط"
+
+# Added from optima_poultry
+msgid "average of finished hatches"
+msgstr "متوسط الفقسات المنتهية"
+
+# Added from optima_poultry
+msgid "below par"
+msgstr "أقل من المعتاد"
+
+# Added from optima_poultry
+msgid "birds"
+msgstr "طائر"
+
+# Added from optima_poultry
+msgid "breakout of the residue"
+msgstr "تحليل البيض غير الفاقس"
+
+# Added from optima_poultry
+msgid "broilers, weighted by live weight"
+msgstr "اللاحم، مرجحاً بالوزن الحي"
+
+# Added from optima_poultry
+msgid "cannot be sold"
+msgstr "لا يجوز بيعه"
+
+# Added from optima_poultry
+msgid "chicks"
+msgstr "كتكوت"
+
+# Added from optima_poultry
+msgid "clears"
+msgstr "ينتهي"
+
+# Added from optima_poultry
+msgid "clears today"
+msgstr "ينتهي اليوم"
+
+# Added from optima_poultry
+msgid "click a flock to see its curves"
+msgstr "اضغط على قطيع لرؤية منحنياته"
+
+# Added from optima_poultry
+msgid "collected"
+msgstr "مجموع"
+
+# Added from optima_poultry
+msgid "complete"
+msgstr "مكتمل"
+
+# Added from core (old optima_zatca Arabic)
+msgid "component"
+msgstr "مكون"
+
+# Added from optima_poultry
+msgid "cost pool = day-old chicks + feed issued, read from the stock ledger"
+msgstr "وعاء التكلفة = كتاكيت عمر يوم + العلف المصروف، من سجل المخزون"
+
+# Added from core (old optima_zatca Arabic)
+msgid "count"
+msgstr "عدد"
+
+# Added from optima_poultry
+msgid "creates the ERPNext <b>Batch</b> named after the flock"
+msgstr "ينشئ <b>تشغيلة</b> ERPNext باسم القطيع"
+
+# Added from core (old optima_zatca Arabic)
+msgid "credit"
+msgstr "دائن"
+
+# Added from optima_poultry
+msgid "day"
+msgstr "يوم"
+
+# Added from optima_poultry
+msgid "day of incubation, and what is due next"
+msgstr "يوم التحضين، وما الخطوة التالية"
+
+# Added from optima_poultry
+msgid "day {0}"
+msgstr "اليوم {0}"
+
+# Added from optima_poultry
+msgid "days recorded"
+msgstr "أيام مسجلة"
+
+# Added from optima_poultry
+msgid "dead and culled"
+msgstr "النافق والمفروز"
+
+# Added from core (old optima_zatca Arabic)
+msgid "debit"
+msgstr "مدين"
+
+# Added from core (old optima_zatca Arabic)
+msgid "doc"
+msgstr "وثيقة"
+
+# Added from optima_poultry
+msgid "doses past their date"
+msgstr "جرعات تجاوزت موعدها"
+
+# Added from optima_poultry
+msgid "eggs"
+msgstr "بيضة"
+
+# Added from optima_poultry
+msgid "eggs due in 7 days"
+msgstr "بيض مستحق خلال 7 أيام"
+
+# Added from optima_poultry
+msgid "everything the farm office needs, in one place"
+msgstr "كل ما يحتاجه مكتب المزرعة في مكان واحد"
+
+# Added from optima_poultry
+msgid "feed"
+msgstr "علف"
+
+# Added from optima_poultry
+msgid "feed per kg live"
+msgstr "العلف لكل كجم حي"
+
+# Added from optima_poultry
+msgid "flocks not entered today"
+msgstr "قطعان لم تُدخل يوميتها اليوم"
+
+# Added from optima_poultry
+msgid "g"
+msgstr "جم"
+
+# Added from optima_poultry
+msgid "g weight"
+msgstr "جم الوزن"
+
+# Added from optima_poultry
+msgid "g/bird/day"
+msgstr "جم/طائر/يوم"
+
+# Added from optima_poultry
+msgid "generates the <b>Vaccination Plan</b> with real due dates"
+msgstr "ينشئ <b>خطة التحصين</b> بمواعيد استحقاق فعلية"
+
+# Added from optima_poultry
+msgid "give these today"
+msgstr "أعطها اليوم"
+
+# Added from core (old optima_zatca Arabic)
+msgid "gle_posting_date"
+msgstr "تاريخ"
+
+# Added from optima_poultry
+msgid "good"
+msgstr "جيد"
+
+# Added from optima_poultry
+msgid "hatchability falls past 7 days"
+msgstr "نسبة الفقس تنخفض بعد 7 أيام"
+
+# Added from optima_poultry
+msgid "in {0} days"
+msgstr "خلال {0} يوماً"
+
+# Added from optima_poultry
+msgid "in {0}d"
+msgstr "خلال {0} يوم"
+
+# Added from optima_poultry
+msgid "invoiced"
+msgstr "مفوتر"
+
+# Added from optima_poultry
+msgid "issued to sheds"
+msgstr "مصروف للعنابر"
+
+# Added from core (old optima_zatca Arabic)
+msgid "item"
+msgstr "غرض"
+
+# Added from optima_poultry
+msgid "kg"
+msgstr "كجم"
+
+# Added from optima_poultry
+msgid "kg feed"
+msgstr "كجم علف"
+
+# Added from optima_poultry
+msgid "last {0} days"
+msgstr "آخر {0} يوماً"
+
+# Added from optima_poultry
+msgid "log in again"
+msgstr "سجّل الدخول مرة أخرى"
+
+# Added from optima_poultry
+msgid "lost"
+msgstr "مفقود"
+
+# Added from optima_poultry
+msgid "marks the shed <b>Occupied</b>"
+msgstr "يجعل العنبر <b>مشغولاً</b>"
+
+# Added from optima_poultry
+msgid "morning"
+msgstr "الصباح"
+
+# Added from optima_poultry
+msgid "needing attention first"
+msgstr "تحتاج متابعة أولاً"
+
+# Added from optima_poultry
+msgid "no entry"
+msgstr "لا يوجد إدخال"
+
+# Added from optima_poultry
+msgid "no signal"
+msgstr "لا توجد شبكة"
+
+# Added from optima_poultry
+msgid "of which Culls"
+msgstr "منها فرز"
+
+# Added from optima_poultry
+msgid "of {0} placed"
+msgstr "من {0} مسكّن"
+
+# Added from optima_poultry
+msgid "opens a <b>Project</b> as the costing container"
+msgstr "يفتح <b>مشروعاً</b> لتجميع التكلفة"
+
+# Added from optima_poultry
+msgid "overdue"
+msgstr "متأخر"
+
+# Added from core (old optima_zatca Arabic)
+msgid "overwrite"
+msgstr "الكتابة فوق"
+
+# Added from core (old optima_zatca Arabic)
+msgid "paid_amount"
+msgstr "المبلغ المدفوع"
+
+# Added from optima_poultry
+msgid "past due date"
+msgstr "تجاوز تاريخ الاستحقاق"
+
+# Added from optima_poultry
+msgid "peak {0}%"
+msgstr "الذروة {0}%"
+
+# Added from optima_poultry
+msgid "pieces"
+msgstr "قطعة"
+
+# Added from optima_poultry
+msgid "placed"
+msgstr "مسكّن"
+
+# Added from optima_poultry
+msgid "plan the vials"
+msgstr "خطط للقوارير"
+
+# Added from optima_poultry
+msgid "planned doses done"
+msgstr "الجرعات المخططة المنفذة"
+
+# Added from optima_poultry
+msgid "posts a <b>Stock Entry</b> receiving the chicks into the shed warehouse"
+msgstr "يرحّل <b>حركة مخزون</b> تستلم الكتاكيت في مستودع العنبر"
+
+# Added from core (old optima_zatca Arabic)
+msgid "qty"
+msgstr "الكمية"
+
+# Added from core (old optima_zatca Arabic)
+msgid "rank"
+msgstr "مرتبة"
+
+# Added from core (old optima_zatca Arabic)
+msgid "removed"
+msgstr "إزالة"
+
+# Added from core (old optima_zatca Arabic)
+msgid "return_amount"
+msgstr "قيمة المرتجع"
+
+# Added from optima_poultry
+msgid "saved {0}"
+msgstr "حُفظت {0}"
+
+# Added from optima_poultry
+msgid "set"
+msgstr "محمّل"
+
+# Added from optima_poultry
+msgid "showing {0} of {1}"
+msgstr "يُعرض {0} من {1}"
+
+# Added from optima_poultry
+msgid "standard HD% {0}"
+msgstr "معيار الإنتاج (HD%) {0}"
+
+# Added from optima_poultry
+msgid "standard {0} at {1} weeks"
+msgstr "المعيار {0} عند {1} أسبوعاً"
+
+# Added from optima_poultry
+msgid "standard {0} g"
+msgstr "المعيار {0} جم"
+
+# Added from optima_poultry
+msgid "standard {0}%"
+msgstr "المعيار {0}%"
+
+# Added from core (old optima_zatca Arabic)
+msgid "tags"
+msgstr "الأشارات"
+
+# Added from optima_poultry
+msgid "today"
+msgstr "اليوم"
+
+# Added from optima_poultry
+msgid "total"
+msgstr "الإجمالي"
+
+# Added from optima_poultry
+msgid "type"
+msgstr "النوع"
+
+# Added from core (old optima_zatca Arabic)
+msgid "unique_count"
+msgstr "فريد_كونت"
+
+# Added from core (old optima_zatca Arabic)
+msgid "user"
+msgstr "موظف"
+
+# Added from optima_poultry
+msgid "week {0}"
+msgstr "الأسبوع {0}"
+
+# Added from optima_poultry
+msgid "weighing day"
+msgstr "يوم الوزن"
+
+# Added from optima_poultry
+msgid "what the residue points at"
+msgstr "ما يشير إليه البيض غير الفاقس"
+
+# Added from optima_poultry
+msgid "wk"
+msgstr "أسبوع"
+
+# Added from optima_poultry
+msgid "{0} birds"
+msgstr "{0} طائر"
+
+# Added from optima_poultry
+msgid "{0} birds alive"
+msgstr "{0} طائر حي"
+
+# Added from optima_poultry
+msgid "{0} birds cannot be sold"
+msgstr "{0} طائر لا يجوز بيعها"
+
+# Added from optima_poultry
+msgid "{0} birds is {1}% of the flock in one day. Please confirm this is correct."
+msgstr "{0} طائر تساوي {1}% من القطيع في يوم واحد. يرجى التأكد من صحة الرقم."
+
+# Added from optima_poultry
+msgid "{0} birds, all normal."
+msgstr "{0} طائر، كلها طبيعية."
+
+# Added from optima_zatca
+msgid "{0} commercial registers are live."
+msgstr "{0} سجلات تجارية مفعّلة."
+
+# Added from optima_poultry
+msgid "{0} daily entries and {1} vaccinations created."
+msgstr "أُنشئت {0} يومية و{1} تحصيناً."
+
+# Added from optima_poultry
+msgid "{0} days"
+msgstr "{0} يوماً"
+
+# Added from optima_poultry
+msgid "{0} days late"
+msgstr "متأخر {0} يوماً"
+
+# Added from optima_poultry
+msgid "{0} days without an entry"
+msgstr "{0} يوماً بدون إدخال"
+
+# Added from optima_poultry
+msgid "{0} deaths recorded but only {1} birds are alive."
+msgstr "تم تسجيل {0} نفوق لكن الطيور الحية {1} فقط."
+
+# Added from optima_poultry
+msgid "{0} documents"
+msgstr "{0} مستند"
+
+# Added from optima_poultry
+msgid "{0} eggs"
+msgstr "{0} بيضة"
+
+# Added from optima_poultry
+msgid "{0} eggs into a setter rated for {1}."
+msgstr "{0} بيضة في ماكينة تحضين سعتها {1}."
+
+# Added from optima_poultry
+msgid "{0} eggs removed but only {1} were set."
+msgstr "تم استبعاد {0} بيضة لكن المحمّل {1} فقط."
+
+# Added from optima_poultry
+msgid "{0} eggs, {1} hens housed"
+msgstr "{0} بيضة، {1} دجاجة مسكّنة"
+
+# Added from optima_poultry
+msgid "{0} entries, {1} photos"
+msgstr "{0} يومية، {1} صورة"
+
+# Added from optima_poultry
+msgid "{0} g per bird"
+msgstr "{0} جم للطائر"
+
+# Added from optima_poultry
+msgid "{0} g/bird"
+msgstr "{0} جم/طائر"
+
+# Added from optima_poultry
+msgid "{0} invoices"
+msgstr "{0} فاتورة"
+
+# Added from optima_zatca
+msgid "{0} is connected to ZATCA"
+msgstr "{0} مرتبطة بهيئة الزكاة والضريبة والجمارك"
+
+# Added from optima_poultry
+msgid "{0} kg"
+msgstr "{0} كجم"
+
+# Added from optima_poultry
+msgid "{0} lines"
+msgstr "{0} سطر"
+
+# Added from optima_poultry
+msgid "{0} location(s)"
+msgstr "{0} موقع"
+
+# Added from optima_poultry
+msgid "{0} lost"
+msgstr "{0} مفقود"
+
+# Added from optima_zatca
+msgid "{0} of {1} connected"
+msgstr "{0} من {1} مرتبطة"
+
+# Added from optima_zatca
+msgid "{0} of {1} done"
+msgstr "{0} من {1} مكتملة"
+
+# Added from optima_poultry
+msgid "{0} of {1} males alive"
+msgstr "{0} من {1} ذكراً حية"
+
+# Added from optima_poultry
+msgid "{0} per bird housed"
+msgstr "{0} لكل طائر مسكّن"
+
+# Added from optima_poultry
+msgid "{0} per kg live"
+msgstr "{0} لكل كجم حي"
+
+# Added from optima_poultry
+msgid "{0} photos wait for an entry that was not saved yet."
+msgstr "{0} صورة بانتظار يومية لم تُحفظ بعد."
+
+# Added from optima_poultry
+msgid "{0} receipts, {1} ageing"
+msgstr "{0} استلام، {1} قديم"
+
+# Added from optima_poultry
+msgid "{0} saleable"
+msgstr "{0} صالح للبيع"
+
+# Added from optima_poultry
+msgid "{0} saved, waiting for the supervisor"
+msgstr "{0} محفوظة بانتظار المشرف"
+
+# Added from optima_poultry
+msgid "{0} sent, {1} conflicts, {2} errors"
+msgstr "أُرسلت {0}، وتعارض {1}، وأخطاء {2}"
+
+# Added from optima_poultry
+msgid "{0} settable"
+msgstr "{0} صالح للتحميل"
+
+# Added from optima_poultry
+msgid "{0} settings running"
+msgstr "{0} تحميل جارٍ"
+
+# Added from optima_poultry
+msgid "{0} until {1}"
+msgstr "{0} حتى {1}"
+
+# Added from optima_poultry
+msgid "{0} week {1}: in the future, skipped."
+msgstr "{0} الأسبوع {1}: في المستقبل، تم تخطيه."
+
+# Added from optima_poultry
+msgid "{0} weeks"
+msgstr "{0} أسبوع"
+
+# Added from optima_poultry
+msgid "{0} weeks reported"
+msgstr "{0} أسبوعاً مُبلّغاً"
+
+# Added from optima_poultry
+msgid "{0} {1} belongs to {2}."
+msgstr "{0} {1} يخص {2}."
+
+# Added from optima_poultry
+msgid "{0} {1} has no traced product lot."
+msgstr "{0} {1} ليس فيه تشغيلة منتج متتبعة."
+
+# Added from optima_poultry
+msgid "{0}% of standard"
+msgstr "{0}% من المعيار"
+
+# Added from optima_poultry
+msgid "{0}: values of the breeder workbook the import corrected or left out."
+msgstr "{0}: قيم في ملف قطيع الأمهات صحّحها الاستيراد أو لم يحتسبها."
+
+# Added from optima_poultry
+msgid "{0}: {1} birds of {2}"
+msgstr "{0}: {1} طائر من {2}"
+
+# Added from optima_poultry
+msgid "{0}d late"
+msgstr "متأخر {0} يوم"
