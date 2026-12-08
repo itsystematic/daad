@@ -20090,3 +20090,8 @@ Guarantor Number,رقم جوال الكفيل
 Guarantor Email,البريد الإلكتروني للكفيل
 Guarantor Phone,رقم هاتف الكفيل
 Penalty Description,وصف الجزاء
+Default Salary Component For Employee Penalty,مكون الراتب الافتراضي في الجزاءات
+SAR,ريال سعودي
+Rejected,مرفوض
+Collected,تم التحصيل
+Parent Cost Center is Missing Please Contact Your Manager to Create Parent Cost Center for Department : {0} ,مركز التكلفة الرئيسي مفقود، يرجى التواصل مع مديرك لإنشاء مركز التكلفة الرئيسي للقسم: {0}
