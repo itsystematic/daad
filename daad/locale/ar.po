@@ -22068,7 +22068,7 @@ msgid "Leaves you can avail against a holiday you worked on. You can claim Compe
 msgstr "إجازات يمكنك الاستفادة منها مقابل عطلة عملت فيها. يمكنك طلب الإجازة التعويضية عبر طلب الإجازة التعويضية. انقر {0} لمعرفة المزيد"
 
 msgid "Ledger"
-msgstr "Ledger"
+msgstr "دفتر الأستاذ"
 
 msgid "Ledger Health"
 msgstr "سلامة دفتر الأستاذ"
@@ -28095,7 +28095,7 @@ msgid "Paused"
 msgstr "متوقف مؤقتًا"
 
 msgid "Pay"
-msgstr "سند صرف نقدية"
+msgstr "دفع"
 
 msgid "Pay Details"
 msgstr "تفاصيل الدفع"
@@ -56902,3 +56902,405 @@ msgstr "الحي"
 # Added: agreed wording between our apps
 msgid "Phase"
 msgstr "المرحلة"
+
+# Added from optima_payment
+msgid "A statement of account is for a Customer or a Supplier, not {0}."
+msgstr "كشف الحساب للعملاء أو الموردين فقط، وليس {0}."
+
+# Added from optima_payment
+msgid "Account Balance (From)"
+msgstr "رصيد الحساب(من)"
+
+# Added from optima_payment
+msgid "Advanced Payment"
+msgstr "دفعات مقدمه"
+
+# Added from optima_payment
+msgid "Balance ({0})"
+msgstr "الرصيد ({0})"
+
+# Added from optima_payment
+msgid "Bank Amount"
+msgstr "قيمه البنك"
+
+# Added from optima_payment
+msgid "Bank Commission Account"
+msgstr "حساب عمولات تحصيل الشيكات البنكيه"
+
+# Added from optima_payment
+msgid "Bank Facilities Account"
+msgstr "حساب التسهيلات البنكيه"
+
+# Added from optima_payment
+msgid "Bank Fees Amount"
+msgstr "مبلغ العمولة البنكية"
+
+# Added from optima_payment
+msgid "Bank Fees Commission"
+msgstr "عموله التحصيلات البنكيه"
+
+# Added from optima_payment
+msgid "Bank Fees Expense Account"
+msgstr "حساب مصروفات الشيكات البنكيه"
+
+# Added from optima_payment
+msgid "Bank Guarantee Amount"
+msgstr "قيمه الضمان البنكى"
+
+# Added from optima_payment
+msgid "Bank Guarantee Percent"
+msgstr "نسبه الضمان البنكى"
+
+# Added from optima_payment
+msgid "Bank Rate (%)"
+msgstr "نسبه البنك(%)"
+
+# Added from optima_payment
+msgid "Banking Facilities"
+msgstr "التسهيلات البنكيه"
+
+# Added from optima_payment
+msgid "CR"
+msgstr "دائن"
+
+# Added from optima_payment
+msgid "Cheque Account Settings"
+msgstr "إعدادات حسابات الشيكات"
+
+# Added from optima_payment
+msgid "Cheque Collection Fee"
+msgstr "عمولة تحصيل الشيك"
+
+# Added from optima_payment
+msgid "Cheque Dashboard"
+msgstr "لوحة قياده الشيكات"
+
+# Added from optima_payment
+msgid "Cheque Deposit Slip"
+msgstr "حافظة إيداع الشيكات"
+
+# Added from optima_payment
+msgid "Cheque Deposit Slip Items"
+msgstr "جدول حافظة الشيكات"
+
+# Added from optima_payment
+msgid "Cheque Details"
+msgstr "تفاصيل الشيك"
+
+# Added from optima_payment
+msgid "Cheque Rejection Fee"
+msgstr "عمولة رفض الشيك"
+
+# Added from optima_payment
+msgid "Cheque Report"
+msgstr "تقرير سجل الشيكات"
+
+# Added from optima_payment
+msgid "Cheque Status"
+msgstr "حاله الشيك"
+
+# Added from optima_payment
+msgid "Closing Credit"
+msgstr "الدائن الختامي"
+
+# Added from optima_payment
+msgid "Closing Debit"
+msgstr "المدين الختامي"
+
+# Added from optima_payment
+msgid "Collect"
+msgstr "تحصيل"
+
+# Added from optima_payment
+msgid "Collect Cheque"
+msgstr "شيك محصل"
+
+# Added from optima_payment
+msgid "Company Expense"
+msgstr "مصروفات الشركة"
+
+# Added from optima_payment
+msgid "Company Expenses"
+msgstr "مصروفات الشركة"
+
+# Added from optima_payment
+msgid "Customer Statement"
+msgstr "كشف حساب العميل"
+
+# Added from optima_payment
+msgid "DR"
+msgstr "مدين"
+
+# Added from optima_payment
+msgid "DR / CR"
+msgstr "مدين / دائن"
+
+# Added from optima_payment
+msgid "Debit ({0})"
+msgstr "مدين ({0})"
+
+# Added from optima_payment
+msgid "Default Mode Of Payment"
+msgstr "طريقة الدفع الافتراضية"
+
+# Added from optima_payment
+msgid "Deposit Under Collection"
+msgstr "ايداع تحت التحصيل"
+
+# Added from optima_payment
+msgid "Deposited"
+msgstr "تم الايداع"
+
+# Added from optima_payment
+msgid "Depositor's Name"
+msgstr "اسم المودع"
+
+# Added from optima_payment
+msgid "Enable Auto Deposit Under Collection In Time"
+msgstr "تمكين الإيداع التلقائي ضمن تحت التحصيل في تاريخ استحقاق الشيك"
+
+# Added from optima_payment
+msgid "Enable Auto Pay Cheque In Time"
+msgstr "تمكين تسجيل الصرف التلقائي للشيكات في تاريخ استحقاق الشيك"
+
+# Added from optima_payment
+msgid "Enable Optima Payment"
+msgstr "تمكين الدفع أوبتيما"
+
+# Added from optima_payment
+msgid "Endorsed"
+msgstr "مظهر"
+
+# Added from optima_payment
+msgid "Endorsed Cheque"
+msgstr "تظهير الشيك"
+
+# Added from optima_payment
+msgid "Export to Excel"
+msgstr "تصدير إلى Excel"
+
+# Added from optima_payment
+msgid "Extend"
+msgstr "تمديد"
+
+# Added from optima_payment
+msgid "Extend Validity"
+msgstr "تمديد الصلاحية"
+
+# Added from optima_payment
+msgid "Facility Amount"
+msgstr "قيمه التسهيلات"
+
+# Added from optima_payment
+msgid "Finacial"
+msgstr "مالى"
+
+# Added from optima_payment
+msgid "For Collection"
+msgstr "شيك للتحصيل"
+
+# Added from optima_payment
+msgid "For the period {0} to {1}: total debit: {2}, total credit: {3}, net: {4}."
+msgstr "خلال الفترة من {0} إلى {1}: إجمالي المدين: {2}، إجمالي الدائن: {3}، الصافي: {4}."
+
+# Added from optima_payment
+msgid "From Date must be on or before To Date."
+msgstr "يجب أن يكون تاريخ البداية في تاريخ النهاية أو قبله."
+
+# Added from optima_payment
+msgid "Grand Amount"
+msgstr "إجمالي المبلغ"
+
+# Added from optima_payment
+msgid "Has Bank Commissions"
+msgstr "لديه عمولات بنكية"
+
+# Added from optima_payment
+msgid "Has Bank Fees"
+msgstr "لديه رسوم بنك"
+
+# Added from optima_payment
+msgid "Incoming Cheque Wallet Account"
+msgstr "حساب إيداع الشيكات الوارده"
+
+# Added from optima_payment
+msgid "Is Endorsed Cheque"
+msgstr "هل شيك مظهر"
+
+# Added from optima_payment
+msgid "Is Payable Cheque"
+msgstr "هل هو أوراق الدفع"
+
+# Added from optima_payment
+msgid "Is Receivable Cheque"
+msgstr "هل هو أوراق القبض"
+
+# Added from optima_payment
+msgid "Issuance"
+msgstr "تم الاصدار"
+
+# Added from optima_payment
+msgid "Issuance From Endorsed"
+msgstr "مُصدر من شيك مظهر"
+
+# Added from optima_payment
+msgid "Issuance from endorsed"
+msgstr "اصدار من شيك مظهر"
+
+# Added from optima_payment
+msgid "Issue Commission"
+msgstr "أصدار عموله؟"
+
+# Added from optima_payment
+msgid "Issue Commission Amount"
+msgstr "قيمه العموله المصدره"
+
+# Added from optima_payment
+msgid "Multi Expense"
+msgstr "مصروفات متعددة"
+
+# Added from optima_payment
+msgid "New End Date"
+msgstr "تاريخ الأنتهاء الجديد"
+
+# Added from optima_payment
+msgid "No Payment Entry found for this Receivable Cheque"
+msgstr "لا توجد سندات استلام تخص هذا الشيك المستلم"
+
+# Added from optima_payment
+msgid "No of Extended Days"
+msgstr "عدد الأيام الممتد تجدها"
+
+# Added from optima_payment
+msgid "Only"
+msgstr "فقط"
+
+# Added from optima_payment
+msgid "Open Report"
+msgstr "فتح التقرير"
+
+# Added from optima_payment
+msgid "Optima Payment Scheduler"
+msgstr "أوبتيما جدولة الدفع"
+
+# Added from optima_payment
+msgid "Optima Payment Setting"
+msgstr "إعداد الدفع أوبتيما"
+
+# Added from optima_payment
+msgid "Pay Cheque"
+msgstr "سداد الشيك"
+
+# Added from optima_payment
+msgid "Payable Cheque"
+msgstr "شيك واجب الدفع"
+
+# Added from optima_payment
+msgid "Payee Name"
+msgstr "اسم المستفيد"
+
+# Added from optima_payment
+msgid "Posting Date"
+msgstr "تاريخ النشر"
+
+# Added from optima_payment
+msgid "Posting Date should be greater than"
+msgstr "تاريخ النشر يجب ان يكون اكبر من"
+
+# Added from optima_payment
+msgid "Posting Date should be greater than {0}"
+msgstr "يجب أن يكون تاريخ النشر أكبر من {0}"
+
+# Added from optima_payment
+msgid "Preparing the statement PDF..."
+msgstr "جارٍ تجهيز ملف PDF لكشف الحساب..."
+
+# Added from optima_payment
+msgid "Receivable Cheque"
+msgstr "شيك مستلم"
+
+# Added from optima_payment
+msgid "Redeposit"
+msgstr "اعادةايداع"
+
+# Added from optima_payment
+msgid "Reject Cheque"
+msgstr "شيك مرفوض"
+
+# Added from optima_payment
+msgid "Rejected"
+msgstr "شيك مرفوض"
+
+# Added from optima_payment
+msgid "Return Cheque"
+msgstr "شيك مرتد"
+
+# Added from optima_payment
+msgid "Return To Holder"
+msgstr "اعادة الي المالك"
+
+# Added from optima_payment
+msgid "Select a party, a company and a period first."
+msgstr "اختر الطرف والشركة والفترة أولاً."
+
+# Added from optima_payment
+msgid "Select a party, a company and a period to see the statement."
+msgstr "اختر الطرف والشركة والفترة لعرض كشف الحساب."
+
+# Added from optima_payment
+msgid "Select a {0} first."
+msgstr "اختر {0} أولاً."
+
+# Added from optima_payment
+msgid "Set {0} first."
+msgstr "حدد {0} أولاً."
+
+# Added from optima_payment
+msgid "Statement of Account"
+msgstr "كشف حساب"
+
+# Added from optima_payment
+msgid "Statement of Account for {0}, {1} to {2}"
+msgstr "كشف حساب {0}، من {1} إلى {2}"
+
+# Added from optima_payment
+msgid "Supplier Statement"
+msgstr "كشف حساب المورد"
+
+# Added from optima_payment
+msgid "Tax Amount"
+msgstr "قيمه الضريبه"
+
+# Added from optima_payment
+msgid "Voucher No."
+msgstr "رقم السند"
+
+# Added from optima_payment
+msgid "Vourcher No"
+msgstr "رقم المستند"
+
+# Added from optima_payment
+msgid "With Facilities"
+msgstr "مع تسهيلات"
+
+# Added from optima_payment
+msgid "Without Facilities"
+msgstr "بدون تسهيلات"
+
+# Added from optima_payment
+msgid "You are not permitted to open the {0} report."
+msgstr "ليس لديك صلاحية فتح تقرير {0}."
+
+# Added from optima_payment
+msgid "only"
+msgstr "فقط"
+
+# Added from optima_payment context
+msgctxt "Bank Guarantee-BG"
+msgid "Returned"
+msgstr "شيك مرتد"
+
+# Added from optima_payment context
+msgctxt "Letter of Credit"
+msgid "Returned"
+msgstr "شيك مرتد"
