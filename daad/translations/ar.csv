@@ -19115,3 +19115,947 @@ you must select Capital Work in Progress Account in accounts table,يجب اخت
 {} {} is not affecting bank account {},{} {} لا يؤثر على الحساب المصرفي {}
 {} {} open for this position.,{} {} شاغرة لهذه الوظيفة.
 ← Back to upload files,← العودة إلى رفع الملفات
+ Customer,العميل
+1 Currency = [?] Fraction For e.g. 1 USD = 100 Cent,1 العملة = [؟] الكسر على سبيل المثال. 1 دولار أمريكي = 100 سنت
+700 Number,رقم 700
+A name by which you will identify this template. You can change this later.,الاسم الذي ستحدد من خلاله هذا النموذج. يمكنك تغيير هذا لاحقا.
+"A statement of account is for a Customer or a Supplier, not {0}.",كشف الحساب للعملاء أو الموردين فقط، وليس {0}.
+Academy Now,الأكاديمية الآن
+Academy Reports,تقارير الأكاديمية
+Academy Setting,إعدادات الأكاديمية
+Academy Today,الأكاديمية اليوم
+Access Granted! Welcome.,تم منح الوصول! مرحباً.
+Access Rejected!,تم رفض الوصول!
+Accounting Masters,أساسيات المحاسبة
+Accounts Dashboard,لوحة معومات إنسان اكاديمي
+Accounts Manager,مدير حسابات
+Accounts Payable Ageing,أعمار الحسابات الدائنة ( مستحقة الدفع )
+Accounts Receivable Ageing,تقادم الحسابات المدينة
+Accumulated Invoice Amount,مبلغ الفاتورة المتراكم
+Accumulated Period,الفترة المتراكمة
+Acheive,المبلغ المحقق
+Achievement %,نسبة الإنجاز
+Actions,الإجراءات
+Active,نشط
+Active Memberships,العضويات النشطة
+Actual Member,العضو الفعلي
+Actual Members Count,عدد الأعضاء الفعليين
+Actual Sessions Count,عدد الجلسات الفعلية
+Add ,اضافة
+Added Profit,قيمة نسبة الربح المضافة
+Added Profit Percent (%),نسبة الربح المضافة %
+Address,عنوان
+Address in Arabic,العنوان بالغة العربية
+Advanced Payment,دفعات مقدمه
+Advanced Paymnet,دفعات مقدمه
+All Time,كل الوقت
+Allow Item to be Added Multiple Times in a Transaction,السماح بإضافة العنصر عدة مرات في المعاملة
+Allow Lead Duplication based on Emails,السماح بتكرار العميل المحتمل بناءً على رسائل البريد الإلكتروني
+Allow Past Bookings,السماح بحجوزات سابقة
+Allow Purchase,السماح بالشراء
+Allow Sales,السماح بالمبيعات
+Allow Sales Order Creation For Expired Quotation,السماح بإنشاء أمر المبيعات لعروض الأسعار منتهية الصلاحية
+Amended From,معدل من
+Amended voucher,السند المعدل
+Amount per Session,المبلغ لكل جلسة
+Another Relative phone,هاتف احد الاقارب
+Another Relative's phone,هاتف قريب آخر
+Approve By Department Manager,موافق عليه من قبل مدير القسم
+Approve By Operation Manager,موافق عليه من قبل مدير العمليات
+Approved By Accounts Manager,موافق عليه من قبل المدير المالي
+Apps,التطبيقات
+April,أبريل
+Arabic name missing for {} in the company document,الاسم العربي لـ {} مفقود في مستند الشركة
+Article of Law 84,حسب المادة (84)
+Article of Law 85,حسب المادة (85)
+Assigned Date,تاريخ التعيين
+Attached Brochure,كتيب مرفق
+Attendance Log,سجل الحضور
+Attendance Marked Successfully,تم تسجيل الحضور بنجاح
+Attendance Status,حالة الحضور
+Attendance marked as 'Absent' for employees with unmarked days.,"يتم وضع علامة ""غياب"" على الحضور للموظفين الذين لديهم أيام غير محددة."
+Attendance records deleted successfully,تم حذف سجلات الحضور بنجاح
+Attendence,الحضور
+August,أغسطس
+Authorize the Academy to provide the necessary first aid to the participant inside and outside the headquarters ?,تفويض الإكاديمية بتقديم الإسعافات الإولية للمشترك داخل وخارج المقر ؟
+Auto Write Off Amount ,شطب المبلغ تلقائيًا
+Available Weekdays,أيام الأسبوع المتاحة
+Awaiting Payment,في انتظار الدفع
+BMI,مؤشر كتلة الجسم
+Backflush Raw Materials of Subcontract Based On,مرتجع المواد الخام فى التعاقد من الباطن بناء على
+Balance ({0}),الرصيد ({0}),Party Statement
+Bank Amount,قيمه البنك
+Bank Balance,رصيد الحساب البنكي
+Bank Commission Account,حساب عمولات تحصيل الشيكات البنكيه
+Bank Facilities ,التسهيلات البنكيه
+Bank Facilities Account,حساب التسهيلات البنكيه
+Bank Fees Account,حساب العمولات البنكيه
+Bank Fees Amount,مبلغ العمولة البنكية
+Bank Fees Commission,عموله التحصيلات البنكيه
+Bank Fees Expense Account,حساب مصروفات الشيكات البنكيه
+Bank Guarantee Account,حساب الضمانات البنكيه
+Bank Guarantee Amount,قيمه الضمان البنكى
+Bank Guarantee Percent,نسبه الضمان البنكى
+Bank Guarantee Report,تقرير الضمانات البنكيه
+Bank Rate (%),نسبه البنك(%)
+Bank Salary Register,سجل الرواتب البنكية
+Bank Salary Slip Mapping,تخطيط المرتبات البكنية
+Bank Style,تنسيق حسب البنك
+Banking Facilities,التسهيلات البنكيه
+Beneficiary Narration,صيغية المستفيد
+Birth Day,يوم الميلاد
+Blood Type,فصيلة الدم
+Booking Date,تاريخ الحجز
+Branch Supervisor,مشرف الفرع
+Building Number,رقم المبنى
+CR,دائن,Party Statement
+Camera Error,خطأ في الكاميرا
+Camera Not Supported,الكاميرا غير مدعومة
+Camera access denied. Error: {0}. Please check browser permissions.,تم رفض الوصول إلى الكاميرا. خطأ: {0}. يرجى التحقق من إذن المتصفح.
+Camera access requires HTTPS connection. Please use https:// instead of http://,يتطلب الوصول إلى الكاميرا اتصال HTTPS. يرجى استخدام https:// بدلاً من http://
+Cancel,إلغاء
+Cancelled Ledger,المستندات الملغية
+Candidate Name,أسم المرشح
+Candidate Phone,هاتف المرشح
+Capacity per Session,السعة لكل جلسة
+Capitalization,راسماليه
+Cheque Account Settings,إعدادات حسابات الشيكات
+Cheque Collection Fee,عمولة تحصيل الشيك
+Cheque Dashboard,لوحة قياده الشيكات
+Cheque Deposit Slip,حافظة إيداع الشيكات
+Cheque Deposit Slip Items,جدول حافظة الشيكات
+Cheque Details,تفاصيل الشيك
+Cheque Rejection Fee,عمولة رفض الشيك
+Cheque Report,تقرير سجل الشيكات
+Cheque Status,حاله الشيك
+Class,البرنامج
+Class ,البرنامج
+Class Attendance,حضور البرنامج
+Class Booking,حجز البرنامج
+Class Cost / One,إجمالي تكلفة الدورة للفرد
+Class Cost Center,مركز تكلفة البرنامج
+Class Cost Estimation,تكلفة الدورة التدريبة
+Class Cost Estimation Accounts,حسابات تقدير تكلفة البرنامج
+Class Cost Estimation Generator,مولد تقدير تكلفة البرنامج
+Class Count,عدد الحصص
+Class Department,قسم البرنامج
+Class Details,تفاصيل البرنامج
+Class Duration,مدة البرنامج
+Class Duration (sessions),مدة البرنامج (جلسات)
+Class Duration ({0}) cannot be less than Monthly Target Sessions ({1}),لا يمكن أن تكون مدة البرنامج ({0}) أقل من الجلسات المستهدفة الشهرية ({1})
+Class End,نهاية الفصل
+Class End Time,وقت نهاية البرنامج
+Class Item,عنصر البرنامج
+Class Member Details,تفاصيل عضو البرنامج
+Class Members Details,تفاصيل أعضاء البرنامج
+Class Name,اسم البرنامج
+Class Planning,تخطيط البرنامج
+Class Planning Details,تفاصيل تخطيط البرنامج
+Class Planning Evaluator,مقيم تخطيط البرنامج
+Class Planning Performance,أداء تخطيط البرنامج
+Class Price,تفاضيل الدورة التدريبة شاملة الضريبة
+Class Pricing depends on,يعتمد تسعير البرنامج على
+Class Progress,تقدم البرنامج
+Class Schedule,جدول البرنامج
+Class Schedule Data Error,خطأ في بيانات جدول البرنامج
+Class Session Details,تفاصيل جلسة البرنامج
+Class Sessions,جلسات البرنامج
+Class Sessions Count MUST be Greater Than 0,يجب أن يكون عدد جلسات البرنامج أكبر من 0
+Class Sessions Count MUST be Less Than or Equal to Actual Outstanding Sessions,يجب أن يكون عدد جلسات البرنامج أقل من أو يساوي الجلسات المعلقة الفعلية
+Class Sessions Count MUST be Less Than or Equal to Total Class Sessions,يجب أن يكون عدد جلسات البرنامج أقل من أو يساوي إجمالي جلسات البرنامج
+Class Start,بداية الفصل
+Class Start Date MUST be Later Than or Equal to Expected Start Date,يجب أن يكون تاريخ بدء البرنامج لاحقاً أو يساوي تاريخ البدء المتوقع
+Class Start Time,وقت بدء البرنامج
+Class Start Time ({0}) must be earlier than Class End Time ({1}),يجب أن يكون وقت بدء البرنامج ({0}) أبكر من وقت نهاية البرنامج ({1})
+Class Timing,توقيت البرنامج
+Class Total,إجمالي البرنامج
+Class Total Cost,إجمالي تكلفة الدورة التدريبة
+Class Tracking,تتبع البرنامج
+Class Tracking Report,تقرير تتبع البرنامج
+Class Type,نوع البرنامج
+Class {0} does not have a cost center. Please set up cost center for this class.,البرنامج {0} ليس لديه مركز تكلفة. يرجى إعداد مركز تكلفة لهذا البرنامج.
+Class-wise Membership Distribution,توزيع العضويات حسب البرنامج
+Class-wise Occupancy,الإشغال حسب البرنامج
+Class-wise Present Attendance,الحضور الحالي حسب البرنامج
+Clearance Or Reporting,الاعتماد او المشاركة
+Client Branch,فرع العميل
+Closed,مغلق
+Closing Commission,العمولات
+Closing Credit,الدائن الختامي
+Closing Debit,المدين الختامي
+Collect,تحصيل
+Collect Cheque,شيك محصل
+Collected Amount,المحصل
+Comission Amount,مبلغ العمولة
+Comission Percentage,نسبة العمولة
+Commercial Register,رقم السجل التجاري
+Commercial registration number,رقم السجل التجاري
+Commission Accounts,حسابات العمولة
+Commission Amount,مبلغ العمولة
+Commission Details,تفاصيل العمولة
+Commission Monthly Distribution,عمولة التوزيع الشهري
+Commission Monthly Distribution Amount,مبلغ التوزيع الشهري للعمولة
+Commission Structure,سياسة العمولات
+Commission Total,العمولات
+Commission Type,نوع العمولة
+Commission only Delivered Invoices,العمولة فقط على فواتير المسلمة
+Commission only Paid Invoices,العمولة فقط الفواتير المدفوعة
+Commissions Levels,مستويات العمولات
+Company Expense,مصروفات الشركة
+Company Expenses,مصروفات الشركة
+Company Name In Arabic,اسم الشركه باللغه العربيه
+Company Name in Arabic,أسم الشركة بالعربي
+Company TRN,رقم التسجيل الضريبى للشركة
+Company TRN ,الرقم الضريبى للشركة
+Company for which this tax template will be applicable,الشركة التي سينطبق عليها نموذج الضريبة هذا
+Confirmed,مؤكد
+Contact & Address,العنوان & الإتصال
+Contract Status,حالة العقد
+Could not find membership record for member {0},تعذر العثور على سجل عضوية للعضو {0}
+Couldn't guess builder,لا يمكن تخمين باني
+Customer Group Discount,خصم مجموعة العملاء
+Customer Statement,كشف حساب العميل
+DR,مدين,Party Statement
+DR / CR,مدين / دائن,Party Statement
+Daily Attendance Overview,نظرة عامة يومية على الحضور
+Daily Membership Overview,نظرة عامة يومية على العضويات
+Daily Sales Totals,إجمالي المبيعات اليومية
+Data copied successfully,تم نسخ البيانات بنجاح
+Date Of register,تاريخ التسجيل
+Date Resignation,تاريخ الاستقالة
+Day,يوم
+Day Name,اسم اليوم
+Days Left,الأيام المتبقية
+Debit ({0}),مدين ({0}),Party Statement
+Decapitalization,غير راسماليه
+December,ديسمبر
+Default Bank Account For Employee,الحساب البنكي الافتراضي للموظف
+Default Cash Account For Employee,الحساب النقدي الافتراضي للموظف
+Default Insurance Account,الحساب الأفتراضى للضمانات البنكيه المصدره لصالح الغير
+Default Mode Of Payment,طريقة الدفع الافتراضية
+Default Receivable Accounts,حساب القبض الإفتراضي
+Default Receiving Insurance Account,الحساب الأفتراضى للضمانات البنكيه المحصله من الغير
+Default Salary Component For Attendance,مكونات الراتب الافتراضية للحضور
+Department Manager,مدير القسم
+Department Managers,مدراء الأقسام
+Department Manger,مدير القسم
+Department Name,اسم القسم
+Department is Required,القسم مطلوب
+Deposit Under Collection,ايداع تحت التحصيل
+Deposited,تم الايداع
+Depositor's Name,اسم المودع
+Direct Manager,المدير المباشر
+Director's Decision,قرار المدير
+Diseases,المرض
+Diseases (if exist),الأمراض (إن وجدت)
+District,الحي
+Do you  suffer from any diseases (Subscriber) ?,هل تعاني من اي أمارض (المشترك)؟
+Do you want recommand one of your friend or your relative,هل تريد ان توصي احد من أقاربك او أصدقائك؟
+Doctor,طبيب
+Early Checkout,الخروج المبكر
+Edit Full form,التحرير فى صفحة كاملة
+Email,البريد الإلكتروني
+Employee  Advance,سلفة
+Employee  custody,عهدة
+Employee Account number,رقم حساب الموظف
+Employee Advance Account not set in Optima HR Setting for this company.,حساب سلف الموظفين غير موجود في اعدادت التطبيق لهذه الشركة
+Employee Bank ID,رقم الحساب البنكي
+Employee Basic Salary,الراتب الاساسي للموظف
+Employee Not have Salary Structure Assignment,الموظف ليس لديه هيكل راتب محدد
+Employee Passport ID,رقم جواز السفر
+Employee Penalty Report,تقرير عقوبات الموظفين
+Enable Add Deduction After Permissions  Hours Allowed,تفعيل اضافة حسم بعد تخطي عدد الساعات المسموح بها
+Enable Add Deduction After Permissions  Number Allowed,تفعيل اضافة حسم بعد تخطي عدد المستندات المسموح بها
+Enable Add Deduction After Permissions Hours Allowed,تمكين إضافة خصم بعد السماح بعدد ساعات الإذن
+Enable Add Deduction After Permissions Number Allowed,تمكين إضافة خصم بعد السماح بعدد الإذن
+Enable Add Deduction For Checkin Late,تمكين إضافة خصم عند التسجيل المتأخر.
+Enable Add Deduction For Checkin Late ,تفعيل اضافة حسم عند الحضور المتاخر
+Enable Auto Deposit Under Collection In Time,تمكين الإيداع التلقائي ضمن تحت التحصيل في تاريخ استحقاق الشيك
+Enable Auto Pay Cheque In Time,تمكين تسجيل الصرف التلقائي للشيكات في تاريخ استحقاق الشيك
+Enable Optima Payment,تمكين الدفع أوبتيما
+End Work Date,تاريخ نهاية العمل
+Endorsed,مظهر
+Endorsed Cheque,تظهير الشيك
+Enter,دخول
+Enter Member QR Data,أدخل بيانات QR للعضو
+Enter QR Data,أدخل بيانات QR
+Error,خطأ
+Error fetching class schedule data: {0},خطأ في جلب بيانات جدول البرنامج: {0}
+Error fetching data,خطأ في جلب البيانات
+Error fetching data: {0},خطأ في جلب البيانات: {0}
+Error loading data: ,خطأ في تحميل البيانات:
+Error loading sessions,خطأ في تحميل الجلسات
+Error processing QR code. Please check error logs.,خطأ في معالجة رمز QR. يرجى التحقق من سجلات الأخطاء.
+Error validating membership for member {0}. Please check error logs.,خطأ في التحقق من عضوية العضو {0}. يرجى التحقق من سجلات الأخطاء.
+Error: ,خطأ:
+Estimated Cost,التكلفة التقديرية
+Estimated Cost Items,تكلفة الدورة التدريبة للصنف
+Expected Total,الإجمالي المتوقع
+Expected Total Amount,الاجمالي المتوقع
+Expire Date,تاريخ الانتهاء
+Export to Excel,تصدير إلى Excel
+Extend,تمديد
+Extend Validity,تمديد الصلاحية
+Facilities Amount ,قيمه التسهيلات البنكيه
+Facilities Rate (%)  ,(%) نسبه التسهيلات البنكيه
+Facility Amount,قيمه التسهيلات
+Failed to cancel training session. Please check error logs.,فشل في إلغاء جلسة التدريب. يرجى التحقق من سجلات الأخطاء.
+Failed to create attendance record. Please check error logs.,فشل في إنشاء سجل حضور. يرجى التحقق من سجلات الأخطاء.
+Failed to create log: {0},فشل في إنشاء السجل: {0}
+Failed to create membership. Please check error logs.,فشل في إنشاء العضوية. يرجى التحقق من سجلات الأخطاء.
+Failed to delete attendance records. Please check error logs.,فشل في حذف سجلات الحضور. يرجى التحقق من سجلات الأخطاء.
+Failed to delete training session. Please check error logs.,فشل في حذف جلسة التدريب. يرجى التحقق من سجلات الأخطاء.
+Failed to extend membership. Please check error logs.,فشل في تمديد العضوية. يرجى التحقق من سجلات الأخطاء.
+Failed to fetch class members. Please check error logs.,فشل في جلب أعضاء البرنامج. يرجى التحقق من سجلات الأخطاء.
+Failed to initialize camera elements,فشل في تهيئة عناصر الكاميرا
+Failed to load QR scanner library. Please check your internet connection.,فشل في تحميل مكتبة ماسح QR. يرجى التحقق من اتصال الإنترنت.
+Failed to load data. Please try again.,فشل في تحميل البيانات. يرجى المحاولة مرة أخرى.
+Failed to process QR code,فشل في معالجة رمز QR
+Failed to remove membership. Please check error logs.,فشل في إزالة العضوية. يرجى التحقق من سجلات الأخطاء.
+Failed to search for member,فشل في البحث عن العضو
+Failed to submit training session. Please check error logs.,فشل في تقديم جلسة التدريب. يرجى التحقق من سجلات الأخطاء.
+Father Email,بريد الأب الإلكتروني
+Father Name,اسم الأب
+Father Phone,هاتف الأب
+Father's Job,وظيفه الاب
+February,فبراير
+Fetching Training Sessions...,جاري جلب جلسات التدريب...
+Field in Salary Slip,اسم العمود في المرتبات
+Finacial,مالى
+Finance Email,بريد التمويل الإلكتروني
+First Secondary Trainer,المدرب الثانوي الأول
+First Value,القيمة الأولى
+Fly Ticket,تذكرة طيران
+For Collection,شيك للتحصيل
+"For the period {0} to {1}: total debit: {2}, total credit: {3}, net: {4}.",خلال الفترة من {0} إلى {1}: إجمالي المدين: {2}، إجمالي الدائن: {3}، الصافي: {4}.
+Found {0} training sessions,تم العثور على {0} جلسات تدريب
+Fourth,رابعا
+Fourth Value,القيمة الرابعة
+"Freeze accounting transactions up to specified date, nobody can make/modify entry except the specified Role.",تجميد المعاملات المحاسبية حتى تاريخ محدد ، لا يمكن لأي شخص إجراء / تعديل القيد باستثناء الدور المحدد.
+Fri,جمعة
+Friday,الجمعة
+Frist Secondary Commission Paid,دفع العمولة الثانوية الأولى
+From Date,من تاريخ
+From Date must be on or before To Date.,يجب أن يكون تاريخ البداية في تاريخ النهاية أو قبله.
+From Time,من وقت
+From date cannot be after to date,لا يمكن أن يكون تاريخ البداية بعد تاريخ النهاية
+Frozen,مجمد
+Full Name,الاسم الكامل
+GCC ID,رقم GCC
+GROUP_CONCAT,ضم المجموعات
+Gate,البوابة
+Gate Entry,دخول البوابة
+Gate Name,اسم البوابة
+Gate Number,رقم البوابة
+General Director,المدير العام
+Get Data,الحصول على البيانات
+Get From,الحصول من
+Grand Amount,إجمالي المبلغ
+Grand Class Price,إجمالي سعر الدورة التدريبة شاملة الضريبة
+Grand Class Price / One,سعر البرنامج الكبير / واحد
+Gratuity Calculator,حساب مكافأة نهاية الخدمة
+Gratuity Type,نوع مكافأة نهاية الخدمة
+Guarantor Address,عنوان الكفيل
+Guarantor Data,بيانات الكفيل
+Gym,الصالة الرياضية
+Gym Admin,مدير الصالة الرياضية
+Gym Member,عضو الصالة الرياضية
+Gym Membership,عضوية الصالة الرياضية
+Gym Settings,إعدادات الصالة الرياضية
+Gym Trainer,مدرب الصالة الرياضية
+Haircut %,نسبة الخصم المفروضة على قيمة الضمان %
+Halala,هللة
+Hall,القاعة
+Has Bank Commissions,لديه عمولات بنكية
+Has Bank Fees,لديه رسوم بنك
+Has a Commission?,أصدار عموله؟
+Healthy Details,تفاصيل الصحة
+Height (in meters),الطول (بالأمتار)
+Held,في انتظار الموافقه
+Home Allowance,بدل سكن
+How did you hear about our academy,كيف سمعت عن الأكاديمية؟
+ID Details,تفاصيل الهوية
+ID Details ,تفاصيل الهوية
+ID Number,رقم الهوية
+ID type,نوع الهوية
+IPAN Number,رقم الآيبان
+Identification,بيانات التعريف
+Identification Place Of Issue,مكان الاصدار
+If checked,picked qty won't automatically be fulfilled on submit of pick list.,إذا تم تحديده، فلن يتم استيفاء الكمية المختارة تلقائيًا عند إرسال قائمة الاختيار.
+"If checked, system will unlink the payment against the respective invoice.",إذا تم تحديده ، فسيقوم النظام بإلغاء ربط الدفعة بالفاتورة المعنية.
+If the condition is satisfied user will be rewarded with the points. eg. doc.status == 'Closed',إذا تم تحقيق الشرط، سيتم مكافأة المستخدم بالنقاط. على سبيل المثال، إذا كانت حالة المستند (doc) تساوي 'مغلق' (Closed)
+If you want to extend this membership,please check the 'For Extension' option.,إذا كنت تريد تمديد هذه العضوية، يرجى التحقق من خيار 'للتمديد'.
+Ignore Account Type Filter From Internal Transfer,تجاهل فلتر نوع الحساب في التحويل الداخلي
+Include Retuned Invoices,تضمين الفواتير المرتجعة
+Includes Trainer,يشمل المدرب
+Includes trainer,يشمل المدرب
+Incoming Bills (Purchase Invoice),الفواتير الواردة (فاتورة الشراء)
+Incoming Cheque Wallet Account,حساب إيداع الشيكات الوارده
+Indicators,المؤشرات
+Instagram,انستغرام
+Insurance Deduction,خصم التأمينات
+Invalid QR code format,تنسيق رمز QR غير صالح
+Invalid numeric values in class capacity data,قيم رقمية غير صالحة في بيانات سعة البرنامج
+Invalid numeric values in class session data,قيم رقمية غير صالحة في بيانات جلسة البرنامج
+Invite as user,دعوة كمستخدم
+Iqama Number,رقم Iqama
+Is Account Total In Salary Effect,هو يدخل في حساب الاجمالي في مؤثرات الرواتب
+Is Debit Note,هو ليس مدين
+Is Department Manger,هو مدير قسم
+Is Endorsed Cheque,هل شيك مظهر
+Is Exempt,معفى
+Is Manger,هو مدير
+Is Payable Cheque,هل هو أوراق الدفع
+Is Published,يتم نشر
+Is Receivable Cheque,هل هو أوراق القبض
+Is Salary Structure Assignment Componant,هو من مكونات تعين هيكل الرواتب
+Is Sales Man,هو رجل بيع
+Is Saudi Arabia,المملكة العربية السعودية
+Is Supervisor,هو مشرف
+Is Trainer,هو المدرب
+Is Zero Rated,تم تقييمه بنسبة صفر
+Is public,عام
+Is vacation,هي اجازة
+Is vacationer,هو مجاز
+Issuance,تم الاصدار
+Issuance From Endorsed,مُصدر من شيك مظهر
+Issuance from endorsed,اصدار من شيك مظهر
+Issue Commission,أصدار عموله؟
+Issue Commission Amount,قيمه العموله المصدره
+It Seems This Class is already Full,You Need to Update the Maximum Registered Members Value.,يبدو أن هذا البرنامج ممتلئ بالفعل، تحتاج إلى تحديث قيمة الحد الأقصى للأعضاء المسجلين.
+Item Description,وصف الصنف
+Item Interest,اهتمام مستفسر (الصنف)
+Item Name Too Short,اسم الصنف قصير جدًا
+"Item Name must have at least {0} characters for ZATCA. Fix it on these rows, and on the Item for future invoices: {1}",يجب ألا يقل اسم الصنف عن {0} أحرف حسب متطلبات هيئة الزكاة والضريبة والجمارك. عدّله في هذه الصفوف، وفي الصنف نفسه للفواتير القادمة: {1}
+Item Tax Template Missing,قالب ضريبة الصنف غير محدد
+"Item Tax Template is missing on these rows. Set it on each row, and on the Item or its Item Group for future invoices: {0}",قالب ضريبة الصنف غير محدد في هذه الصفوف. حدّده في كل صف، وفي الصنف أو مجموعة الأصناف للفواتير القادمة: {0}
+January,يناير
+July,يوليو
+June,يونيو
+Keyboard Shortcuts,اختصارات لوحة المفاتيح
+Lab,مقر التدريب
+Lab Actual Occupancy,الإشغال الفعلي لمقر التدريب
+Lab Capacity Utilization,استخدام سعة مقر التدريب
+Lab Occupancy,إشغال مقر التدريب
+Lab Occupancy Dashboard,لوحة تحكم إشغال مقر التدريب
+Lab Sales Tracking,تتبع مبيعات مقر التدريب
+Labor Law,قانون العمل
+Last Salary Slab Amount,قائمة أخر راتب
+Last working days,أخر أيام العمل
+Last working days salary,راتب أخر أيام العمل
+Late Checkin,الخول المتأخر
+Latest Final Session Amount,أحدث مبلغ جلسة نهائي
+Lead Interest,اهتمام مستفسر (القسم)
+Leads  ,العملاء المتوقعون
+Learn about ,تعرف على
+Leave And Resignation Payment Account,حساب دفع الإجازات والاستقالة
+Leave Encashment Amount,اجمالي رصيد الأجازات
+Leave Encashment Days,رصيد الأجازات بالأيام
+Leave application before one day for normal vacation and 30 day for annual vacation,you can set days in leave type,تقديم طلب إجازة قبل يوم واحد للعطلة العادية و30 يومًا للعطلة السنوية، يمكنك تعيين الأيام في نوع الإجازة.
+Leave application before one day for normal vacation and 30 day for annual vacation,you can set days in leave type,تقديم طلب إجازة قبل يوم واحد للعطلة العادية وقبل 30 يومًا للإجازة السنوية، يمكنك تحديد عدد الأيام في نوع الإجازة.
+Length in Days,الطول بالأيام
+Let Account Paid From and Account Paid To accept accounts of any type instead of only Bank and Cash,السماح باختيار حسابات من أي نوع في الحساب المدفوع منه والحساب المدفوع إليه بدلاً من البنك والنقدية فقط
+Location,الموقع
+Location Details,تفاصيل الموقع
+Locker,الخزانة
+Locker Booking,حجز الخزانة
+Locker Info,معلومات الخزانة
+Log out,تسجيل الخروج
+Loss Date,تاريخ الخساره
+Lost Expense Bank Guarantee Account,حساب خسائر الضمانات البنكيه
+MHRSD license,رخصة MHRSD
+MISA license,رخصة MISA
+MOMRAH license,رخصة MOMRAH
+Main,رئيسي
+Main Commission,العمولة الرئيسية
+Main Commission Paid,دفع العمولة الرئيسية
+Main Commissions,العمولات الرئيسية
+Main Details,التفاصيل الرئيسية
+Main Title,العنوان الرئيسي
+Main Trainer Commission Method via ,طريقة عمولة المدرب الرئيسي عبر
+Make Item Group visible in website,اجعل مجموعة العناصر مرئية في موقع الويب
+March,مارس
+Mark Present,حدد كحضور
+Maximum Registered Members,الحد الأقصي من الاعضاء المسجلين
+May,مايو
+Measurements,القياسات
+Member,العضو
+Member Email,بريد العضو الإلكتروني
+Member History,تاريخ العضو
+Member Measurements,قياسات العضو
+Member Membership Details,تفاصيل عضوية العضو
+Member Name,اسم العضو
+Member Ship,العضوية
+Member email,بريد العضو الإلكتروني
+Member found: {0},تم العثور على العضو: {0}
+Member is required,العضو مطلوب
+Member not found,العضو غير موجود
+Member not found: {0},العضو غير موجود: {0}
+Member that is allocated locker,العضو المخصص له الخزانة
+Member {0} does not have a membership for this class,العضو {0} ليس لديه عضوية لهذا البرنامج
+Member {0} is already marked as present,العضو {0} تم وضع علامة حضور عليه بالفعل
+Member {0} is not registered for this session,العضو {0} غير مسجل لهذه الجلسة
+Member {0} marked as present,تم وضع علامة حضور على العضو {0}
+Member {0} not found,العضو {0} غير موجود
+Member {0}'s contract is not valid. Current status: {1},عقد العضو {0} غير صالح. الحالة الحالية: {1}
+Member {0}'s membership is not active. Current status: {1},عضوية العضو {0} غير نشطة. الحالة الحالية: {1}
+Members Datails,تفاصيل الأعضاء
+Membership,عضوية
+Membership Deleted,تم حذف العضوية
+Membership Gantt,غانت العضوية
+Membership Reactivated,تم إعادة تنشيط العضوية
+Membership Status,حالة العضوية
+Membership Tracking,تتبع العضوية
+Membership Type,نوع العضوية
+Membership Types,أنواع العضوية
+Memeber Ship,العضوية
+Memebers,الأعضاء
+Mention if a non-standard receivable account,اذكر اذ كان الحساب غير أساسي
+Minimum Registered Members,الحد الأدني من الاعضاء المسجلين
+Minimum Registered Members cannot be greater than Maximum Registered Members,لا يمكن أن يكون الحد الأدنى للأعضاء المسجلين أكبر من الحد الأقصى للأعضاء المسجلين
+Minimum quantity should be as per Stock UOM,يجب ان يكون الحد الأدنى للكمية وفقا لوحدة قياس المخزون
+Missing Company Settings In Optima HR Setting : {0},إعدادات الشركة المفقودة في إعدادات التطبيق: {0}
+Mobile allowance,خصم الهاتف
+Mon,اثنين
+Month View,العرض الشهري
+Monthly Salary Slip,كشف الراتب الشهري
+Monthly Subscription,الاشتراك الشهري
+Monthly Subscription ,الاشتراك الشهري
+Monthly Target Sessions,الجلسات المستهدفة الشهرية
+More Info,المزيد من المعلومات
+Mother Email,بريد الأم الإلكتروني
+Mother Name,اسم الأم
+Mother Phone,هاتف الأم
+Mother's Job,وظيفه الام
+Multi Expense,مصروفات متعددة
+My last day will be,أخر يوم عمل
+Name Additional Salary,اسم الراتب الإضافي
+Naming Series,سلسلة التسمية
+National ID,الهوية الوطنية
+Net Class Price / One,صافي سعر الدورة التدريبة للفرد غير شامل الضريبة
+Net Class Price is Required,سعر البرنامج الصافي مطلوب
+Network error occurred,حدث خطأ في الشبكة
+New Customer Acquisition,تقرير الاستحواذ علي العملاء الجدد
+New End Date,تاريخ الأنتهاء الجديد
+No Class Cost Estimation found for the selected class: {0},لم يتم العثور على تقدير تكلفة برنامج للبرنامج المحدد: {0}
+No Data,لا توجد بيانات
+No Payment Entry found for this Receivable Cheque,لا توجد سندات استلام تخص هذا الشيك المستلم
+No QR code detected in the image. Please try another image.,لم يتم اكتشاف رمز QR في الصورة. يرجى تجربة صورة أخرى.
+No Shifts assigned for Employee: {0} in time: {1},لا يوجد تعين للورديات عند الموظف {0} في الوقت {1}
+No active memberships found,لم يتم العثور على عضويات نشطة
+No active memberships found for the selected lab and date range.,لم يتم العثور على عضويات نشطة لمقر التدريب المحدد ونطاق التاريخ.
+No address added yet.,لا عناويين مضافة
+No attendance records found,لم يتم العثور على سجلات حضور
+No class records found,لم يتم العثور على سجلات برنامج
+No contacts added yet.,لا جهات اتصال مضافة
+No data found for the selected criteria,لم يتم العثور على بيانات للمعايير المحددة
+No data to display,لا توجد بيانات للعرض
+No member found with QR code,لم يتم العثور على عضو برمز QR
+No member found with QR code: {0},لم يتم العثور على عضو برمز QR: {0}
+No membership records found,لم يتم العثور على سجلات عضوية
+No memberships found,لم يتم العثور على عضويات
+No of Extended Days,عدد الأيام الممتد تجدها
+No open classes found,لم يتم العثور على برامج مفتوحة
+No sales men found for this period,لم يتم العثور على رجال مبيعات لهذه الفترة
+No sales records found,لم يتم العثور على سجلات مبيعات
+No sessions found for the selected period,لم يتم العثور على جلسات للفترة المحددة
+No trainers found for this period,لم يتم العثور على مدربين لهذه الفترة
+No training sessions found,لم يتم العثور على جلسات تدريب
+No training sessions found for the selected trainer and date range,لم يتم العثور على جلسات تدريب للمدرب المحدد ونطاق التاريخ
+Note: On checking Is Mandatory the accounting dimension will become mandatory against that specific account for all accounting transactions,ملاحظة: عند الفحص إلزامي ، سيصبح البعد المحاسبي إلزاميًا مقابل هذا الحساب المحدد لجميع المعاملات المحاسبية
+Notes,ملاحظات
+November,نوفمبر
+Number of Hours,عدد ساعات الاستئذان
+Occupancy,الإشغال
+Occupied,مشغول
+October,أكتوبر
+Old Amount Including Tax,الرصيد السابق شامل الضريبة
+Old Class Sessions,جلسات البرنامج القديمة
+Old End Date,تاريخ النهاية القديم
+Old Session Left,الجلسة المتبقية القديمة
+Old Start Date,تاريخ البداية القديم
+Old Status,الحالة القديمة
+Only,فقط
+Open Report,فتح التقرير
+Operation Manager,مدير العمليات
+Operational Risk Amount,نسبة التكلفة التشغيلة للدورة بالقيمة
+Operational Risk Percent (%),نسبة التكلفة التشغيلة للدورة %
+Opportunity source,مصدر الفرصة
+Optima Payment Scheduler,أوبتيما جدولة الدفع
+Optima Payment Setting,إعداد الدفع أوبتيما
+Other Cost Amount,نسبة التكلفة الاخري للدورة بالقيمة
+Other Cost Percent (%),نسبة التكلفة الاخري للدورة %
+Other ID,رقم اخر
+Other Notes,ملاحظات أخرى
+Other than,غير ذالك
+Over Head,نسب تكلفة الدورة التدريبة
+Over Head Amount,نسبة التكلفة علي الصنف بالقيمة
+Over Head Precent (%),نسبة التكلفة علي الصنف %
+Over target Percent ( % ),نسبة الزيادة في الهدف عن النسبة المئوية المستهدفة (٪)
+PRLE-.####,PRLE -. ####
+Paid,مدفوع
+Parent Locker,الخزانة الأب
+Parents Details,تفاصيل الوالدين
+Passport ID,رقم جواز السفر
+Paste or type the QR code data here (Format: Member: Name\||||Phone: Number),الصق أو اكتب بيانات رمز QR هنا (التنسيق: Member: Name||||Phone: Number)
+Paste or type the QR code data here (Format: Member: Name||||Phone: Number),الصق أو اكتب بيانات رمز QR هنا (التنسيق: Member: Name||||Phone: Number)
+Pay Cheque,سداد الشيك
+Payable Cheque,شيك واجب الدفع
+Payee Name,اسم المستفيد
+Penalty,الجزاء
+Penalty Date,تاريخ الجزاء
+Penalty Relation,نوع المخالفه
+Penalty Type,نوع الجزاء
+Pending By Department Manager,في انتظار الموافقة من مدير القسم
+Pending For Approved,في انتظار الموافقة
+Per Invoice Amount,لكل مبلغ الفاتورة
+Percentage,النسبة المئوية
+Percentage you are allowed to order more against the Blanket Order Quantity. For example: If you have a Blanket Order of Quantity 100 units. and your Allowance is 10% then you are allowed to order 110 units.,النسبة المئوية المسموح لك بطلب المزيد منها مقابل كمية الطلب الشاملة. على سبيل المثال: إذا كان لديك طلب شامل بكمية 100 وحدة. والمخصص الخاص بك هو 10%، فيُسمح لك بطلب 110 وحدة.
+Permissions,الاذونات
+Phone Number,رقم الهاتف
+Photo,الصورة
+Pick List,قائمة الاختيار
+Places,أماكن
+Plan,خطة
+Plan Details,تفاصيل الخطة
+Plan Name,اسم الخطة
+Please Set {0} In Optima HR Setting,يرجى ضبط {0} في إعدادات التطبيق
+Please provide From Date and To Date,يرجى تقديم تاريخ البداية وتاريخ النهاية
+Please provide Trainer,From Date and To Date,يرجى تقديم المدرب، تاريخ البداية وتاريخ النهاية
+Please provide at least Trainer or Class,يرجى تقديم المدرب أو البرنامج على الأقل
+Please provide from_date and to_date,يرجى تقديم from_date و to_date
+Please provide lab,from_date, and to_date
+Please provide member,يرجى تقديم العضو
+Please provide member,from_date, and to_date
+Please provide sales_man,from_date, and to_date
+Please provide trainer,from_date, and to_date
+Please provide year,date_range, and period
+Please select From Date,يرجى تحديد تاريخ البداية
+Please select From Date and To Date,يرجى تحديد تاريخ البداية وتاريخ النهاية
+Please select To Date,يرجى تحديد تاريخ النهاية
+Please select Year and Period,يرجى تحديد السنة والفترة
+Please select a Class Planning,يرجى تحديد تخطيط برنامج
+Please select a Lab,يرجى تحديد مقر تدريب
+Please select a Member,الرجاء تحديد عضو
+Please select a Sales Man,يرجى تحديد رجل مبيعات
+Please select a Trainer,يرجى تحديد مدرب
+Please select a valid period,يرجى تحديد فترة صالحة
+Please select all filter options,يرجى تحديد جميع خيارات التصفية
+Please select at least Trainer or Class,يرجى تحديد المدرب أو البرنامج على الأقل
+Please select date range,يرجى تحديد نطاق التاريخ
+Please set Expense Account in Academy Setting,يرجى تعيين حساب المصروفات في إعدادات الأكاديمية
+Please set Payable Account in Academy Setting,يرجى تعيين حساب الدفع في إعدادات الأكاديمية
+Please set a default company,يرجى تعيين شركة افتراضية
+Posting Data,الى تاريخ
+Posting Date,تاريخ النشر
+Posting Date should be greater than,تاريخ النشر يجب ان يكون اكبر من
+Posting Date should be greater than {0},يجب أن يكون تاريخ النشر أكبر من {0}
+Preparing the statement PDF...,جارٍ تجهيز ملف PDF لكشف الحساب...
+Present,الحضور
+Present Or Absence,حاضر أو غائب
+Present Percentage,نسبة الحضور
+Price,السعر
+Price ,قيمة
+Price / Customer,السعر / العميل
+Price / Per Customer,السعر لكل عميل
+Price Not Found,السعر غير موجود
+Primary Contact,بيانات الاتصال الاساسية
+Private Key,مفتاح سري
+Profit Percentage  (%),نسبة الربح (%)
+Profit Percentage (%),نسبة الربح (%)
+Program Data,بيانات البرنامج
+Program Duration,مدة البرنامج
+Program Start Date,تاريخ بدء البرنامج
+Public Key,المفتاح العمومي
+QR Code,رمز الاستجابة السريعة
+QR Code Data,بيانات رمز QR
+QR Scanner,ماسح QR
+QR Scanner requires additional library. Please use manual entry option.,يتطلب ماسح QR مكتبة إضافية. يرجى استخدام خيار الإدخال اليدوي.
+QR data is required,بيانات QR مطلوبة
+QTY,الكمية
+QZ Tray Connection Active!,اتصال مشاهدة QZ بالموقع!
+Quantity that must be bought or sold per UOM,الكمية التي يجب شراؤها أو بيعها لكل وحدة قياس
+Quarter Day,ربع يوم
+Rating,تقييم
+Rating Comments,تعليقات التقييم
+Reason For issuance,سبب صدور الفاتورة
+Reasons for Resignation,أسباب الاستقالة
+Receivable Accounts,حساب القبض
+Receivable Cheque,شيك مستلم
+Reception Log,سجل الاستقبال
+Recommandation,توصيات
+Redeposit,اعادةايداع
+Reference Invoice,فاتورة مرجعية
+References,المراجع
+Regarding The Marketing and Design Department,بخصوص قسم التسويق والتصميم
+Regarding The Sales Department,بخصوص قسم المبيعات
+Registered,العملاء المسجلون
+Registered Customers,العملاء المسجلين
+Registration Contract Kid,نموذج تعاقد الغير بالغ
+Registration Contract Subscriber,نوذج تعاقد البالغ
+Registration Contract Type,نوع نموذج التعاقد
+Registration Form,نماذج التسجيل
+Registration Type,نوع الرخصة
+Reject Cheque,شيك مرفوض
+Rejected By Accounts Manager,مرفوضة من قبل المدير المالي
+Rejected By Operation Manager,مرفوضة من قبل مدير العمليات
+Relative Data,بيانات الاقارب
+Relative Name,اسم القريب
+Relative Relation,علاقة القريب بك
+Remaining Hours,عدد الساعات المتبقية
+Remaining Seats,المقاعد المتبقية
+Remarks,الملاحظات
+Repeat Status,حالة التكرار
+Report,تقارير
+Resignation,الأستقالة
+Resignation Account,حساب الاستقالة
+Resignation Applicant,طالب الاستقالة
+Resignation Letter,نص الأستقالة
+Resignation Reason,سبب الأستقالة
+Resting Heart Rate,معدل ضربات القلب أثناء الراحة
+Retured Date,تاريخ الأرتداد
+Return Amount,المبلغ المسترد
+Return Cheque,شيك مرتد
+Return Loans,أسترجاع السلف
+Return Paid Leave Amount,اجمالي التعويض المادي عن الأجازات
+Return Paid Leave Days,خصم الاجازات المدفوع
+Return To Holder,اعادة الي المالك
+Return in One Payment,استرداد دفعة واحدة
+Reviewed,تمت مراجعه
+Role Allowed to Over Bill,الدور المسموح به لأكثر من فاتورة
+Room,غرفة
+Row {0}# Paid Amount cannot be greater than Final Result,الصف {0}# لا يمكن أن يكون المبلغ المدفوع أكبر من النتيجة النهائية
+Row {0}# Paid Amount cannot be greater than Total Dues amount,الصف {0}# لا يمكن أن يكون المبلغ المدفوع أكبر من إجمالي مبلغ المستحقات،
+SSA Name,اسم الحقل في تعين هيكل الرواتب
+Salary Allowance,راتب البدلات
+Salary Allowance ,البدلات
+Salary Component in Setting is required,مكون الراتب في اعدادات التطبيق مطلوب
+Salary Effect,مؤثرات الرواتب
+Salary Slip Export Configuration,اعدادات تصدير المرتب
+Sales Commission Team,عمولة فريق المبيعات
+Sales Commission Team (Sales Man),فريق عمولة المبيعات (رجل المبيعات)
+Sales Commissions,عمولات المبيعات
+Sales Man,البائع
+Sales Man History,تاريخ رجل المبيعات
+Sales Man Mangers,مدراء رجال المبيعات
+Sales Man Name,اسم رجل المبيعات
+Sales Man and Mangers,رجل المبيعات والمديرين
+Sales Man not found,رجل المبيعات غير موجود
+Sales Manager,مدير المبيعات
+Sat,سبت
+Saturday,السبت
+Scan Member QR Code,مسح رمز QR للعضو
+Scan QR Code,مسح رمز QR
+Search Member,البحث عن عضو
+Second,ثانيا
+Second Secondary Commission Paid,دفع العمولة الثانوية الثانية
+Second Secondary Trainer,المدرب الثانوي الثاني
+Second Value,القيمة الثانية
+Secondary Commission,العمولة الثانوية
+Secondary Commissions,العمولات الثانوية
+Secondary Trainer Commission Method via,طريقة عمولة المدرب الثانوي عبر
+Select Class Cost Estimation,تحديد تقدير تكلفة البرنامج
+Select Day,تحديد اليوم
+Select From Date,حدد من تاريخ
+Select Session,تحديد الجلسة
+"Select a party, a company and a period first.",اختر الطرف والشركة والفترة أولاً.
+"Select a party, a company and a period to see the statement.",اختر الطرف والشركة والفترة لعرض كشف الحساب.
+Select a {0} first.,اختر {0} أولاً.
+Select the role that is allowed to submit transactions that exceed credit limits set. The credit limit can be set in the Customer form.,حدد الدور المسموح به لإرسال المعاملات التي تتجاوز الحدود الائتمانية المعينة. يمكن تعيين حد الائتمان في نموذج العميل.
+September,سبتمبر
+Serial Nos and Batches,الرقم التسلسى للوحدة و الرقم التسلى للمجموعة
+Session,الجلسة
+Session Date,تاريخ الجلسة
+Session Left,الجلسة المتبقية
+Session Members,أعضاء الجلسة
+Session Number,رقم الجلسة
+Session Price /One,سعر الجلسة / واحد
+Session Removed Successfully,تم إزالة الجلسة بنجاح
+Session per Month,جلسة في الشهر
+Sessions per Month,جلسات في الشهر
+Set Name,تعيين الاسم
+Set it if the class has a constant number of sessions in a month. If not,keep it 0.,قم بتعيينه إذا كان للبرنامج عدد ثابت من الجلسات في الشهر. إذا لم يكن كذلك، احتفظ به 0.
+Set this template as the default for all sales transactions,قم بتعيين هذا النموذج كافتراضي لجميع معاملات المبيعات
+Set {0} first.,حدد {0} أولاً.
+Sets,المجموعات
+Setup Wizard,معالج الإعدادات
+Shift Type Name,اسم نوع وردية العمل
+Short Address,العنوان المختصر
+"Similar to the previous option, this unlinks any advance payments made against Purchase/Sales Orders.",على غرار الخيار السابق ، يؤدي هذا إلى إلغاء ربط أي مدفوعات مقدمة مقابل أوامر الشراء / المبيعات.
+Social,اجتماعي
+Stadium,الملعب
+Start Data,من تاريخ
+Start Work Date,تاريخ بداية العمل
+Start Work Date cannot be less than End Work Date,تاريخ بداية العمل لايمكن ان يكون اقل من تاريخ انتهاء العمل
+Statement of Account,كشف حساب
+"Statement of Account for {0}, {1} to {2}",كشف حساب {0}، من {1} إلى {2}
+Status Must be Approved,يجب الموافقة على الحالة
+Stock Ledger IN Warehouses,تقرير المخزون في المخازن
+Structure Name,اسم الهيكل
+Subscriber Data,بيانات المشتركين
+Subscriber Diseases,الأمراض التي يعاني منها المشترك
+Subscriber Name,اسم المشترك
+Subscriber health,الحالة الصحية للمشترك
+Success,نجاح
+Sun,أحد
+Sunday,الأحد
+SuperVisor,المشرف
+Supplier Statement,كشف حساب المورد
+Supplier-Wise Sales Analytics,تحليل المبيعات حسب المورد
+System Manager,مدير النظام
+Target,المبلغ المستهدف
+Target Name,اسم الهدف
+Tax ID missing for {} in the company document,المعرّف الضريبي مفقود لـ {} في مستند الشركة
+Tax Identification Number,رقم التعريف الضريبي
+Tax category can be set on Addresses. An address can be Shipping or Billing address. Set which addres to select when applying Tax Category.,يمكن تعيين فئة الضريبة على العناوين. يمكن أن يكون العنوان هو عنوان الشحن أو الفواتير. قم بتعيين الأصناف التي سيتم تحديدها عند تطبيق فئة الضريبة.
+Taxes Table,جدول الضرائب
+Teacher,مدرس
+Telephony,مكالمة تلفونية
+The Amount Actually Collected,المبلغ الذي تم جمعه فعلا
+The Date of Post the Ad,تاريخ نشر الإعلان
+The Date of Product Sales Training,تاريخ بداء تدريب المبيعات على بيع المنتج
+The Date of Receipt of Marketing,تاريخ استلام التسويق
+The Date of Training Ad ,تاريخ تسليم التدريب لقسم التسويق
+The Maximum Permission Hours {0},الحد الأقصى لساعات الأذونات {0}
+The Maximum Permsission Available {0},الحد الأقصى المسموح به من الأذونات {0}
+The Maximum Working Hours have been Exhausted {0},لقد تم استنفاد الحد الأقصى لساعات العمل {0}
+"The percentage by which you can overbill transactions. For example, if the order value is $100 for an Item and percentage here is set as 10% then you are allowed to bill for $110.",النسبة المئوية التي يمكنك من خلالها المبالغة في فواتير المعاملات. على سبيل المثال ، إذا كانت قيمة الطلب هي 100 دولار لصنف ما وتم تعيين النسبة المئوية هنا على 10٪ ، فيُسمح لك بالفوترة بمبلغ 110 دولارات.
+There is an extension invoice on this membership,please cancel the extension invoices first,يوجد فاتورة تمديد على هذه العضوية، يرجى إلغاء فواتير التمديد أولاً
+There is no leave due for this employee,لايوجد مستحقات اجازات لهذا الموظف
+Third,ثالثا
+Third Value,القيمة الثالثة
+This Account will be distributed by cost centers of classes.,سيتم توزيع هذا الحساب حسب مراكز تكلفة البرامج.
+This Account will carry the party type (employee) and the party is trainer it self.,سيحمل هذا الحساب نوع الطرف (موظف) والطرف هو المدرب نفسه.
+This Class is not Registered for this Member ,so you cannot extend for this member,هذا البرنامج غير مسجل لهذا العضو، لذا لا يمكنك التمديد لهذا العضو
+"This Doctype is Secondary, It Depends on a Valid Leave, Please Create It from The Leave Application",هذا المستند ثانوي انه يعتمد علي اجازة صالحة ، الرجاء قم بانشاءه من طلب الاجازة
+This Membership is Frozen,please Update the Membership to Active,هذه العضوية مجمدة، يرجى تحديث العضوية إلى نشطة
+This Number for the reports to get Target Price When the class has a (Session Price /One ) method.,هذا الرقم للتقارير للحصول على السعر المستهدف عندما يكون للبرنامج طريقة (سعر الجلسة / واحد).
+This amount is from the latest invoice.,هذا المبلغ من أحدث فاتورة.
+This is system generated field.,هذا حقل مولد من النظام.
+This is the Primary Price for the item (Item Price doc) when class cost estimation created.,هذا هو السعر الأساسي للعنصر (وثيقة سعر العنصر) عند إنشاء تقدير تكلفة البرنامج.
+This is the Primary Price for the item (Item Price doctype) when class cost estimation created|||,if you leave it the system depend on Academy Setting.,هذا هو السعر الأساسي للعنصر (نوع وثيقة سعر العنصر) عند إنشاء تقدير تكلفة البرنامج|||، إذا تركته يعتمد النظام على إعدادات الأكاديمية.
+Thrusday,الخميس
+Thu,خميس
+Thursday,الخميس
+Time Difference,عدد ساعات الاستئذان
+To Date,إلى تاريخ
+To Time,إلى وقت
+To Time Must be Greater Than From Time,يجب أن يكون بداية الوقت اكبر من نهاية الوقت
+ToTal Actual,إجمالي الفعلي
+ToTal Budget,الميزانية الإجمالية
+ToTal Difference,اجمالي الفرق
+Toggle Full Width,عرض مليء الشاشة
+Total Class Session,إجمالي جلسة البرنامج
+Total Commissions,إجمالي العمولات
+Total Cost and Profit,إجمالي تكلفة و ربح الدورة التدريبة
+Total Expected Amount,إجمالي المبلغ المتوقع
+Total Gratuity Amount,اجمالي مبلغ مكافأة نهاية الخدمة
+Total Revenues,إجمالي الإيرادات
+Total Salary,أجمالي الراتب
+Total Sales,إجمالي المبيعات
+Total Work Days,اجمالي ايام العمل
+Total Work years,اجمالي سنوات العمل
+Trainer,المدرب
+Trainer Assignment,تعيين المدرب
+Trainer Balance,رصيد المدرب
+Trainer Commission,عمولة المدرب
+Trainer Commission Payment,دفع عمولة المدرب
+Trainer Commission Payment for {0} from {1} to {2},دفع عمولة المدرب لـ {0} من {1} إلى {2}
+Trainer Details,تفاصيل المدرب
+Trainer History,تاريخ المدرب
+Trainer Subscription,اشتراك المدرب
+Trainer not found,المدرب غير موجود
+Trainers,المدربون
+Trainers Commissions,عمولات المدربين
+Trainers Commissions Accounts,حسابات عمولات المدربين
+Trainers Details,تفاصيل المدربين
+Training Ad ,الإعلان بعد الستليم
+Training Payment,دفع التدريب
+Training Payment Details,تفاصيل دفع التدريب
+Training Schedule,الجدول العام
+Training Schedule Details,تفاصيل جدول التدريب
+Training Schedule Name,اسم جدول التدريب
+Training Schedule Report,تقرير الجدول العام
+Training Session,جلسة التدريب
+Training Session Details,تفاصيل جلسة التدريب
+Training Session Tracking,تتبع جلسة التدريب
+Translate Data ,ترجمه البيانات
+Transportation Allowance,بدل مواصلات
+Travel allowance,خصم السفر
+Tue,ثلاثاء
+Tuesday,الثلاثاء
+Type,النوع
+Type Of Enter,نوع الصرف
+User Details,بيانات المستخدم
+Users with this Role are allowed to set frozen accounts and create/modify accounting entries against frozen accounts.,يُسمح للموظفين الذين لهم هذا الدور بتعيين حسابات مجمدة وإنشاء / تعديل قيود المحاسبة مقابل الحسابات المجمدة.
+VAT Amount (SAR),مبلغ ضريبة القيمة المضافة (ريال سعودي)
+VAT on Purchases,ضريبة القيمة المضافة (المدخلات)
+VAT on Sales,ضريبة القيمة المضافة (المخرجات)
+Vacation Start Date,تاريخ بدء الإجازة
+Valuation Rate is Required,معدل التقييم مطلوب
+Voucher No.,رقم السند
+Vourcher No,رقم المستند
+Waiting to Full,في انتظار الامتلاء
+Waitlisted,على قائمة الانتظار
+We look forward to providing you with the best service,نتطلع لتقديم افضل خدمة لكم
+We thank you for subscribing to the Human Building Academy,نشكركم للإشتراك في اكاديمية بناء الانسان
+Website Settings,إعدادات الموقع
+Wed,أربعاء
+Wednesday,الأربعاء
+Weight,وزن
+Weight (in kilograms),الوزن (بالكيلوغرامات)
+Weight (kg) ,الوزن (كجم)
+WhatsApp  Phone Number,رقم هاتف الواتس اب
+WhatsApp Phone Number,رقم هاتف واتساب
+With Facilities,مع تسهيلات
+Without Facilities,بدون تسهيلات
+Work Anniversaries,الذكرى السنوية للعمل
+Work Assignment,مهمة عمل
+Work Starting Date,تاريخ بدء العمل
+Workflow State,حالة سير العمل
+Workout Plan,خطة التمرين
+Workout Sets,مجموعات التمرين
+Yearly Target,الميزانية السنوية
+Yearly Target Details,تفاصيل الهدف السنوى
+You are not permitted to open the {0} report.,ليس لديك صلاحية فتح تقرير {0}.
+"You can add a row for a tax rule here. These rules can be applied on the net total, or can be a flat amount.",يمكنك إضافة صف لقاعدة ضريبية هنا. يمكن تطبيق هذه القواعد على الإجمالي الصافي ، أو يمكن أن تكون مبلغًا ثابتًا.
+Your browser does not support camera access. Please use Chrome,Firefox, or Safari.
+Your browser does not support camera access. Please use the manual entry option.,متصفحك لا يدعم الوصول إلى الكاميرا. يرجى استخدام خيار الإدخال اليدوي.
+added,وأضاف
+assignees,المحال إليهم
+comments,تعليقات
+component,مكون
+count,عدد
+credit,دائن
+debit,مدين
+doc,وثيقة
+first,اولأ
+for Main Trainer,للمدرب الرئيسي
+for Secondary Trainer,للمدرب الثانوي
+fourth,رابعا
+full_name,الاسم الكامل
+gle_posting_date,تاريخ
+is_published,منشور
+item,غرض
+la jamil,لا جميل
+lead is organization,مباردة البيع منظمة
+only,فقط
+overwrite,الكتابة فوق
+paid_amount,المبلغ المدفوع
+pe,بي
+photo,الصورة
+qty,الكمية
+rank,مرتبة
+removed,إزالة
+return_amount,قيمة المرتجع
+route,طريق
+second,ثانيا
+third,ثالثا
+unique_count,فريد_كونت
+⛔ Empty Session: This session has no members,⛔ جلسة فارغة: هذه الجلسة ليس لها أعضاء
+⛔ Invalid session number or total class sessions,⛔ رقم جلسة غير صالح أو إجمالي جلسات البرنامج
+⛔ Session Number MUST be Less Than or Equal to Total Class Sessions,⛔ يجب أن يكون رقم الجلسة أقل من أو يساوي إجمالي جلسات البرنامج
+✅ Membership Extended,✅ تم تمديد العضوية
+✅ Session Created Successfully,✅ تم إنشاء الجلسة بنجاح
+✅ Session Saved Successfully . If you're done and want to confirm the session ,Please submit the session,✅ تم حفظ الجلسة بنجاح. إذا انتهيت وتريد تأكيد الجلسة، يرجى تقديم الجلسة
+✅Membership Created,✅ تم إنشاء العضوية
