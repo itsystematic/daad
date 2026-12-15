@@ -57212,3 +57212,215 @@ msgstr "{0}: {1} طائر من {2}"
 # Added from optima_poultry
 msgid "{0}d late"
 msgstr "متأخر {0} يوم"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "1 row will be inserted."
+msgstr "سيتم إدراج صف واحد."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "1 row will be updated."
+msgstr "سيتم تحديث صف واحد."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "1 uploaded file is waiting for review."
+msgstr "ملف واحد مرفوع ينتظر المراجعة."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Add many from a spreadsheet"
+msgstr "إضافة عدة سجلات من جدول بيانات"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Back to top"
+msgstr "العودة إلى الأعلى"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Column width cannot be saved because Disable Scrolling is enabled in List Settings"
+msgstr "لا يمكن حفظ عرض العمود لأن «تعطيل التمرير» مفعّل في إعدادات القائمة"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Could not load this list. Please refresh the page."
+msgstr "تعذر تحميل هذه القائمة. يرجى تحديث الصفحة."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Could not open My Settings. Please refresh the page."
+msgstr "تعذر فتح «إعداداتي». يرجى تحديث الصفحة."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Create from PDFs or images"
+msgstr "إنشاء من ملفات PDF أو صور"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Delete template"
+msgstr "حذف النموذج"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Document Settings"
+msgstr "إعدادات المستند"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Documents for Review"
+msgstr "مستندات للمراجعة"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Earlier Requests"
+msgstr "الطلبات السابقة"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Edit the highlighted cells to fix them, or select rows to skip them during import."
+msgstr "عدّل الخلايا المظللة لتصحيحها، أو حدد الصفوف لتخطيها أثناء الاستيراد."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Email Link"
+msgstr "إرسال الرابط بالبريد الإلكتروني"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "File Changed"
+msgstr "تغيّر الملف"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Fix Issues"
+msgstr "إصلاح المشكلات"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Flow"
+msgstr "التدفق"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "ID is mandatory to update records."
+msgstr "المعرّف إلزامي لتحديث السجلات."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Its assets are missing. Build the app that ships it."
+msgstr "ملفاته غير موجودة. ابنِ التطبيق الذي يتضمنه."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "No data to save. Change at least one field before saving."
+msgstr "لا توجد بيانات للحفظ. غيّر حقلاً واحداً على الأقل قبل الحفظ."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "No data to save. Change at least one field first."
+msgstr "لا توجد بيانات للحفظ. غيّر حقلاً واحداً على الأقل أولاً."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "No files are waiting for review."
+msgstr "لا توجد ملفات تنتظر المراجعة."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "No saved templates. Try saving the current form as a template."
+msgstr "لا توجد نماذج محفوظة. جرّب حفظ النموذج الحالي كنموذج."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Nothing to Import"
+msgstr "لا يوجد ما يُستورد"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Open template"
+msgstr "فتح النموذج"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "PDFs and images only."
+msgstr "ملفات PDF والصور فقط."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Please enter a template name"
+msgstr "يرجى إدخال اسم النموذج"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Process"
+msgstr "معالجة"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Queueing Failed"
+msgstr "فشلت الإضافة إلى قائمة الانتظار"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Reading Google Sheet"
+msgstr "جارٍ قراءة جدول Google"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Remove this file from review?"
+msgstr "إزالة هذا الملف من المراجعة؟"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Replace with current form values"
+msgstr "الاستبدال بقيم النموذج الحالي"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Request via Web Form"
+msgstr "الطلب عبر نموذج ويب"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Save as Template"
+msgstr "حفظ كنموذج"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Select a file to preview it"
+msgstr "اختر ملفاً لمعاينته"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Skip Invalid and Continue"
+msgstr "تخطي غير الصالح والمتابعة"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Skip all rows"
+msgstr "تخطي كل الصفوف"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Sort"
+msgstr "ترتيب"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Sort by"
+msgstr "ترتيب حسب"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Template applied"
+msgstr "تم تطبيق النموذج"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Template not found"
+msgstr "النموذج غير موجود"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "The file changed after you selected it. Select it again to load the latest version."
+msgstr "تغيّر الملف بعد اختياره. اختره مرة أخرى لتحميل أحدث نسخة."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "There are no rows to import in this file."
+msgstr "لا توجد صفوف للاستيراد في هذا الملف."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "This chart has not been built"
+msgstr "لم يتم بناء هذا الرسم البياني"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "This field is mandatory and is blank."
+msgstr "هذا الحقل إلزامي وهو فارغ."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "This file cannot be previewed"
+msgstr "لا يمكن معاينة هذا الملف"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Too Many Errors"
+msgstr "أخطاء كثيرة جداً"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Too Many Rows"
+msgstr "صفوف كثيرة جداً"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Two columns map to the same field. Fix the mapping to continue."
+msgstr "عمودان مرتبطان بنفس الحقل. صحّح الربط للمتابعة."
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Uploaded"
+msgstr "مرفوع"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "Uploaded By"
+msgstr "رفعه"
+
+# Frappe 16.65 desk string with no Arabic upstream
+msgid "View Full Profile"
+msgstr "عرض الملف الشخصي كاملاً"
