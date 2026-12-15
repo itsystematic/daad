@@ -19214,6 +19214,8 @@ Camera Not Supported,الكاميرا غير مدعومة
 Camera access denied. Error: {0}. Please check browser permissions.,تم رفض الوصول إلى الكاميرا. خطأ: {0}. يرجى التحقق من إذن المتصفح.
 Camera access requires HTTPS connection. Please use https:// instead of http://,يتطلب الوصول إلى الكاميرا اتصال HTTPS. يرجى استخدام https:// بدلاً من http://
 Cancel,إلغاء
+Cancellation Reason,سبب الإلغاء
+Cancellation Reason Required,سبب الإلغاء مطلوب
 Cancelled Ledger,المستندات الملغية
 Candidate Name,أسم المرشح
 Candidate Phone,هاتف المرشح
@@ -19345,6 +19347,7 @@ Deposit Under Collection,ايداع تحت التحصيل
 Deposited,تم الايداع
 Depositor's Name,اسم المودع
 Direct Manager,المدير المباشر
+Direct Purchase,شراء مباشر
 Director's Decision,قرار المدير
 Diseases,المرض
 Diseases (if exist),الأمراض (إن وجدت)
@@ -19379,6 +19382,7 @@ Endorsed Cheque,تظهير الشيك
 Enter,دخول
 Enter Member QR Data,أدخل بيانات QR للعضو
 Enter QR Data,أدخل بيانات QR
+Enter a Cancellation Reason on {0} {1} and save it before cancelling.,أدخل سبب الإلغاء في {0} {1} واحفظه قبل الإلغاء.
 Error,خطأ
 Error fetching class schedule data: {0},خطأ في جلب بيانات جدول البرنامج: {0}
 Error fetching data,خطأ في جلب البيانات
@@ -19900,6 +19904,7 @@ Success,نجاح
 Sun,أحد
 Sunday,الأحد
 SuperVisor,المشرف
+Supplier Advance,دفعة مقدمة لمورد
 Supplier Statement,كشف حساب المورد
 Supplier-Wise Sales Analytics,تحليل المبيعات حسب المورد
 System Manager,مدير النظام
