@@ -2570,6 +2570,10 @@ msgstr "إضافة مورد"
 msgid "Add Tags"
 msgstr "اضف اشارة"
 
+msgctxt "Button in list view actions menu"
+msgid "Add Tags"
+msgstr "اضف اشارة"
+
 msgid "Add Tax"
 msgstr "إضافة ضريبة"
 
@@ -5969,6 +5973,10 @@ msgstr "تم إنشاء قوائم المواد من هذا التصميم با�
 msgid "Back"
 msgstr "رجوع"
 
+msgctxt "Go to previous slide"
+msgid "Back"
+msgstr "رجوع"
+
 msgid "Back to Desk"
 msgstr "العودة إلى سطح المكتب"
 
@@ -6816,6 +6824,10 @@ msgstr "تسجيل الخسارة الضريبية على خصم السداد ا
 msgid "Booked"
 msgstr "محجوز"
 
+msgctxt "Shipment"
+msgid "Booked"
+msgstr "محجوز"
+
 msgid "Booked Fixed Asset"
 msgstr "أصل ثابت مسجّل"
 
@@ -7404,6 +7416,26 @@ msgstr "إلغاء {0} مستند؟"
 msgid "Cancellation Queued"
 msgstr "الإلغاء في قائمة الانتظار"
 
+msgid "Cancelled"
+msgstr "ملغي"
+
+msgctxt "Bank Transaction"
+msgid "Cancelled"
+msgstr "ملغي"
+
+msgctxt "Invoice Discounting"
+msgid "Cancelled"
+msgstr "ملغي"
+
+msgctxt "Serial and Batch Bundle"
+msgid "Cancelled"
+msgstr "ملغي"
+
+msgctxt "Stock Entry"
+msgid "Cancelled"
+msgstr "ملغي"
+
+msgctxt "Subscription"
 msgid "Cancelled"
 msgstr "ملغي"
 
@@ -9180,6 +9212,34 @@ msgstr "أكمل الخطوات السابقة قبل المتابعة."
 msgid "Completed"
 msgstr "مكتمل"
 
+msgctxt "Delivery Note"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Material Request"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Purchase Order"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Purchase Receipt"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Repost Item Valuation"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Sales Order"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Subscription"
+msgid "Completed"
+msgstr "مكتمل"
+
 msgid "Completed By Role"
 msgstr "أُكملت بواسطة الدور"
 
@@ -9599,6 +9659,10 @@ msgstr "سياق"
 msgid "Context Script"
 msgstr "نص السياق البرمجي"
 
+msgid "Continue"
+msgstr "متابعة"
+
+msgctxt "Go to next slide"
 msgid "Continue"
 msgstr "متابعة"
 
@@ -10024,6 +10088,10 @@ msgstr "كولوم"
 msgid "Count"
 msgstr "العدد"
 
+msgctxt "Valuation Rate Breakdown"
+msgid "Count"
+msgstr "العدد"
+
 msgid "Count Customizations"
 msgstr "عدد التخصيصات"
 
@@ -10060,6 +10128,10 @@ msgstr "الدورة التدريبية"
 msgid "Cover Letter"
 msgstr "خطاب التقديم"
 
+msgid "Cr"
+msgstr "دائن"
+
+msgctxt "Number system"
 msgid "Cr"
 msgstr "دائن"
 
@@ -11906,6 +11978,10 @@ msgstr "تسليم الأصناف الثانوية"
 msgid "Delivered"
 msgstr "مُسلَّم"
 
+msgctxt "Purchase Order"
+msgid "Delivered"
+msgstr "مُسلَّم"
+
 msgid "Delivered By Supplier"
 msgstr "مُسلَّم من المورد"
 
@@ -12366,6 +12442,10 @@ msgstr "لا يمكن أن تكون كمية التفكيك أقل من أو ت�
 msgid "Disassemble Qty cannot be less than or equal to <b>0</b>."
 msgstr "لا يمكن أن تكون كمية التفكيك أقل من أو تساوي <b>0</b>."
 
+msgid "Disbursed"
+msgstr "مُصرَف"
+
+msgctxt "Invoice Discounting"
 msgid "Disbursed"
 msgstr "مُصرَف"
 
@@ -12844,6 +12924,10 @@ msgstr "انقر نقرًا مزدوجًا لتعديل التسمية"
 msgid "Download"
 msgstr "تنزيل"
 
+msgctxt "Export report"
+msgid "Download"
+msgstr "تنزيل"
+
 msgid "Download CSV Template"
 msgstr "تنزيل قالب CSV"
 
@@ -12895,6 +12979,18 @@ msgstr "د."
 msgid "Dr/Cr"
 msgstr "مدين/دائن"
 
+msgid "Draft"
+msgstr "مسودة"
+
+msgctxt "Cancelled"
+msgid "Draft"
+msgstr "مسودة"
+
+msgctxt "Invoice Discounting"
+msgid "Draft"
+msgstr "مسودة"
+
+msgctxt "Stock Entry"
 msgid "Draft"
 msgstr "مسودة"
 
@@ -15014,6 +15110,22 @@ msgstr "انتهاء الإشعار في"
 msgid "Expired"
 msgstr "منتهي"
 
+msgctxt "Batch"
+msgid "Expired"
+msgstr "منتهي"
+
+msgctxt "Item"
+msgid "Expired"
+msgstr "منتهي"
+
+msgctxt "Quotation"
+msgid "Expired"
+msgstr "منتهي"
+
+msgctxt "Supplier Quotation"
+msgid "Expired"
+msgstr "منتهي"
+
 msgid "Expired Batches"
 msgstr "تشغيلات منتهية الصلاحية"
 
@@ -15131,6 +15243,10 @@ msgstr "Facebook"
 msgid "Fail"
 msgstr "فشل"
 
+msgid "Failed"
+msgstr "فشل"
+
+msgctxt "Repost Item Valuation"
 msgid "Failed"
 msgstr "فشل"
 
@@ -17161,6 +17277,10 @@ msgstr "بضائع"
 msgid "Goods In Transit"
 msgstr "بضائع قيد النقل"
 
+msgctxt "Stock Entry"
+msgid "Goods In Transit"
+msgstr "بضائع قيد النقل"
+
 msgid "Goods Transferred"
 msgstr "البضائع المنقولة"
 
@@ -18769,6 +18889,10 @@ msgstr "قيد الإنتاج"
 msgid "In Progress"
 msgstr "قيد التنفيذ"
 
+msgctxt "Repost Item Valuation"
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
 msgid "In Qty"
 msgstr "الكمية الواردة"
 
@@ -18781,6 +18905,14 @@ msgstr "متوفر في المخزون"
 msgid "In Time"
 msgstr "وقت الدخول"
 
+msgid "In Transit"
+msgstr "في العبور"
+
+msgctxt "Material Request"
+msgid "In Transit"
+msgstr "في العبور"
+
+msgctxt "Stock Entry"
 msgid "In Transit"
 msgstr "في العبور"
 
@@ -20522,6 +20654,10 @@ msgstr "إصدار إشعار مدين مقابل فاتورة مبيعات قا
 msgid "Issued"
 msgstr "صادر"
 
+msgctxt "Material Request"
+msgid "Issued"
+msgstr "صادر"
+
 msgid "Issued Items Against Work Order"
 msgstr "الأصناف المصروفة مقابل أمر الإنتاج"
 
@@ -20570,6 +20706,10 @@ msgstr "كل شيء على ما يرام!"
 msgid "Italic"
 msgstr "مائل"
 
+msgid "Item"
+msgstr "صنف"
+
+msgctxt "Workspace Sidebar"
 msgid "Item"
 msgstr "صنف"
 
@@ -22589,6 +22729,10 @@ msgstr "استعراض قوة العمل"
 msgid "Looks like you haven’t added any third party apps."
 msgstr "يبدو أنك لم تضف أي تطبيقات تابعة لجهات خارجية."
 
+msgid "Lost"
+msgstr "خاسر"
+
+msgctxt "Quotation"
 msgid "Lost"
 msgstr "خاسر"
 
@@ -25483,6 +25627,10 @@ msgstr "لم يُرسل"
 msgid "Not Started"
 msgstr "لم يبدأ"
 
+msgctxt "Material Request"
+msgid "Not Started"
+msgstr "لم يبدأ"
+
 msgid "Not Used"
 msgstr "غير مستخدم"
 
@@ -26336,6 +26484,14 @@ msgstr "الشفافية"
 msgid "Open"
 msgstr "مفتوح"
 
+msgctxt "Access"
+msgid "Open"
+msgstr "مفتوح"
+
+msgctxt "Quotation"
+msgid "Open"
+msgstr "مفتوح"
+
 msgid "Open & Approved"
 msgstr "مفتوح ومعتمد"
 
@@ -26978,6 +27134,18 @@ msgstr "نسبة الأوامر/عروض الأسعار"
 msgid "Ordered"
 msgstr "تم الطلب"
 
+msgctxt "Material Request"
+msgid "Ordered"
+msgstr "تم الطلب"
+
+msgctxt "Quotation"
+msgid "Ordered"
+msgstr "تم الطلب"
+
+msgctxt "Supplier Quotation"
+msgid "Ordered"
+msgstr "تم الطلب"
+
 msgid "Ordered Qty"
 msgstr "الكمية المطلوبة"
 
@@ -27167,6 +27335,10 @@ msgstr "تم تجاهل الفوترة الزائدة لـ {0} {1} للصنف {2
 msgid "Overbilling of {} ignored because you have {} role."
 msgstr "تم تجاهل الدفع الزائد في {} لأن لديك دور {}."
 
+msgid "Overdue"
+msgstr "متأخر"
+
+msgctxt "Sales Order"
 msgid "Overdue"
 msgstr "متأخر"
 
@@ -27854,6 +28026,10 @@ msgstr "يمكن حجز جزء من المخزون. على سبيل المثال
 msgid "Partially Billed"
 msgstr "مفوترة جزئيًا"
 
+msgctxt "Delivery Note"
+msgid "Partially Billed"
+msgstr "مفوترة جزئيًا"
+
 msgid "Partially Completed"
 msgstr "مكتمل جزئيًا"
 
@@ -27869,9 +28045,25 @@ msgstr "مستوفاة جزئيًا"
 msgid "Partially Ordered"
 msgstr "مطلوبة جزئيًا"
 
+msgctxt "Material Request"
+msgid "Partially Ordered"
+msgstr "مطلوبة جزئيًا"
+
+msgctxt "Quotation"
+msgid "Partially Ordered"
+msgstr "مطلوبة جزئيًا"
+
+msgctxt "Supplier Quotation"
+msgid "Partially Ordered"
+msgstr "مطلوبة جزئيًا"
+
 msgid "Partially Paid"
 msgstr "مدفوع جزئيًا"
 
+msgid "Partially Received"
+msgstr "تم الاستلام جزئيًا"
+
+msgctxt "Material Request"
 msgid "Partially Received"
 msgstr "تم الاستلام جزئيًا"
 
@@ -27893,6 +28085,10 @@ msgstr "محوّل جزئيًا"
 msgid "Participants"
 msgstr "المشاركون"
 
+msgid "Partly Billed"
+msgstr "مفوترة جزئيًا"
+
+msgctxt "Purchase Receipt"
 msgid "Partly Billed"
 msgstr "مفوترة جزئيًا"
 
@@ -28424,6 +28620,10 @@ msgstr "قسيمة الراتب"
 msgid "Pegged Against"
 msgstr "مرتبط بـ"
 
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+msgctxt "Material Request"
 msgid "Pending"
 msgstr "قيد الانتظار"
 
@@ -31589,6 +31789,10 @@ msgstr "قائمة (قوائم) الانتظار"
 msgid "Queued"
 msgstr "في قائمة الانتظار"
 
+msgctxt "Repost Item Valuation"
+msgid "Queued"
+msgstr "في قائمة الانتظار"
+
 msgid "Queued At"
 msgstr "أُضيف إلى قائمة الانتظار في"
 
@@ -32036,6 +32240,10 @@ msgstr "استلام بضائع من مورد"
 msgid "Received"
 msgstr "تم الاستلام"
 
+msgctxt "Material Request"
+msgid "Received"
+msgstr "تم الاستلام"
+
 msgid "Received Amount"
 msgstr "المبلغ المستلم"
 
@@ -32150,6 +32358,10 @@ msgstr "تسوية القيود"
 msgid "Reconcile the Bank Transaction"
 msgstr "تسوية المعاملة المصرفية"
 
+msgid "Reconciled"
+msgstr "تمت التسوية"
+
+msgctxt "Bank Transaction"
 msgid "Reconciled"
 msgstr "تمت التسوية"
 
@@ -33549,6 +33761,14 @@ msgstr "جارٍ إعادة محاولة التخصيصات"
 msgid "Return"
 msgstr "مرتجع"
 
+msgctxt "Delivery Note"
+msgid "Return"
+msgstr "مرتجع"
+
+msgctxt "Purchase Receipt"
+msgid "Return"
+msgstr "مرتجع"
+
 msgid "Return / Credit Note"
 msgstr "مرتجع / إشعار دائن"
 
@@ -33576,6 +33796,14 @@ msgstr "مرتجع مقابل إشعار استلام التصنيع لدى ال
 msgid "Return Components"
 msgstr "إرجاع المكونات"
 
+msgid "Return Issued"
+msgstr "إشعار مرتجع"
+
+msgctxt "Delivery Note"
+msgid "Return Issued"
+msgstr "إشعار مرتجع"
+
+msgctxt "Purchase Receipt"
 msgid "Return Issued"
 msgstr "إشعار مرتجع"
 
@@ -37707,6 +37935,10 @@ msgstr "تسوية مصروفات الموظفين"
 msgid "Settled"
 msgstr "تمت التسوية"
 
+msgctxt "Invoice Discounting"
+msgid "Settled"
+msgstr "تمت التسوية"
+
 msgid "Setup"
 msgstr "الإعداد"
 
@@ -39552,6 +39784,10 @@ msgstr "منع المستخدمين من تقديم طلبات الإجازة ف
 msgid "Stopped"
 msgstr "متوقف"
 
+msgctxt "Material Request"
+msgid "Stopped"
+msgstr "متوقف"
+
 msgid "Stopped Work Order cannot be cancelled, Unstop it first to cancel"
 msgstr "لا يمكن إلغاء أمر الإنتاج المتوقف، ألغِ إيقافه أولًا لإتمام الإلغاء"
 
@@ -39894,6 +40130,14 @@ msgctxt "Title of confirmation dialog"
 msgid "Submit {0} documents?"
 msgstr "هل تريد اعتماد {0} مستندات؟"
 
+msgid "Submitted"
+msgstr "معتمد"
+
+msgctxt "Stock Entry"
+msgid "Submitted"
+msgstr "معتمد"
+
+msgctxt "Supplier Quotation"
 msgid "Submitted"
 msgstr "معتمد"
 
@@ -40686,6 +40930,10 @@ msgstr "القياس عن بُعد"
 msgid "Tell AI agents what this site is for and how your team uses it. Agents receive this text when they connect."
 msgstr "عرّف وكلاء الذكاء الاصطناعي بالغرض من هذا الموقع وطريقة استخدام فريقك له. يتلقى الوكلاء هذا النص عند اتصالهم."
 
+msgid "Template"
+msgstr "نموذج"
+
+msgctxt "Item"
 msgid "Template"
 msgstr "نموذج"
 
@@ -42653,6 +42901,22 @@ msgstr "إلى مبلغ"
 msgid "To Bill"
 msgstr "للفوترة"
 
+msgctxt "Delivery Note"
+msgid "To Bill"
+msgstr "للفوترة"
+
+msgctxt "Purchase Order"
+msgid "To Bill"
+msgstr "للفوترة"
+
+msgctxt "Purchase Receipt"
+msgid "To Bill"
+msgstr "للفوترة"
+
+msgctxt "Sales Order"
+msgid "To Bill"
+msgstr "للفوترة"
+
 msgid "To Currency"
 msgstr "إلى العملة"
 
@@ -42689,6 +42953,14 @@ msgstr "تم إنشاء قائمة الحذف بـ {0} من أنواع المس�
 msgid "To Deliver"
 msgstr "للتسليم"
 
+msgctxt "Sales Order"
+msgid "To Deliver"
+msgstr "للتسليم"
+
+msgid "To Deliver and Bill"
+msgstr "للتسليم والفوترة"
+
+msgctxt "Sales Order"
 msgid "To Deliver and Bill"
 msgstr "للتسليم والفوترة"
 
@@ -42728,6 +43000,14 @@ msgstr "إلى النطاق"
 msgid "To Receive"
 msgstr "للاستلام"
 
+msgctxt "Purchase Order"
+msgid "To Receive"
+msgstr "للاستلام"
+
+msgid "To Receive and Bill"
+msgstr "للاستلام والفوترة"
+
+msgctxt "Purchase Order"
 msgid "To Receive and Bill"
 msgstr "للاستلام والفوترة"
 
@@ -43736,6 +44016,10 @@ msgstr "حوّل مواد أمر الإنتاج {0} من بطاقات عمل ا�
 msgid "Transferred"
 msgstr "منقول"
 
+msgctxt "Material Request"
+msgid "Transferred"
+msgstr "منقول"
+
 msgid "Transferred Out"
 msgstr "محوَّل إلى الخارج"
 
@@ -43835,6 +44119,10 @@ msgstr "يتطلب ميزان المراجعة مزامنة {0} مع DuckDB"
 msgid "Trial Period Start Date"
 msgstr "تاريخ بدء الفترة التجريبية"
 
+msgid "Trialing"
+msgstr "قيد التجربة"
+
+msgctxt "Subscription"
 msgid "Trialing"
 msgstr "قيد التجربة"
 
@@ -44339,6 +44627,10 @@ msgstr "إلغاء تسوية المعاملة"
 msgid "Unreconciled"
 msgstr "غير مسوّاة"
 
+msgctxt "Bank Transaction"
+msgid "Unreconciled"
+msgstr "غير مسوّاة"
+
 msgid "Unreconciled Amount"
 msgstr "المبلغ الذي لم تتم تسويته"
 
@@ -44363,6 +44655,10 @@ msgstr "إلغاء الحجز للمواد الخام"
 msgid "Unreserving Stock..."
 msgstr "جارٍ إلغاء حجز المخزون..."
 
+msgid "Unresolved"
+msgstr "غير محلول"
+
+msgctxt "Dunning"
 msgid "Unresolved"
 msgstr "غير محلول"
 
@@ -45285,6 +45581,10 @@ msgstr "يجب أن تكون القيمة {0} بتنسيق المدة الصال
 msgid "Variable Based On Taxable Salary"
 msgstr "متغير مبني على الراتب الخاضع للضريبة"
 
+msgid "Variant"
+msgstr "صنف متفرع"
+
+msgctxt "Item"
 msgid "Variant"
 msgstr "صنف متفرع"
 
@@ -47581,6 +47881,10 @@ msgstr "عدّل {0} بواسطة {1}"
 msgid "emacs"
 msgstr "Emacs"
 
+msgid "empty"
+msgstr "فارغ"
+
+msgctxt "Comparison value is empty"
 msgid "empty"
 msgstr "فارغ"
 
