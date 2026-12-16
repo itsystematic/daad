@@ -19163,6 +19163,7 @@ Another Relative's phone,هاتف قريب آخر
 Approve By Department Manager,موافق عليه من قبل مدير القسم
 Approve By Operation Manager,موافق عليه من قبل مدير العمليات
 Approved By Accounts Manager,موافق عليه من قبل المدير المالي
+Approved Suppliers,الموردون المعتمدون
 Apps,التطبيقات
 April,أبريل
 Arabic name missing for {} in the company document,الاسم العربي لـ {} مفقود في مستند الشركة
@@ -19777,6 +19778,7 @@ Program Data,بيانات البرنامج
 Program Duration,مدة البرنامج
 Program Start Date,تاريخ بدء البرنامج
 Public Key,المفتاح العمومي
+Purchase Orders and Purchase Invoices accept these suppliers for items in this group. Groups under it need their own list.,تقبل أوامر الشراء وفواتير الشراء هؤلاء الموردين لأصناف هذه المجموعة. المجموعات التابعة لها تحتاج قائمتها الخاصة.
 QR Code,رمز الاستجابة السريعة
 QR Code Data,بيانات رمز QR
 QR Scanner,ماسح QR
@@ -19913,6 +19915,7 @@ Sun,أحد
 Sunday,الأحد
 SuperVisor,المشرف
 Supplier Advance,دفعة مقدمة لمورد
+Supplier Not Approved,المورد غير معتمد
 Supplier Statement,كشف حساب المورد
 Supplier-Wise Sales Analytics,تحليل المبيعات حسب المورد
 System Manager,مدير النظام
@@ -20068,6 +20071,7 @@ second,ثانيا
 third,ثالثا
 unique_count,فريد_كونت
 {0} is a subcontractor (Supplier Group {1}). Advance payments to subcontractors are not allowed: pay against their invoice instead.,{0} مقاول باطن (مجموعة الموردين {1}). لا يُسمح بالدفعات المقدمة لمقاولي الباطن: ادفع على فاتورته بدلًا من ذلك.
+{0} is not an approved supplier for: {1}. Add it to the item's Supplier Items or to its Item Group's Approved Suppliers.,{0} ليس موردًا معتمدًا للأصناف: {1}. أضفه إلى موردي الصنف أو إلى الموردين المعتمدين في مجموعة الصنف.
 "{0} would hold {1} after this entry, above the petty cash limit of {2}.",سيصبح رصيد {0} بعد هذا القيد {1}، وهو أعلى من حد العهدة النقدية {2}.
 ⛔ Empty Session: This session has no members,⛔ جلسة فارغة: هذه الجلسة ليس لها أعضاء
 ⛔ Invalid session number or total class sessions,⛔ رقم جلسة غير صالح أو إجمالي جلسات البرنامج
