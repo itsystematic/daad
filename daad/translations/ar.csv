@@ -19667,6 +19667,7 @@ No sessions found for the selected period,لم يتم العثور على جلس
 No trainers found for this period,لم يتم العثور على مدربين لهذه الفترة
 No training sessions found,لم يتم العثور على جلسات تدريب
 No training sessions found for the selected trainer and date range,لم يتم العثور على جلسات تدريب للمدرب المحدد ونطاق التاريخ
+Not a Cash Account,ليس حسابًا من نوع نقد
 Note: On checking Is Mandatory the accounting dimension will become mandatory against that specific account for all accounting transactions,ملاحظة: عند الفحص إلزامي ، سيصبح البعد المحاسبي إلزاميًا مقابل هذا الحساب المحدد لجميع المعاملات المحاسبية
 Notes,ملاحظات
 November,نوفمبر
@@ -19681,6 +19682,7 @@ Old Session Left,الجلسة المتبقية القديمة
 Old Start Date,تاريخ البداية القديم
 Old Status,الحالة القديمة
 Only,فقط
+Only an account of type Cash can be marked Petty Cash.,لا يمكن تحديد «العهدة النقدية» إلا لحساب من نوع «نقد».
 Open Report,فتح التقرير
 Operation Manager,مدير العمليات
 Operational Risk Amount,نسبة التكلفة التشغيلة للدورة بالقيمة
@@ -19717,6 +19719,9 @@ Per Invoice Amount,لكل مبلغ الفاتورة
 Percentage,النسبة المئوية
 Percentage you are allowed to order more against the Blanket Order Quantity. For example: If you have a Blanket Order of Quantity 100 units. and your Allowance is 10% then you are allowed to order 110 units.,النسبة المئوية المسموح لك بطلب المزيد منها مقابل كمية الطلب الشاملة. على سبيل المثال: إذا كان لديك طلب شامل بكمية 100 وحدة. والمخصص الخاص بك هو 10%، فيُسمح لك بطلب 110 وحدة.
 Permissions,الاذونات
+Petty Cash,العهدة النقدية
+Petty Cash Limit,حد العهدة النقدية
+Petty Cash Limit Exceeded,تجاوز حد العهدة النقدية
 Phone Number,رقم الهاتف
 Photo,الصورة
 Pick List,قائمة الاختيار
@@ -19927,6 +19932,7 @@ The Date of Training Ad ,تاريخ تسليم التدريب لقسم التس�
 The Maximum Permission Hours {0},الحد الأقصى لساعات الأذونات {0}
 The Maximum Permsission Available {0},الحد الأقصى المسموح به من الأذونات {0}
 The Maximum Working Hours have been Exhausted {0},لقد تم استنفاد الحد الأقصى لساعات العمل {0}
+"The most a Petty Cash account may hold, in company currency. 0 turns the limit off.",أعلى رصيد لحساب العهدة النقدية بعملة الشركة. القيمة 0 توقف الحد.
 "The percentage by which you can overbill transactions. For example, if the order value is $100 for an Item and percentage here is set as 10% then you are allowed to bill for $110.",النسبة المئوية التي يمكنك من خلالها المبالغة في فواتير المعاملات. على سبيل المثال ، إذا كانت قيمة الطلب هي 100 دولار لصنف ما وتم تعيين النسبة المئوية هنا على 10٪ ، فيُسمح لك بالفوترة بمبلغ 110 دولارات.
 There is an extension invoice on this membership,please cancel the extension invoices first,يوجد فاتورة تمديد على هذه العضوية، يرجى إلغاء فواتير التمديد أولاً
 There is no leave due for this employee,لايوجد مستحقات اجازات لهذا الموظف
@@ -19938,6 +19944,7 @@ This Class is not Registered for this Member ,so you cannot extend for this memb
 "This Doctype is Secondary, It Depends on a Valid Leave, Please Create It from The Leave Application",هذا المستند ثانوي انه يعتمد علي اجازة صالحة ، الرجاء قم بانشاءه من طلب الاجازة
 This Membership is Frozen,please Update the Membership to Active,هذه العضوية مجمدة، يرجى تحديث العضوية إلى نشطة
 This Number for the reports to get Target Price When the class has a (Session Price /One ) method.,هذا الرقم للتقارير للحصول على السعر المستهدف عندما يكون للبرنامج طريقة (سعر الجلسة / واحد).
+"This account, and every account under it, may not hold more than the Petty Cash Limit in Accounts Settings.",لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في إعدادات الحسابات.
 This amount is from the latest invoice.,هذا المبلغ من أحدث فاتورة.
 This is system generated field.,هذا حقل مولد من النظام.
 This is the Primary Price for the item (Item Price doc) when class cost estimation created.,هذا هو السعر الأساسي للعنصر (وثيقة سعر العنصر) عند إنشاء تقدير تكلفة البرنامج.
@@ -20061,6 +20068,7 @@ second,ثانيا
 third,ثالثا
 unique_count,فريد_كونت
 {0} is a subcontractor (Supplier Group {1}). Advance payments to subcontractors are not allowed: pay against their invoice instead.,{0} مقاول باطن (مجموعة الموردين {1}). لا يُسمح بالدفعات المقدمة لمقاولي الباطن: ادفع على فاتورته بدلًا من ذلك.
+"{0} would hold {1} after this entry, above the petty cash limit of {2}.",سيصبح رصيد {0} بعد هذا القيد {1}، وهو أعلى من حد العهدة النقدية {2}.
 ⛔ Empty Session: This session has no members,⛔ جلسة فارغة: هذه الجلسة ليس لها أعضاء
 ⛔ Invalid session number or total class sessions,⛔ رقم جلسة غير صالح أو إجمالي جلسات البرنامج
 ⛔ Session Number MUST be Less Than or Equal to Total Class Sessions,⛔ يجب أن يكون رقم الجلسة أقل من أو يساوي إجمالي جلسات البرنامج
