@@ -19649,6 +19649,7 @@ No Shifts assigned for Employee: {0} in time: {1},لا يوجد تعين للو�
 No active memberships found,لم يتم العثور على عضويات نشطة
 No active memberships found for the selected lab and date range.,لم يتم العثور على عضويات نشطة لمقر التدريب المحدد ونطاق التاريخ.
 No address added yet.,لا عناويين مضافة
+No advance payments to suppliers in this group or in the groups under it.,لا دفعات مقدمة للموردين في هذه المجموعة أو في المجموعات التابعة لها.
 No attendance records found,لم يتم العثور على سجلات حضور
 No class records found,لم يتم العثور على سجلات برنامج
 No contacts added yet.,لا جهات اتصال مضافة
@@ -19896,6 +19897,8 @@ Statement of Account,كشف حساب
 Status Must be Approved,يجب الموافقة على الحالة
 Stock Ledger IN Warehouses,تقرير المخزون في المخازن
 Structure Name,اسم الهيكل
+Subcontractor Advance Not Allowed,الدفعة المقدمة لمقاول الباطن غير مسموحة
+Subcontractors,مقاولو الباطن
 Subscriber Data,بيانات المشتركين
 Subscriber Diseases,الأمراض التي يعاني منها المشترك
 Subscriber Name,اسم المشترك
@@ -20057,6 +20060,7 @@ route,طريق
 second,ثانيا
 third,ثالثا
 unique_count,فريد_كونت
+{0} is a subcontractor (Supplier Group {1}). Advance payments to subcontractors are not allowed: pay against their invoice instead.,{0} مقاول باطن (مجموعة الموردين {1}). لا يُسمح بالدفعات المقدمة لمقاولي الباطن: ادفع على فاتورته بدلًا من ذلك.
 ⛔ Empty Session: This session has no members,⛔ جلسة فارغة: هذه الجلسة ليس لها أعضاء
 ⛔ Invalid session number or total class sessions,⛔ رقم جلسة غير صالح أو إجمالي جلسات البرنامج
 ⛔ Session Number MUST be Less Than or Equal to Total Class Sessions,⛔ يجب أن يكون رقم الجلسة أقل من أو يساوي إجمالي جلسات البرنامج
