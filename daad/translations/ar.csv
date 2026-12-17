@@ -19217,6 +19217,7 @@ Camera access requires HTTPS connection. Please use https:// instead of http://,
 Cancel,إلغاء
 Cancellation Reason,سبب الإلغاء
 Cancellation Reason Required,سبب الإلغاء مطلوب
+Cancelled Document,مستند ملغى
 Cancelled Ledger,المستندات الملغية
 Candidate Name,أسم المرشح
 Candidate Phone,هاتف المرشح
@@ -19311,6 +19312,7 @@ Company Name in Arabic,أسم الشركة بالعربي
 Company TRN,رقم التسجيل الضريبى للشركة
 Company TRN ,الرقم الضريبى للشركة
 Company for which this tax template will be applicable,الشركة التي سينطبق عليها نموذج الضريبة هذا
+Compliance Follow-up,متابعة الالتزام
 Confirmed,مؤكد
 Contact & Address,العنوان & الإتصال
 Contract Status,حالة العقد
@@ -19328,6 +19330,7 @@ Date Of register,تاريخ التسجيل
 Date Resignation,تاريخ الاستقالة
 Day,يوم
 Day Name,اسم اليوم
+Days,الأيام
 Days Left,الأيام المتبقية
 Debit ({0}),مدين ({0}),Party Statement
 Decapitalization,غير راسماليه
@@ -19356,6 +19359,7 @@ District,الحي
 Do you  suffer from any diseases (Subscriber) ?,هل تعاني من اي أمارض (المشترك)؟
 Do you want recommand one of your friend or your relative,هل تريد ان توصي احد من أقاربك او أصدقائك؟
 Doctor,طبيب
+Draft for {0} working days,مسودة منذ {0} أيام عمل
 Early Checkout,الخروج المبكر
 Edit Full form,التحرير فى صفحة كاملة
 Email,البريد الإلكتروني
@@ -19549,6 +19553,8 @@ Last Salary Slab Amount,قائمة أخر راتب
 Last working days,أخر أيام العمل
 Last working days salary,راتب أخر أيام العمل
 Late Checkin,الخول المتأخر
+Late Draft,مسودة متأخرة
+Late Sales Order,أمر بيع متأخر
 Latest Final Session Amount,أحدث مبلغ جلسة نهائي
 Lead Interest,اهتمام مستفسر (القسم)
 Leads  ,العملاء المتوقعون
@@ -19662,6 +19668,7 @@ No membership records found,لم يتم العثور على سجلات عضوي�
 No memberships found,لم يتم العثور على عضويات
 No of Extended Days,عدد الأيام الممتد تجدها
 No open classes found,لم يتم العثور على برامج مفتوحة
+No reason given,لم يُذكر سبب
 No sales men found for this period,لم يتم العثور على رجال مبيعات لهذه الفترة
 No sales records found,لم يتم العثور على سجلات مبيعات
 No sessions found for the selected period,لم يتم العثور على جلسات للفترة المحددة
@@ -19778,6 +19785,7 @@ Program Data,بيانات البرنامج
 Program Duration,مدة البرنامج
 Program Start Date,تاريخ بدء البرنامج
 Public Key,المفتاح العمومي
+Purchase Order To Bill,أمر شراء بانتظار الفوترة
 Purchase Orders and Purchase Invoices accept these suppliers for items in this group. Groups under it need their own list.,تقبل أوامر الشراء وفواتير الشراء هؤلاء الموردين لأصناف هذه المجموعة. المجموعات التابعة لها تحتاج قائمتها الخاصة.
 QR Code,رمز الاستجابة السريعة
 QR Code Data,بيانات رمز QR
@@ -19794,6 +19802,7 @@ Reason For issuance,سبب صدور الفاتورة
 Reasons for Resignation,أسباب الاستقالة
 Receivable Accounts,حساب القبض
 Receivable Cheque,شيك مستلم
+"Received, not billed",مستلم ولم تصدر فاتورته
 Reception Log,سجل الاستقبال
 Recommandation,توصيات
 Redeposit,اعادةايداع
@@ -20004,6 +20013,7 @@ Tue,ثلاثاء
 Tuesday,الثلاثاء
 Type,النوع
 Type Of Enter,نوع الصرف
+Unallocated Payment,دفعة غير مخصصة
 User Details,بيانات المستخدم
 Users with this Role are allowed to set frozen accounts and create/modify accounting entries against frozen accounts.,يُسمح للموظفين الذين لهم هذا الدور بتعيين حسابات مجمدة وإنشاء / تعديل قيود المحاسبة مقابل الحسابات المجمدة.
 VAT Amount (SAR),مبلغ ضريبة القيمة المضافة (ريال سعودي)
@@ -20011,6 +20021,7 @@ VAT on Purchases,ضريبة القيمة المضافة (المدخلات)
 VAT on Sales,ضريبة القيمة المضافة (المخرجات)
 Vacation Start Date,تاريخ بدء الإجازة
 Valuation Rate is Required,معدل التقييم مطلوب
+Violation,المخالفة
 Voucher No.,رقم السند
 Vourcher No,رقم المستند
 Waiting to Full,في انتظار الامتلاء
@@ -20072,7 +20083,9 @@ third,ثالثا
 unique_count,فريد_كونت
 {0} is a subcontractor (Supplier Group {1}). Advance payments to subcontractors are not allowed: pay against their invoice instead.,{0} مقاول باطن (مجموعة الموردين {1}). لا يُسمح بالدفعات المقدمة لمقاولي الباطن: ادفع على فاتورته بدلًا من ذلك.
 {0} is not an approved supplier for: {1}. Add it to the item's Supplier Items or to its Item Group's Approved Suppliers.,{0} ليس موردًا معتمدًا للأصناف: {1}. أضفه إلى موردي الصنف أو إلى الموردين المعتمدين في مجموعة الصنف.
+{0} not allocated to any invoice or order of {1},{0} غير مخصص لأي فاتورة أو أمر للطرف {1}
 "{0} would hold {1} after this entry, above the petty cash limit of {2}.",سيصبح رصيد {0} بعد هذا القيد {1}، وهو أعلى من حد العهدة النقدية {2}.
+{0}% delivered,تم تسليم {0}%
 ⛔ Empty Session: This session has no members,⛔ جلسة فارغة: هذه الجلسة ليس لها أعضاء
 ⛔ Invalid session number or total class sessions,⛔ رقم جلسة غير صالح أو إجمالي جلسات البرنامج
 ⛔ Session Number MUST be Less Than or Equal to Total Class Sessions,⛔ يجب أن يكون رقم الجلسة أقل من أو يساوي إجمالي جلسات البرنامج
