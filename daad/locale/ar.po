@@ -51256,3 +51256,7 @@ msgstr "رفعه"
 # Frappe 16.65 desk string with no Arabic upstream
 msgid "View Full Profile"
 msgstr "عرض الملف الشخصي كاملاً"
+
+# Added from optima_zatca
+msgid "The ZATCA QR code of a submitted invoice cannot be deleted."
+msgstr "لا يمكن حذف رمز الاستجابة السريعة (QR) الخاص بزاتكا لفاتورة مرحّلة."
