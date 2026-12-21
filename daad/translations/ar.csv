@@ -19118,6 +19118,7 @@ you must select Capital Work in Progress Account in accounts table,يجب اخت
  Customer,العميل
 1 Currency = [?] Fraction For e.g. 1 USD = 100 Cent,1 العملة = [؟] الكسر على سبيل المثال. 1 دولار أمريكي = 100 سنت
 700 Number,رقم 700
+A customer with no credit limit in the company must pay a Sales Order or Sales Invoice in full before it is submitted.,العميل الذي ليس له حد ائتمان في الشركة يجب أن يسدد أمر البيع أو فاتورة المبيعات بالكامل قبل اعتماده.
 A name by which you will identify this template. You can change this later.,الاسم الذي ستحدد من خلاله هذا النموذج. يمكنك تغيير هذا لاحقا.
 "A statement of account is for a Customer or a Supplier, not {0}.",كشف الحساب للعملاء أو الموردين فقط، وليس {0}.
 Academy Now,الأكاديمية الآن
@@ -19223,6 +19224,7 @@ Candidate Name,أسم المرشح
 Candidate Phone,هاتف المرشح
 Capacity per Session,السعة لكل جلسة
 Capitalization,راسماليه
+Cash Customer,عميل نقدي
 Cheque Account Settings,إعدادات حسابات الشيكات
 Cheque Collection Fee,عمولة تحصيل الشيك
 Cheque Dashboard,لوحة قياده الشيكات
@@ -19318,8 +19320,12 @@ Contact & Address,العنوان & الإتصال
 Contract Status,حالة العقد
 Could not find membership record for member {0},تعذر العثور على سجل عضوية للعضو {0}
 Couldn't guess builder,لا يمكن تخمين باني
+Credit Sales,البيع الآجل
 Customer Group Discount,خصم مجموعة العملاء
 Customer Statement,كشف حساب العميل
+Customer {0} has no promissory note due date. Add the note before selling on credit.,لا يوجد تاريخ استحقاق للسند لأمر للعميل {0}. أضف السند قبل البيع الآجل.
+Customer {0} has overdue invoices: {1}. Collect them first.,على العميل {0} فواتير متأخرة: {1}. سددها أولًا.
+"Customer {0} pays cash, so this document must be paid in full.",العميل {0} نقدي، ويجب سداد هذا المستند بالكامل.
 DR,مدين,Party Statement
 DR / CR,مدين / دائن,Party Statement
 Daily Attendance Overview,نظرة عامة يومية على الحضور
@@ -19332,6 +19338,7 @@ Day,يوم
 Day Name,اسم اليوم
 Days,الأيام
 Days Left,الأيام المتبقية
+Days past an instalment's due date before it stops credit sales to the customer.,عدد الأيام بعد تاريخ استحقاق القسط قبل أن يوقف البيع الآجل للعميل.
 Debit ({0}),مدين ({0}),Party Statement
 Decapitalization,غير راسماليه
 December,ديسمبر
@@ -19707,6 +19714,8 @@ Over Head,نسب تكلفة الدورة التدريبة
 Over Head Amount,نسبة التكلفة علي الصنف بالقيمة
 Over Head Precent (%),نسبة التكلفة علي الصنف %
 Over target Percent ( % ),نسبة الزيادة في الهدف عن النسبة المئوية المستهدفة (٪)
+Overdue Grace Days,مهلة السماح للفاتورة المتأخرة (أيام)
+Overdue Invoices,فواتير متأخرة
 PRLE-.####,PRLE -. ####
 Paid,مدفوع
 Parent Locker,الخزانة الأب
@@ -19784,6 +19793,7 @@ Profit Percentage (%),نسبة الربح (%)
 Program Data,بيانات البرنامج
 Program Duration,مدة البرنامج
 Program Start Date,تاريخ بدء البرنامج
+Promissory Note Due,السند لأمر مستحق
 Public Key,المفتاح العمومي
 Purchase Order To Bill,أمر شراء بانتظار الفوترة
 Purchase Orders and Purchase Invoices accept these suppliers for items in this group. Groups under it need their own list.,تقبل أوامر الشراء وفواتير الشراء هؤلاء الموردين لأصناف هذه المجموعة. المجموعات التابعة لها تحتاج قائمتها الخاصة.
@@ -19828,6 +19838,7 @@ Remaining Seats,المقاعد المتبقية
 Remarks,الملاحظات
 Repeat Status,حالة التكرار
 Report,تقارير
+Require Full Payment from Cash Customers,إلزام السداد الكامل للعميل النقدي
 Resignation,الأستقالة
 Resignation Account,حساب الاستقالة
 Resignation Applicant,طالب الاستقالة
@@ -19946,6 +19957,7 @@ The Maximum Permsission Available {0},الحد الأقصى المسموح به 
 The Maximum Working Hours have been Exhausted {0},لقد تم استنفاد الحد الأقصى لساعات العمل {0}
 "The most a Petty Cash account may hold, in company currency. 0 turns the limit off.",أعلى رصيد لحساب العهدة النقدية بعملة الشركة. القيمة 0 توقف الحد.
 "The percentage by which you can overbill transactions. For example, if the order value is $100 for an Item and percentage here is set as 10% then you are allowed to bill for $110.",النسبة المئوية التي يمكنك من خلالها المبالغة في فواتير المعاملات. على سبيل المثال ، إذا كانت قيمة الطلب هي 100 دولار لصنف ما وتم تعيين النسبة المئوية هنا على 10٪ ، فيُسمح لك بالفوترة بمبلغ 110 دولارات.
+The promissory note for customer {0} was due on {1}. Renew it before selling on credit.,السند لأمر للعميل {0} مستحق في {1}. جدده قبل البيع الآجل.
 There is an extension invoice on this membership,please cancel the extension invoices first,يوجد فاتورة تمديد على هذه العضوية، يرجى إلغاء فواتير التمديد أولاً
 There is no leave due for this employee,لايوجد مستحقات اجازات لهذا الموظف
 Third,ثالثا
@@ -20081,6 +20093,7 @@ route,طريق
 second,ثانيا
 third,ثالثا
 unique_count,فريد_كونت
+{0} (due {1}),{0} (تستحق في {1})
 {0} is a subcontractor (Supplier Group {1}). Advance payments to subcontractors are not allowed: pay against their invoice instead.,{0} مقاول باطن (مجموعة الموردين {1}). لا يُسمح بالدفعات المقدمة لمقاولي الباطن: ادفع على فاتورته بدلًا من ذلك.
 {0} is not an approved supplier for: {1}. Add it to the item's Supplier Items or to its Item Group's Approved Suppliers.,{0} ليس موردًا معتمدًا للأصناف: {1}. أضفه إلى موردي الصنف أو إلى الموردين المعتمدين في مجموعة الصنف.
 {0} not allocated to any invoice or order of {1},{0} غير مخصص لأي فاتورة أو أمر للطرف {1}
