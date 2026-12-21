@@ -19384,6 +19384,7 @@ Enable Optima Payment,تمكين الدفع أوبتيما
 End Work Date,تاريخ نهاية العمل
 Endorsed,مظهر
 Endorsed Cheque,تظهير الشيك
+Enforce Approved Suppliers,إلزام الموردين المعتمدين
 Enter,دخول
 Enter Member QR Data,أدخل بيانات QR للعضو
 Enter QR Data,أدخل بيانات QR
@@ -19787,6 +19788,8 @@ Program Start Date,تاريخ بدء البرنامج
 Public Key,المفتاح العمومي
 Purchase Order To Bill,أمر شراء بانتظار الفوترة
 Purchase Orders and Purchase Invoices accept these suppliers for items in this group. Groups under it need their own list.,تقبل أوامر الشراء وفواتير الشراء هؤلاء الموردين لأصناف هذه المجموعة. المجموعات التابعة لها تحتاج قائمتها الخاصة.
+Purchase Orders and Purchase Invoices are refused on submit unless the supplier is in the item's Supplier Items or in its Item Group's Approved Suppliers.,تُرفض أوامر الشراء وفواتير الشراء عند الاعتماد ما لم يكن المورد ضمن موردي الصنف أو ضمن الموردين المعتمدين في مجموعة الصنف.
+Purchasing,المشتريات
 QR Code,رمز الاستجابة السريعة
 QR Code Data,بيانات رمز QR
 QR Scanner,ماسح QR
