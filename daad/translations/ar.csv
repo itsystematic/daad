@@ -19957,6 +19957,9 @@ This Class is not Registered for this Member ,so you cannot extend for this memb
 This Membership is Frozen,please Update the Membership to Active,هذه العضوية مجمدة، يرجى تحديث العضوية إلى نشطة
 This Number for the reports to get Target Price When the class has a (Session Price /One ) method.,هذا الرقم للتقارير للحصول على السعر المستهدف عندما يكون للبرنامج طريقة (سعر الجلسة / واحد).
 "This account, and every account under it, may not hold more than the Petty Cash Limit in Accounts Settings.",لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في إعدادات الحسابات.
+"This account, and every account under it, may not hold more than the Petty Cash Limit in Fiber Setting.",لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في «Fiber Setting».
+"This account, and every account under it, may not hold more than the Petty Cash Limit in TSFF Setting.",لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في «TSFF Setting».
+"This account, and every account under it, may not hold more than the Petty Cash Limit in WTS Setting.",لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في «WTS Setting».
 This amount is from the latest invoice.,هذا المبلغ من أحدث فاتورة.
 This is system generated field.,هذا حقل مولد من النظام.
 This is the Primary Price for the item (Item Price doc) when class cost estimation created.,هذا هو السعر الأساسي للعنصر (وثيقة سعر العنصر) عند إنشاء تقدير تكلفة البرنامج.
