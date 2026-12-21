@@ -51260,3 +51260,215 @@ msgstr "عرض الملف الشخصي كاملاً"
 # Added from optima_zatca
 msgid "The ZATCA QR code of a submitted invoice cannot be deleted."
 msgstr "لا يمكن حذف رمز الاستجابة السريعة (QR) الخاص بزاتكا لفاتورة مرحّلة."
+
+#. ported from version-15 d4a1b1c
+msgid "Cancellation Reason"
+msgstr "سبب الإلغاء"
+
+#. ported from version-15 d4a1b1c
+msgid "Cancellation Reason Required"
+msgstr "سبب الإلغاء مطلوب"
+
+#. ported from version-15 d4a1b1c
+msgid "Direct Purchase"
+msgstr "شراء مباشر"
+
+#. ported from version-15 d4a1b1c
+msgid "Enter a Cancellation Reason on {0} {1} and save it before cancelling."
+msgstr "أدخل سبب الإلغاء في {0} {1} واحفظه قبل الإلغاء."
+
+#. ported from version-15 d4a1b1c
+msgid "Supplier Advance"
+msgstr "دفعة مقدمة لمورد"
+
+#. ported from version-15 dadc3c0
+msgid "No advance payments to suppliers in this group or in the groups under it."
+msgstr "لا دفعات مقدمة للموردين في هذه المجموعة أو في المجموعات التابعة لها."
+
+#. ported from version-15 dadc3c0
+msgid "Subcontractor Advance Not Allowed"
+msgstr "الدفعة المقدمة لمقاول الباطن غير مسموحة"
+
+#. ported from version-15 dadc3c0
+msgid "Subcontractors"
+msgstr "مقاولو الباطن"
+
+#. ported from version-15 dadc3c0
+msgid "{0} is a subcontractor (Supplier Group {1}). Advance payments to subcontractors are not allowed: pay against their invoice instead."
+msgstr "{0} مقاول باطن (مجموعة الموردين {1}). لا يُسمح بالدفعات المقدمة لمقاولي الباطن: ادفع على فاتورته بدلًا من ذلك."
+
+#. ported from version-15 a6d7cfb
+msgid "Not a Cash Account"
+msgstr "ليس حسابًا من نوع نقد"
+
+#. ported from version-15 a6d7cfb
+msgid "Only an account of type Cash can be marked Petty Cash."
+msgstr "لا يمكن تحديد «العهدة النقدية» إلا لحساب من نوع «نقد»."
+
+#. ported from version-15 a6d7cfb
+msgid "Petty Cash"
+msgstr "العهدة النقدية"
+
+#. ported from version-15 a6d7cfb
+msgid "Petty Cash Limit"
+msgstr "حد العهدة النقدية"
+
+#. ported from version-15 a6d7cfb
+msgid "Petty Cash Limit Exceeded"
+msgstr "تجاوز حد العهدة النقدية"
+
+#. ported from version-15 a6d7cfb
+msgid "The most a Petty Cash account may hold, in company currency. 0 turns the limit off."
+msgstr "أعلى رصيد لحساب العهدة النقدية بعملة الشركة. القيمة 0 توقف الحد."
+
+#. ported from version-15 a6d7cfb
+msgid "This account, and every account under it, may not hold more than the Petty Cash Limit in Accounts Settings."
+msgstr "لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في إعدادات الحسابات."
+
+#. ported from version-15 a6d7cfb
+msgid "{0} would hold {1} after this entry, above the petty cash limit of {2}."
+msgstr "سيصبح رصيد {0} بعد هذا القيد {1}، وهو أعلى من حد العهدة النقدية {2}."
+
+#. ported from version-15 2250844
+msgid "Approved Suppliers"
+msgstr "الموردون المعتمدون"
+
+#. ported from version-15 2250844
+msgid "Purchase Orders and Purchase Invoices accept these suppliers for items in this group. Groups under it need their own list."
+msgstr "تقبل أوامر الشراء وفواتير الشراء هؤلاء الموردين لأصناف هذه المجموعة. المجموعات التابعة لها تحتاج قائمتها الخاصة."
+
+#. ported from version-15 2250844
+msgid "Supplier Not Approved"
+msgstr "المورد غير معتمد"
+
+#. ported from version-15 2250844
+msgid "{0} is not an approved supplier for: {1}. Add it to the item's Supplier Items or to its Item Group's Approved Suppliers."
+msgstr "{0} ليس موردًا معتمدًا للأصناف: {1}. أضفه إلى موردي الصنف أو إلى الموردين المعتمدين في مجموعة الصنف."
+
+#. ported from version-15 7657cfc
+msgid "Cancelled Document"
+msgstr "مستند ملغى"
+
+#. ported from version-15 7657cfc
+msgid "Compliance Follow-up"
+msgstr "متابعة الالتزام"
+
+#. ported from version-15 7657cfc
+msgid "Draft for {0} working days"
+msgstr "مسودة منذ {0} أيام عمل"
+
+#. ported from version-15 7657cfc
+msgid "Late Draft"
+msgstr "مسودة متأخرة"
+
+#. ported from version-15 7657cfc
+msgid "Late Sales Order"
+msgstr "أمر بيع متأخر"
+
+#. ported from version-15 7657cfc
+msgid "No reason given"
+msgstr "لم يُذكر سبب"
+
+#. ported from version-15 7657cfc
+msgid "Purchase Order To Bill"
+msgstr "أمر شراء بانتظار الفوترة"
+
+#. ported from version-15 7657cfc
+msgid "Received, not billed"
+msgstr "مستلم ولم تصدر فاتورته"
+
+#. ported from version-15 7657cfc
+msgid "Unallocated Payment"
+msgstr "دفعة غير مخصصة"
+
+#. ported from version-15 7657cfc
+msgid "Violation"
+msgstr "المخالفة"
+
+#. ported from version-15 7657cfc
+msgid "{0} not allocated to any invoice or order of {1}"
+msgstr "{0} غير مخصص لأي فاتورة أو أمر للطرف {1}"
+
+#. ported from version-15 7657cfc
+msgid "{0}% delivered"
+msgstr "تم تسليم {0}%"
+
+#. ported from version-15 ed622ed
+msgid "Enforce Approved Suppliers"
+msgstr "إلزام الموردين المعتمدين"
+
+#. ported from version-15 ed622ed
+msgid "Purchase Orders and Purchase Invoices are refused on submit unless the supplier is in the item's Supplier Items or in its Item Group's Approved Suppliers."
+msgstr "تُرفض أوامر الشراء وفواتير الشراء عند الاعتماد ما لم يكن المورد ضمن موردي الصنف أو ضمن الموردين المعتمدين في مجموعة الصنف."
+
+#. ported from version-15 ed622ed
+msgid "Purchasing"
+msgstr "المشتريات"
+
+#. ported from version-15 afa5bcc
+msgid "A customer with no credit limit in the company must pay a Sales Order or Sales Invoice in full before it is submitted."
+msgstr "العميل الذي ليس له حد ائتمان في الشركة يجب أن يسدد أمر البيع أو فاتورة المبيعات بالكامل قبل اعتماده."
+
+#. ported from version-15 afa5bcc
+msgid "Cash Customer"
+msgstr "عميل نقدي"
+
+#. ported from version-15 afa5bcc
+msgid "Credit Sales"
+msgstr "البيع الآجل"
+
+#. ported from version-15 afa5bcc
+msgid "Customer {0} has no promissory note due date. Add the note before selling on credit."
+msgstr "لا يوجد تاريخ استحقاق للسند لأمر للعميل {0}. أضف السند قبل البيع الآجل."
+
+#. ported from version-15 afa5bcc
+msgid "Customer {0} has overdue invoices: {1}. Collect them first."
+msgstr "على العميل {0} فواتير متأخرة: {1}. سددها أولًا."
+
+#. ported from version-15 afa5bcc
+msgid "Customer {0} pays cash, so this document must be paid in full."
+msgstr "العميل {0} نقدي، ويجب سداد هذا المستند بالكامل."
+
+#. ported from version-15 afa5bcc
+msgid "Days past an instalment's due date before it stops credit sales to the customer."
+msgstr "عدد الأيام بعد تاريخ استحقاق القسط قبل أن يوقف البيع الآجل للعميل."
+
+#. ported from version-15 afa5bcc
+msgid "Overdue Grace Days"
+msgstr "مهلة السماح للفاتورة المتأخرة (أيام)"
+
+#. ported from version-15 afa5bcc
+msgid "Overdue Invoices"
+msgstr "فواتير متأخرة"
+
+#. ported from version-15 afa5bcc
+msgid "Promissory Note Due"
+msgstr "السند لأمر مستحق"
+
+#. ported from version-15 afa5bcc
+msgid "Require Full Payment from Cash Customers"
+msgstr "إلزام السداد الكامل للعميل النقدي"
+
+#. ported from version-15 afa5bcc
+msgid "The promissory note for customer {0} was due on {1}. Renew it before selling on credit."
+msgstr "السند لأمر للعميل {0} مستحق في {1}. جدده قبل البيع الآجل."
+
+#. ported from version-15 afa5bcc
+msgid "{0} (due {1})"
+msgstr "{0} (تستحق في {1})"
+
+#. ported from version-15 7791136
+msgid "This account, and every account under it, may not hold more than the Petty Cash Limit in Fiber Setting."
+msgstr "لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في «Fiber Setting»."
+
+#. ported from version-15 7791136
+msgid "This account, and every account under it, may not hold more than the Petty Cash Limit in TSFF Setting."
+msgstr "لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في «TSFF Setting»."
+
+#. ported from version-15 7791136
+msgid "This account, and every account under it, may not hold more than the Petty Cash Limit in WTS Setting."
+msgstr "لا يتجاوز رصيد هذا الحساب، ولا رصيد أي حساب تابع له، حد العهدة النقدية في «WTS Setting»."
+
+#. ported from version-15 0699eaa
+msgid "Exclude Credit & Debit Notes"
+msgstr "استبعاد إشعارات الدائن/المدين"
