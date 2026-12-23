@@ -8429,6 +8429,9 @@ msgstr "الجداول الفرعية التي ستُحذف أيضًا"
 msgid "Child warehouse exists for this warehouse. You can not delete this warehouse."
 msgstr "يوجد مستودع فرعي لهذا المستودع. لا يمكنك حذف هذا المستودع."
 
+msgid "Choose a Cost Center for this invoice"
+msgstr "اختر مركز التكلفة لهذه الفاتورة"
+
 msgid "Choose a bank account in this chart's filters, or set a default bank account on {0}, to see its balance."
 msgstr "اختر حسابًا مصرفيًا في عوامل تصفية هذا المخطط، أو حدّد حسابًا مصرفيًا افتراضيًا في {0}، لعرض رصيده."
 
@@ -9757,6 +9760,9 @@ msgstr "محوَّل من منشئ تنسيق الطباعة القديم"
 
 msgid "Copied to clipboard."
 msgstr "تم النسخ إلى الحافظة."
+
+msgid "Copied to every item row on save."
+msgstr "يُنسخ إلى جميع صفوف الأصناف عند الحفظ."
 
 msgid "Copy"
 msgstr "نسخ"
