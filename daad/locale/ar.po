@@ -3070,6 +3070,9 @@ msgstr "حالة الدفعة المقدمة"
 msgid "Advance Taxes and Charges"
 msgstr "الضرائب والرسوم المقدمة"
 
+msgid "Advance Type"
+msgstr "نوع السلفة"
+
 msgid "Advance Voucher No"
 msgstr "رقم سند الدفعة المقدمة"
 
@@ -18010,6 +18013,9 @@ msgstr "تواريخ استئجار السكن مطلوبة لاحتساب ال�
 msgid "House rented dates should be atleast 15 days apart"
 msgstr "يجب ألا تقل المدة بين تواريخ استئجار السكن عن 15 يومًا"
 
+msgid "Housing Advance"
+msgstr "سلفة سكن"
+
 msgid "Hover me"
 msgstr "مرّر المؤشر هنا"
 
@@ -19459,6 +19465,9 @@ msgstr "لا يمكن أن يسبق تاريخ التركيب تاريخ الت�
 
 msgid "Installed Qty"
 msgstr "الكمية المركّبة"
+
+msgid "Installment Amount"
+msgstr "مبلغ القسط"
 
 msgid "Insufficient Balance"
 msgstr "رصيد غير كافٍ"
@@ -25930,6 +25939,9 @@ msgstr "عدد الموظفين في إجازة (اليوم)"
 
 msgid "Number of Events"
 msgstr "عدد الأحداث"
+
+msgid "Number of Installments"
+msgstr "عدد الأقساط"
 
 msgid "Number of Interaction"
 msgstr "عدد التفاعلات"
@@ -35618,6 +35630,9 @@ msgstr "المناديل"
 
 msgid "Safety Stock"
 msgstr "مخزون الأمان"
+
+msgid "Salary Advance"
+msgstr "راتب مقدّم"
 
 msgid "Salary Component"
 msgstr "مكوّن الراتب"
@@ -51450,6 +51465,9 @@ msgstr "فواتير متأخرة"
 #. ported from version-15 afa5bcc
 msgid "Promissory Note Due"
 msgstr "السند لأمر مستحق"
+
+msgid "Promissory Note No."
+msgstr "رقم السند لأمر"
 
 #. ported from version-15 afa5bcc
 msgid "Require Full Payment from Cash Customers"
