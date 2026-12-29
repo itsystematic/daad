@@ -1434,6 +1434,9 @@ msgstr "دورة تقيمها للموظفين، مع مدربها ومحتوا�
 msgid "A custom settings map already exists for {0}."
 msgstr "توجد خريطة إعدادات مخصصة لـ {0} بالفعل."
 
+msgid "A customer"
+msgstr "عميل"
+
 msgid "A customer must have primary contact email."
 msgstr "يجب أن يكون للعميل بريد إلكتروني أساسي لجهة الاتصال."
 
@@ -4733,6 +4736,10 @@ msgstr "يوجد مستند متأخرات للموظف {0} بهيكل الرا�
 msgid "An Error Occurred"
 msgstr "حدث خطأ"
 
+msgctxt "CRM"
+msgid "An Error Occurred"
+msgstr "حدث خطأ"
+
 msgid "An SLA set as default cannot be disabled"
 msgstr "لا يمكن تعطيل اتفاقية مستوى خدمة محددة كافتراضية"
 
@@ -4775,6 +4782,10 @@ msgstr "طلب موظف لاحتساب حضوره عن أيام المهمة ا�
 msgid "An error has been appeared while reposting item valuation via {0}"
 msgstr "حدث خطأ أثناء إعادة ترحيل تقييم الصنف عبر {0}"
 
+msgid "An error occurred"
+msgstr "حدث خطأ"
+
+msgctxt "CRM"
 msgid "An error occurred"
 msgstr "حدث خطأ"
 
@@ -10082,6 +10093,9 @@ msgstr "التحقق من تفرد رقم فاتورة المورد"
 msgid "Check Vacancies On Job Offer Creation"
 msgstr "التحقق من الوظائف الشاغرة عند إنشاء عرض وظيفي"
 
+msgid "Check at most 200 email addresses at a time"
+msgstr "افحص 200 عنوان بريد إلكتروني كحد أقصى في المرة الواحدة"
+
 msgid "Check columns to select, drag to set order."
 msgstr "تحقق الأعمدة لتحديد، اسحب لضبط الترتيب."
 
@@ -10787,6 +10801,12 @@ msgstr "تم تحديد صفوف من فترة مغلقة"
 
 msgid "Closed Work Order can not be stopped or Re-opened"
 msgstr "لا يمكن إيقاف أمر الإنتاج المغلق أو إعادة فتحه"
+
+msgid "Closed as Lost after ERPNext Quotation {0} was marked Lost."
+msgstr "أُغلقت خاسرة بعد تحديد عرض السعر {0} في ERPNext كخاسر."
+
+msgid "Closed as Won after ERPNext Sales Order {0} was submitted."
+msgstr "أُغلقت رابحة بعد اعتماد أمر البيع {0} في ERPNext."
 
 msgid "Closed order cannot be cancelled. Unclose to cancel."
 msgstr "لا يمكن إلغاء الأمر المغلق. أعد فتحه لتتمكن من الإلغاء."
@@ -11566,6 +11586,9 @@ msgstr "ضبط سلاسل الترقيم"
 
 msgid "Configure a new app"
 msgstr "إعداد تطبيق جديد"
+
+msgid "Configure a valid {0} stage for ERPNext Deal closure."
+msgstr "حدد مرحلة صالحة للنتيجة {0} لإغلاق الصفقات من ERPNext."
 
 msgid "Configure action"
 msgstr "إعداد الإجراء"
@@ -16240,6 +16263,10 @@ msgstr "تم إنشاء المستند بنجاح"
 msgid "Document does not exist"
 msgstr "المستند غير موجود"
 
+msgctxt "CRM"
+msgid "Document does not exist"
+msgstr "المستند غير موجود"
+
 msgid "Document has been submitted"
 msgstr "تم اعتماد المستند"
 
@@ -16847,6 +16874,9 @@ msgstr "إعدادات CRM في ERPNext"
 
 msgid "ERPNext Items always sync into CRM Products. Turn this on to also sync CRM Product changes back to ERPNext Items."
 msgstr "تتم مزامنة أصناف ERPNext دائمًا إلى منتجات CRM. فعّل هذا الخيار لمزامنة تغييرات منتجات CRM إلى أصناف ERPNext أيضًا."
+
+msgid "ERPNext Quotation {0} was marked Lost."
+msgstr "حُدد عرض السعر {0} في ERPNext كخاسر."
 
 msgid "ERPNext Settings"
 msgstr "إعدادات ERPNext"
@@ -18701,11 +18731,44 @@ msgstr "خطأ في رفع المرفقات"
 msgid "Error validating \"Ignore User Permissions\""
 msgstr "حدث خطأ أثناء التحقق من صحة \"تجاهل صلاحيات المستخدم\""
 
+msgid "Error while creating customer in ERPNext, check error log for more details"
+msgstr "حدث خطأ أثناء إنشاء العميل في ERPNext، راجع سجل الأخطاء لمزيد من التفاصيل"
+
+msgid "Error while creating prospect in ERPNext, check error log for more details"
+msgstr "حدث خطأ أثناء إنشاء العميل المحتمل في ERPNext، راجع سجل الأخطاء لمزيد من التفاصيل"
+
+msgid "Error while creating quotation in ERPNext"
+msgstr "حدث خطأ أثناء إنشاء عرض السعر في ERPNext"
+
+msgctxt "CRM"
+msgid "Error while creating quotation in ERPNext"
+msgstr "حدث خطأ أثناء إنشاء عرض السعر في ERPNext"
+
+msgid "Error while creating quotation in ERPNext. Check error log in ERPNext for more details"
+msgstr "حدث خطأ أثناء إنشاء عرض السعر في ERPNext. راجع سجل الأخطاء في ERPNext لمزيد من التفاصيل"
+
+msgctxt "CRM"
+msgid "Error while creating quotation in ERPNext. Check error log in ERPNext for more details"
+msgstr "حدث خطأ أثناء إنشاء عرض السعر في ERPNext. راجع سجل الأخطاء في ERPNext لمزيد من التفاصيل"
+
 msgid "Error while evaluating Notification {0}. Please fix your template."
 msgstr "خطأ أثناء تقييم الإشعار {0}. يرجى تحرير النموذج الخاص بك."
 
 msgid "Error while evaluating the {doctype} {doclink} at row {row_id}. <br><br> <b>Error:</b> {error} <br><br> <b>Hint:</b> {description}"
 msgstr "حدث خطأ أثناء تقييم {doctype} {doclink} في الصف {row_id}. <br><br> <b>الخطأ:</b> {error} <br><br> <b>تلميح:</b> {description}"
+
+msgid "Error while fetching customer in ERPNext, check error log for more details"
+msgstr "حدث خطأ أثناء جلب العميل من ERPNext، راجع سجل الأخطاء لمزيد من التفاصيل"
+
+msgid "Error while fetching customer link from ERPNext. Check error log in ERPNext for more details"
+msgstr "حدث خطأ أثناء جلب رابط العميل من ERPNext. راجع سجل الأخطاء في ERPNext لمزيد من التفاصيل"
+
+msgctxt "CRM"
+msgid "Error while fetching customer link from ERPNext. Check error log in ERPNext for more details"
+msgstr "حدث خطأ أثناء جلب رابط العميل من ERPNext. راجع سجل الأخطاء في ERPNext لمزيد من التفاصيل"
+
+msgid "Error while fetching quotations in ERPNext, check error log for more details"
+msgstr "حدث خطأ أثناء جلب عروض الأسعار من ERPNext، راجع سجل الأخطاء لمزيد من التفاصيل"
 
 msgid "Error while processing deferred accounting for {0}"
 msgstr "خطأ أثناء معالجة المحاسبة المؤجلة لـ {0}"
@@ -25475,8 +25538,14 @@ msgstr "بيانات الاعتماد غير صالحة، حاول مرة أخر
 msgid "Invalid cron expression: {0}"
 msgstr "تعبير cron غير صالح: {0}"
 
+msgid "Invalid currency code: {0}"
+msgstr "رمز عملة غير صالح: {0}"
+
 msgid "Invalid currency: {0}"
 msgstr "عملة غير صالحة: {0}"
+
+msgid "Invalid date: {0}. Use YYYY-MM-DD."
+msgstr "تاريخ غير صالح: {0}. استخدم الصيغة YYYY-MM-DD."
 
 msgid "Invalid deal"
 msgstr "صفقة غير صالحة"
@@ -31433,6 +31502,9 @@ msgstr "قائمة نصوص مفصولة بأسطر جديدة تمثل طرق �
 msgid "New login to the Administrator account"
 msgstr "تسجيل دخول جديد إلى حساب المسؤول"
 
+msgid "New messages will go to {0}."
+msgstr "ستصل الرسائل الجديدة إلى {0}."
+
 msgid "New organization will be created based on the data in details section"
 msgstr "سيتم إنشاء منشأة جديدة بناءً على البيانات في قسم التفاصيل"
 
@@ -33872,6 +33944,9 @@ msgstr "يمكن التراجع عن تشغيل إثراء بيانات مكتم
 
 msgid "Only a dashboard shipped with an app can be customized"
 msgstr "لا يمكن تخصيص سوى لوحة معلومات مرفقة مع أحد التطبيقات"
+
+msgid "Only a lead or deal holds a WhatsApp chat."
+msgstr "لا ترتبط محادثة واتساب إلا بعميل محتمل أو صفقة."
 
 msgid "Only a new Kanban Board can be made standard"
 msgstr "لا يمكن جعل لوحة كانبان معيارية إلا إذا كانت جديدة"
@@ -41761,6 +41836,9 @@ msgstr "تم الرد"
 msgid "Replies"
 msgstr "الردود"
 
+msgid "Replies from {0} will stop coming to this {1}. Its {2} stay here."
+msgstr "لن تصل الردود من {0} إلى {1} بعد الآن. تبقى هنا: {2}."
+
 msgid "Replies to this number arrive on a record you cannot open."
 msgstr "تصل الردود على هذا الرقم إلى سجل لا يمكنك فتحه."
 
@@ -46043,6 +46121,9 @@ msgstr "اختيار مساحة العمل"
 msgid "Select a Brand Image first."
 msgstr "اختر صورة العلامة التجارية أولاً."
 
+msgid "Select a CRM lead or deal"
+msgstr "اختر عميلًا محتملًا أو صفقة في CRM"
+
 msgid "Select a Customer"
 msgstr "حدد العميل"
 
@@ -46074,8 +46155,14 @@ msgctxt "CRM"
 msgid "Select a Value"
 msgstr "اختر قيمة"
 
+msgid "Select a Won stage and a Lost stage for automatic Deal closure."
+msgstr "اختر مرحلة ربح ومرحلة خسارة للإغلاق التلقائي للصفقات."
+
 msgid "Select a bank account to reconcile"
 msgstr "اختر حسابًا مصرفيًا للتسوية"
+
+msgid "Select a default loss reason for automatic Deal closure."
+msgstr "اختر سبب خسارة افتراضيًا للإغلاق التلقائي للصفقات."
 
 msgid "Select a field"
 msgstr "اختر حقلًا"
@@ -53403,6 +53490,15 @@ msgstr "هذا الرقم موجود بالفعل في محادثة على سج�
 msgid "This number is already in a chat on {0}, so its replies arrive there. Move the chat to this {1}?"
 msgstr "هذا الرقم موجود بالفعل في محادثة على {0}، لذلك تصل ردوده إلى هناك. هل تريد نقل المحادثة إلى هذا السجل ({1})؟"
 
+msgid "This number's WhatsApp chat is on a record you cannot open, so it stays there."
+msgstr "محادثة واتساب لهذا الرقم على سجل لا تملك صلاحية فتحه، لذا ستبقى عليه."
+
+msgid "This number's WhatsApp chat is on a record you cannot open."
+msgstr "محادثة واتساب لهذا الرقم على سجل لا تملك صلاحية فتحه."
+
+msgid "This number's WhatsApp chat is on {0}. Move it to this record from its WhatsApp tab first."
+msgstr "محادثة واتساب لهذا الرقم على {0}. انقلها أولًا إلى هذا السجل من تبويب واتساب فيه."
+
 msgid "This option can be checked to edit the 'Posting Date' and 'Posting Time' fields."
 msgstr "يمكن تحديد هذا الخيار لتعديل حقلي «تاريخ الترحيل» و«وقت الترحيل»."
 
@@ -57355,6 +57451,9 @@ msgstr "عرض دليل الحسابات"
 msgid "View Contact"
 msgstr "عرض جهة الاتصال"
 
+msgid "View Customer"
+msgstr "عرض العميل"
+
 msgid "View Details"
 msgstr "عرض التفاصيل"
 
@@ -59173,6 +59272,9 @@ msgstr "يمكنك التخطيط لعدد يصل إلى {0} وظيفة شاغر
 msgid "You can only redeem max {0} points in this order."
 msgstr "لا يمكنك استرداد أكثر من {0} نقطة كحد أقصى في هذا الأمر."
 
+msgid "You can only see the figures of your own team."
+msgstr "يمكنك الاطلاع على أرقام فريقك فقط."
+
 msgid "You can only submit Leave Encashment for a valid encashment amount"
 msgstr "يمكنك اعتماد صرف بدل الإجازة لمبلغ صرف صالح فقط"
 
@@ -59233,6 +59335,9 @@ msgstr "لا يمكنك تعيين «قابل للترجمة» للحقل {0}"
 msgid "You cannot change the rate if BOM is mentioned against any Item."
 msgstr "لا يمكنك تغيير السعر إذا كانت قائمة المواد مذكورة مقابل أي صنف."
 
+msgid "You cannot change {0} of a notification"
+msgstr "لا يمكنك تغيير {0} في إشعار"
+
 msgid "You cannot create a dashboard chart from single DocTypes"
 msgstr "لا يمكنك إنشاء مخطط لوحة معلومات من أنواع مستندات مفردة"
 
@@ -59241,6 +59346,12 @@ msgstr "لا يمكنك إنشاء أي قيود محاسبية أو إلغاؤ�
 
 msgid "You cannot edit root node."
 msgstr "لا يمكنك تعديل العقدة الجذرية."
+
+msgid "You cannot link to {0} {1}, which you cannot open."
+msgstr "لا يمكنك الربط بـ {0} {1} لأنك لا تملك صلاحية فتحه."
+
+msgid "You cannot link {0} {1}, which you cannot open."
+msgstr "لا يمكنك ربط {0} {1} لأنك لا تملك صلاحية فتحه."
 
 msgid "You cannot outward following {0} as either they are Delivered, Inactive or located in a different warehouse."
 msgstr "لا يمكنك إخراج {0} التالية لأنها إما مسلَّمة أو غير نشطة أو موجودة في مستودع آخر."
@@ -59311,6 +59422,10 @@ msgstr "ليس لديك صلاحية الوصول إلى حقل الجدول ا�
 msgid "You do not have permission to access field: {0}"
 msgstr "ليس لديك صلاحية الوصول إلى الحقل: {0}"
 
+msgid "You do not have permission to access this document"
+msgstr "ليست لديك صلاحية الوصول إلى هذا المستند"
+
+msgctxt "CRM"
 msgid "You do not have permission to access this document"
 msgstr "ليست لديك صلاحية الوصول إلى هذا المستند"
 
@@ -59608,6 +59723,9 @@ msgstr "ستتلقى نسخة من هذا البريد الإلكتروني وإ
 msgid "You will receive a read receipt"
 msgstr "ستتلقى إشعار قراءة"
 
+msgid "You won't be able to message them from this {0}."
+msgstr "لن تتمكن من مراسلتهم من {0}."
+
 msgid "You won't see this guided setup again. You can still connect email, import leads and invite your team from Settings."
 msgstr "لن ترى خطوات الإعداد هذه مرة أخرى. لا يزال بإمكانك ربط البريد واستيراد العملاء المحتملين ودعوة فريقك من الإعدادات."
 
@@ -59849,6 +59967,9 @@ msgstr "حقل تاريخ"
 
 msgid "a field to watch"
 msgstr "حقلًا للمراقبة"
+
+msgid "a record you cannot open"
+msgstr "سجل لا تملك صلاحية فتحه"
 
 msgid "a schedule"
 msgstr "جدولًا"
