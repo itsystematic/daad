@@ -64687,3 +64687,93 @@ msgstr "لا يمكنك تعديل هذا العميل المحتمل"
 #. client profile on the CRM lead
 msgid "{0} is longer than {1} characters"
 msgstr "{0} أطول من {1} حرف"
+
+#. client status on the CRM lead and deal
+msgid "Client Status"
+msgstr "حالة العميل"
+
+#. client status on the CRM lead and deal
+msgctxt "CRM"
+msgid "Stage"
+msgstr "المرحلة"
+
+#. client status on the CRM lead and deal
+msgid "Last Contact"
+msgstr "آخر تواصل"
+
+#. client status on the CRM lead and deal
+msgid "Latest Notes"
+msgstr "آخر الملاحظات"
+
+#. client status on the CRM lead and deal
+msgid "Who Is Waiting"
+msgstr "من ينتظر"
+
+#. client status on the CRM lead and deal
+msgid "Since {0} ({1})"
+msgstr "منذ {0} ({1})"
+
+#. client status on the CRM lead and deal
+msgid "Other deals: {0}"
+msgstr "صفقات أخرى: {0}"
+
+#. client status on the CRM lead and deal
+msgid "Other open tasks: {0}"
+msgstr "مهام مفتوحة أخرى: {0}"
+
+#. client status on the CRM lead and deal
+msgctxt "CRM Task"
+msgid "Overdue"
+msgstr "متأخرة"
+
+#. client status on the CRM lead and deal
+msgid "No contact is recorded"
+msgstr "لا يوجد تواصل مسجل"
+
+#. client status on the CRM lead and deal
+msgid "No next step is set"
+msgstr "لا توجد خطوة تالية محددة"
+
+#. client status on the CRM lead and deal
+msgid "The client has been waiting for our reply since {0}"
+msgstr "العميل بانتظار ردنا منذ {0}"
+
+#. client status on the CRM lead and deal
+msgid "We are late: {0}"
+msgstr "التأخير من عندنا: {0}"
+
+#. client status on the CRM lead and deal
+msgid "We are late on the next step"
+msgstr "التأخير من عندنا في الخطوة التالية"
+
+#. client status on the CRM lead and deal
+msgid "Filed on {0}"
+msgstr "سُجلت في {0}"
+
+#. client status on the CRM lead and deal
+msgid "There are no notes"
+msgstr "لا توجد ملاحظات"
+
+#. client status on the CRM lead and deal
+msgid "No file yet"
+msgstr "لا يوجد ملف بعد"
+
+#. client status on the CRM lead and deal
+msgid "The file is older than the last contact"
+msgstr "الملف أقدم من آخر تواصل"
+
+#. client status on the CRM lead and deal
+msgid "Incoming Call"
+msgstr "مكالمة واردة"
+
+#. client status on the CRM lead and deal
+msgid "Outgoing Call"
+msgstr "مكالمة صادرة"
+
+#. client status on the CRM lead and deal
+msgid "These answers of the client are in the approved version and not in this draft:"
+msgstr "إجابات العميل هذه موجودة في النسخة المعتمدة وغير موجودة في هذه المسودة:"
+
+#. client status on the CRM lead and deal
+msgid "If you approve, they leave the file. To keep one, copy it into its section."
+msgstr "إذا اعتمدت المسودة فستخرج هذه الإجابات من الملف. للإبقاء على إحداها انسخها إلى قسمها."
