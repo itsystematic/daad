@@ -64294,3 +64294,275 @@ msgstr "لا يتجاوز رصيد هذا الحساب، ولا رصيد أي ح
 #. ported from version-15 0699eaa
 msgid "Exclude Credit & Debit Notes"
 msgstr "استبعاد إشعارات الدائن/المدين"
+
+#. client profile on the CRM lead
+msgid "A newer version is already approved"
+msgstr "توجد نسخة أحدث معتمدة"
+
+#. client profile on the CRM lead
+msgid "AI Run"
+msgstr "تشغيل الذكاء الاصطناعي"
+
+#. client profile on the CRM lead
+msgid "AI is not set up on this site yet. Ask the system manager to add a model in Flow."
+msgstr "لم يُجهَّز الذكاء الاصطناعي على هذا الموقع بعد. اطلب من مدير النظام إضافة نموذج في Flow."
+
+#. client profile on the CRM lead
+msgid "Add the company name or its website to the lead first"
+msgstr "أضف اسم الشركة أو موقعها الإلكتروني إلى العميل المحتمل أولًا"
+
+#. client profile on the CRM lead
+msgid "After Discovery Meeting"
+msgstr "بعد اجتماع الاستكشاف"
+
+#. client profile on the CRM lead
+msgid "An AI agent will research the company on the web and draft a profile for your review. It takes a few minutes."
+msgstr "سيبحث وكيل ذكاء اصطناعي عن الشركة في الإنترنت ويكتب مسودة ملف لتراجعها. يستغرق ذلك بضع دقائق."
+
+#. client profile on the CRM lead
+msgid "Approve and Attach"
+msgstr "اعتماد وإرفاق"
+
+#. client profile on the CRM lead
+msgid "Approved By"
+msgstr "اعتمده"
+
+#. client profile on the CRM lead
+msgid "Approved On"
+msgstr "تاريخ الاعتماد"
+
+#. client profile on the CRM lead
+msgid "Before Contact"
+msgstr "قبل التواصل"
+
+#. client profile on the CRM lead
+msgid "Button"
+msgstr "زر"
+
+#. client profile on the CRM lead
+msgid "Buying Signals"
+msgstr "إشارات الشراء"
+
+#. client profile on the CRM lead
+msgid "CRM Client Profile"
+msgstr "اعرف عميلك"
+
+#. client profile on the CRM lead
+msgid "City Found"
+msgstr "المدينة المقترحة"
+
+#. client profile on the CRM lead
+msgid "Claude"
+msgstr "Claude"
+
+#. client profile on the CRM lead
+msgid "Current value: {0}"
+msgstr "القيمة الحالية: {0}"
+
+#. client profile on the CRM lead
+msgid "Decision Makers"
+msgstr "أصحاب القرار"
+
+#. client profile on the CRM lead
+msgid "Download Version {0}"
+msgstr "تنزيل الإصدار {0}"
+
+#. client profile on the CRM lead
+msgid "Email Found"
+msgstr "البريد الإلكتروني المقترح"
+
+#. client profile on the CRM lead
+msgid "Enter the date of the meeting, not a future date"
+msgstr "أدخل تاريخ الاجتماع، لا تاريخًا في المستقبل"
+
+#. client profile on the CRM lead
+msgid "Fit and Sales Angle"
+msgstr "المناسبة وزاوية البيع"
+
+#. client profile on the CRM lead
+msgid "Flow Run"
+msgstr "تشغيل Flow"
+
+#. client profile on the CRM lead
+msgid "Flow Session"
+msgstr "جلسة Flow"
+
+#. client profile on the CRM lead
+msgid "Know Your Client"
+msgstr "اعرف عميلك"
+
+#. client profile on the CRM lead
+msgid "Lead {0} does not exist"
+msgstr "العميل المحتمل {0} غير موجود"
+
+#. client profile on the CRM lead
+msgid "Meeting Date"
+msgstr "تاريخ الاجتماع"
+
+#. client profile on the CRM lead
+msgid "New Research"
+msgstr "بحث جديد"
+
+#. client profile on the CRM lead
+msgid "Only a draft can be reviewed"
+msgstr "لا يمكن مراجعة إلا المسودة"
+
+#. client profile on the CRM lead
+msgid "Only an approved version has a file"
+msgstr "الملف متاح للنسخة المعتمدة فقط"
+
+#. client profile on the CRM lead
+msgid "Open File"
+msgstr "فتح الملف"
+
+#. client profile on the CRM lead
+msgid "Phone Found"
+msgstr "الهاتف المقترح"
+
+#. client profile on the CRM lead
+msgid "Proposed Lead Fields"
+msgstr "الحقول المقترحة للعميل المحتمل"
+
+#. client profile on the CRM lead
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. client profile on the CRM lead
+msgid "Request and Approval"
+msgstr "الطلب والاعتماد"
+
+#. client profile on the CRM lead
+msgid "Researching the Client..."
+msgstr "جارٍ البحث عن العميل..."
+
+#. client profile on the CRM lead
+msgid "Review Client Profile"
+msgstr "مراجعة ملف العميل"
+
+#. client profile on the CRM lead
+msgid "Sources"
+msgstr "المصادر"
+
+#. client profile on the CRM lead
+msgid "Start Research"
+msgstr "بدء البحث"
+
+#. client profile on the CRM lead
+msgid "The AI run could not start: {0}"
+msgstr "تعذر بدء تشغيل الذكاء الاصطناعي: {0}"
+
+#. client profile on the CRM lead
+msgid "The AI run did not end within {0} minutes"
+msgstr "لم ينته تشغيل الذكاء الاصطناعي خلال {0} دقيقة"
+
+#. client profile on the CRM lead
+msgid "The AI run ended without saving a profile"
+msgstr "انتهى تشغيل الذكاء الاصطناعي دون حفظ ملف للعميل"
+
+#. client profile on the CRM lead
+msgid "The AI run failed: {0}"
+msgstr "فشل تشغيل الذكاء الاصطناعي: {0}"
+
+#. client profile on the CRM lead
+msgid "The Almarai font is missing. It comes with the DaaD app."
+msgstr "خط المراعي غير موجود. يأتي هذا الخط مع تطبيق ضاد."
+
+#. client profile on the CRM lead
+msgid "The Client's Answers"
+msgstr "إجابات العميل"
+
+#. client profile on the CRM lead
+msgid "The Meeting"
+msgstr "اللقاء"
+
+#. client profile on the CRM lead
+msgid "The answers are longer than {0} characters"
+msgstr "الإجابات أطول من {0} حرف"
+
+#. client profile on the CRM lead
+msgid "The client profile could not be prepared"
+msgstr "تعذر إعداد ملف العميل"
+
+#. client profile on the CRM lead
+msgid "The client profile is approved and attached"
+msgstr "اعتُمد ملف العميل وأُرفق"
+
+#. client profile on the CRM lead
+msgid "The client profile is ready for your review"
+msgstr "ملف العميل جاهز لمراجعتك"
+
+#. client profile on the CRM lead
+msgid "The client profile of {0} could not be prepared"
+msgstr "تعذر إعداد ملف العميل {0}"
+
+#. client profile on the CRM lead
+msgid "The client profile of {0} is ready for your review"
+msgstr "ملف العميل {0} جاهز لمراجعتك"
+
+#. client profile on the CRM lead
+msgid "The last run failed: {0}"
+msgstr "فشل آخر تشغيل: {0}"
+
+#. client profile on the CRM lead
+msgid "The research has started. You will be told when it ends."
+msgstr "بدأ البحث. ستصلك رسالة عند انتهائه."
+
+#. client profile on the CRM lead
+msgid "The research is still running. You will be told when it ends."
+msgstr "ما زال البحث جاريًا. ستصلك رسالة عند انتهائه."
+
+#. client profile on the CRM lead
+msgid "The update has started. You will be told when it ends."
+msgstr "بدأ التحديث. ستصلك رسالة عند انتهائه."
+
+#. client profile on the CRM lead
+msgid "There is no client profile to update yet"
+msgstr "لا يوجد ملف عميل لتحديثه بعد"
+
+#. client profile on the CRM lead
+msgid "Unknown lead field"
+msgstr "حقل غير معروف في العميل المحتمل"
+
+#. client profile on the CRM lead
+msgid "Unknown section"
+msgstr "قسم غير معروف"
+
+#. client profile on the CRM lead
+msgid "Update After Meeting"
+msgstr "تحديث بعد الاجتماع"
+
+#. client profile on the CRM lead
+msgid "Update the Lead"
+msgstr "تحديث بيانات العميل المحتمل"
+
+#. client profile on the CRM lead
+msgid "Update the Profile"
+msgstr "تحديث الملف"
+
+#. client profile on the CRM lead
+msgid "Usage"
+msgstr "الاستهلاك"
+
+#. client profile on the CRM lead
+msgid "Version {0} was approved on {1}."
+msgstr "اعتُمد الإصدار {0} بتاريخ {1}."
+
+#. client profile on the CRM lead
+msgid "Website Found"
+msgstr "الموقع الإلكتروني المقترح"
+
+#. client profile on the CRM lead
+msgid "What We Know Internally"
+msgstr "ما نعرفه من الداخل"
+
+#. client profile on the CRM lead
+msgid "Write the client's answers first"
+msgstr "اكتب إجابات العميل أولًا"
+
+#. client profile on the CRM lead
+msgid "You cannot change this lead"
+msgstr "لا يمكنك تعديل هذا العميل المحتمل"
+
+#. client profile on the CRM lead
+msgid "{0} is longer than {1} characters"
+msgstr "{0} أطول من {1} حرف"
