@@ -42,6 +42,7 @@ Some labels in Frappe are rendered without `__()`, so a normal translation file 
 The CRM (`/crm`) is a separate web app with its own page, so the Desk's files never reach it. DaaD adds to that page:
 - **The whole interface in Arabic:** every text of the CRM and of the components it is built with (filters, dates, uploads, text editor, charts).
 - **Texts without `__()`:** a small script translates them on screen. It only touches the entries of `daad/locale/ar.po` that have `msgctxt "CRM"`; what users write stays as it is.
+- **Right-to-left layout:** the CRM ships left to right only.
 - **Almarai** on the pages, the charts and the public forms (`/crm-form`), with no call to Google Fonts.
 - **DaaD's wording wins on the CRM pages** whatever the order the apps were installed in. A site's own **Translation** records still win over it.
 

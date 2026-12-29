@@ -50,7 +50,7 @@ def extend_html(html: str, lang: str) -> str:
 		return html.replace("</head>", head + "</head>", 1)
 
 	head += f'<script src="{bundled_asset("daad_crm.bundle.js")}"></script>'
-	html = html.replace('lang="en"', 'lang="ar"', 1).replace("</head>", head + "</head>", 1)
+	html = html.replace('lang="en"', 'lang="ar" dir="rtl"', 1).replace("</head>", head + "</head>", 1)
 
 	# After the page's own boot data, which is the last script of the body.
 	messages, replaced = get_crm_messages(lang, has_messages="translated_messages" in html)
