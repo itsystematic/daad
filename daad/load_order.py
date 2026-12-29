@@ -3,7 +3,7 @@
 import click
 import frappe
 
-MUST_LOAD_BEFORE_DAAD = ("frappe", "erpnext", "hrms")
+MUST_LOAD_BEFORE_DAAD = ("frappe", "erpnext", "hrms", "crm")
 
 
 def check_load_order():

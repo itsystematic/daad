@@ -223,7 +223,7 @@ web_include_css = "daad.bundle.css"
 # Request Events
 # ----------------
 # before_request = ["daad.utils.before_request"]
-# after_request = ["daad.utils.after_request"]
+after_request = ["daad.crm_page.extend_crm_page"]
 
 # Job Events
 # ----------

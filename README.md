@@ -10,7 +10,7 @@ Arabic is known as *the language of Ḍād* (لغة الضاد). This app is our
 
 > **بالعربي:** ترجمة عربية بشرية كاملة لنظام ERPNext v16، مع خط المراعي في كل أجزاء النظام. مجانية ومفتوحة المصدر.
 
-> **Community app.** DaaD covers Frappe, ERPNext and HRMS only. It is **not for sites running [Optima ZATCA](https://github.com/itsystematic/optima_zatca)**: Optima ZATCA already carries this translation, the Arabic of the Optima apps and the Almarai font, and the two apps would override each other's translations and font settings. On such a site, uninstall DaaD.
+> **Community app.** DaaD covers Frappe, ERPNext, HRMS and Frappe CRM only. It is **not for sites running [Optima ZATCA](https://github.com/itsystematic/optima_zatca)**: Optima ZATCA already carries this translation, the Arabic of the Optima apps and the Almarai font, and the two apps would override each other's translations and font settings. On such a site, uninstall DaaD.
 
 ---
 
@@ -27,6 +27,7 @@ Arabic is known as *the language of Ḍād* (لغة الضاد). This app is our
 ### **Human Arabic Translation**
 - **16,221 strings** translated by people who implement ERPNext every day — not machine translation.
 - Covers **ERPNext, Frappe and HRMS** for **version 16**.
+- Covers **Frappe CRM** for **version 16** (v16.10). See [Frappe CRM](#frappe-crm) below.
 - Includes the hard places: dashboards, settings dialogs, the new **dock** and sidebar, popups and tooltips.
 - The **HR module** is fully translated.
 - Business terminology chosen for real use in Saudi and Gulf companies.
@@ -36,6 +37,18 @@ Some labels in Frappe are rendered without `__()`, so a normal translation file 
 - Module dock labels and tooltips
 - Sidebar items and section headings
 - Filter counters and a few built-in button titles
+
+### **Frappe CRM**
+The CRM (`/crm`) is a separate web app with its own page, so the Desk's files never reach it. DaaD adds to that page:
+- **The whole interface in Arabic:** every text of the CRM and of the components it is built with (filters, dates, uploads, text editor, charts).
+- **Texts without `__()`:** a small script translates them on screen. It only touches the entries of `daad/locale/ar.po` that have `msgctxt "CRM"`; what users write stays as it is.
+- **Right-to-left layout:** the CRM ships left to right only.
+- **Almarai** on the pages, the charts and the public forms (`/crm-form`), with no call to Google Fonts.
+- **DaaD's wording wins on the CRM pages** whatever the order the apps were installed in. A site's own **Translation** records still win over it.
+
+It works by itself once both apps are installed. Users in other languages only get the font. The server also translates some labels, such as the columns of a list: for DaaD's wording there too, put **DaaD** after **Frappe CRM** in **Installed Applications** (`bench migrate` warns when it is not).
+
+The CRM's Arabic was drafted with AI from DaaD's terminology and is under review by our team.
 
 ### **Almarai Font**
 - **Almarai** applied to the Desk, Website, Portal and print preview.
