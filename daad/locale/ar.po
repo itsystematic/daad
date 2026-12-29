@@ -3814,10 +3814,10 @@ msgid "Agent Unavailable Message"
 msgstr "رسالة الوكيل غير متوفرة"
 
 msgid "Agent default"
-msgstr "التخطيط الافتراضي للوكيل"
+msgstr "التخطيط الافتراضي لموظف المبيعات"
 
 msgid "Agent is unavailable to take the call, please call after some time."
-msgstr "الوكيل غير متاح للرد على المكالمة، يرجى الاتصال بعد قليل."
+msgstr "الموظف غير متاح للرد على المكالمة، يرجى الاتصال بعد قليل."
 
 msgid "Agents"
 msgstr "وكلاء"
@@ -8821,13 +8821,13 @@ msgid "CRM Task"
 msgstr "مهمة CRM"
 
 msgid "CRM Telephony Agent"
-msgstr "وكيل هاتف CRM"
+msgstr "موظف اتصال CRM"
 
 msgid "CRM Telephony Phone"
-msgstr "هاتف وكيل CRM"
+msgstr "هاتف موظف اتصال CRM"
 
 msgid "CRM Territory"
-msgstr "إقليم CRM"
+msgstr "منطقة بيع CRM"
 
 msgid "CRM Twilio Settings"
 msgstr "إعدادات Twilio في CRM"
@@ -14416,7 +14416,7 @@ msgid "Deals by Stage"
 msgstr "الصفقات حسب المرحلة"
 
 msgid "Deals by Territory"
-msgstr "الصفقات حسب الإقليم"
+msgstr "الصفقات حسب منطقة البيع"
 
 msgid "Deals by ongoing & won stage"
 msgstr "الصفقات حسب المرحلة الجارية والرابحة"
@@ -14431,7 +14431,7 @@ msgid "Deals by stage"
 msgstr "الصفقات حسب المرحلة"
 
 msgid "Deals by territory"
-msgstr "الصفقات حسب الإقليم"
+msgstr "الصفقات حسب منطقة البيع"
 
 msgid "Deals created in"
 msgstr "الصفقات المنشأة في"
@@ -17147,7 +17147,7 @@ msgid "Edit Workday"
 msgstr "تعديل يوم العمل"
 
 msgid "Edit agent default"
-msgstr "تعديل التخطيط الافتراضي للوكيل"
+msgstr "تعديل التخطيط الافتراضي لموظف المبيعات"
 
 msgid "Edit deal's mandatory fields layout"
 msgstr "تعديل تخطيط الحقول الإلزامية للصفقة"
@@ -25784,7 +25784,7 @@ msgid "Invitations sent successfully"
 msgstr "تم إرسال الدعوات بنجاح"
 
 msgid "Invite Agent"
-msgstr "دعوة وكيل"
+msgstr "دعوة موظف"
 
 msgid "Invite As"
 msgstr "الدعوة بدور"
@@ -27181,11 +27181,11 @@ msgid "Jump to field"
 msgstr "الانتقال إلى الحقل"
 
 msgid "Junk"
-msgstr "غير جاد"
+msgstr "غير صالح"
 
 msgctxt "CRM"
 msgid "Junk"
-msgstr "غير جاد"
+msgstr "غير صالح"
 
 msgid "Just for me"
 msgstr "لي فقط"
@@ -33551,11 +33551,11 @@ msgid "Numero has not set in the XML file"
 msgstr "لم يتم تعيين Numero في ملف XML"
 
 msgid "Nurture"
-msgstr "قيد الرعاية"
+msgstr "قيد المتابعة"
 
 msgctxt "CRM"
 msgid "Nurture"
-msgstr "قيد الرعاية"
+msgstr "قيد المتابعة"
 
 msgid "OAuth Authorization Code"
 msgstr "رمز تفويض OAuth"
@@ -35736,11 +35736,11 @@ msgid "Parent Batch"
 msgstr "التشغيلة الرئيسية"
 
 msgid "Parent CRM Territory"
-msgstr "إقليم CRM الرئيسي"
+msgstr "منطقة بيع CRM الرئيسية"
 
 msgctxt "CRM"
 msgid "Parent CRM Territory"
-msgstr "إقليم CRM الرئيسي"
+msgstr "منطقة بيع CRM الرئيسية"
 
 msgid "Parent Company"
 msgstr "الشركة الأم"
@@ -35845,7 +35845,7 @@ msgid "Parent Territory"
 msgstr "المنطقة الرئيسية"
 
 msgid "Parent Territory {0} is not a group. Only group territories can have children."
-msgstr "الإقليم الرئيسي {0} ليس مجموعة. يمكن لأقاليم المجموعات فقط أن تحتوي على أقاليم فرعية."
+msgstr "منطقة البيع الرئيسية {0} ليست مجموعة. لا يمكن أن تحتوي على مناطق فرعية إلا المناطق المعرّفة كمجموعة."
 
 msgid "Parent Warehouse"
 msgstr "المستودع الرئيسي"
@@ -51602,11 +51602,11 @@ msgid "Terms Template"
 msgstr "قالب الشروط"
 
 msgid "Territories"
-msgstr "الأقاليم"
+msgstr "مناطق البيع"
 
 msgctxt "CRM"
 msgid "Territory"
-msgstr "الإقليم"
+msgstr "منطقة البيع"
 
 msgid "Territory Item"
 msgstr "صنف المنطقة"
@@ -51616,14 +51616,14 @@ msgstr "مدير المنطقة"
 
 msgctxt "CRM"
 msgid "Territory Manager"
-msgstr "مدير المنطقة"
+msgstr "مدير منطقة البيع"
 
 msgid "Territory Name"
 msgstr "اسم المنطقة"
 
 msgctxt "CRM"
 msgid "Territory Name"
-msgstr "اسم المنطقة"
+msgstr "اسم منطقة البيع"
 
 msgid "Territory Target Variance Based On Item Group"
 msgstr "تباين أهداف المناطق بناءً على مجموعة الأصناف"
@@ -51632,7 +51632,7 @@ msgid "Territory Targets"
 msgstr "مستهدفات المنطقة"
 
 msgid "Territory cannot be its own parent"
-msgstr "لا يمكن أن يكون الإقليم رئيسيًا لنفسه"
+msgstr "لا يمكن أن تكون منطقة البيع رئيسية لنفسها"
 
 msgid "Territory-wise Sales"
 msgstr "المبيعات حسب المنطقة"
@@ -59387,7 +59387,7 @@ msgid "You cannot {0} this document because another Period Closing Entry {1} exi
 msgstr "لا يمكنك {0} هذا المستند لوجود قيد إقفال فترة آخر {1} بعد {2}"
 
 msgid "You do not have Exotel Number set in your Telephony Agent"
-msgstr "لا يوجد رقم Exotel محدد في إعدادات وكيل الهاتف الخاصة بك"
+msgstr "لا يوجد رقم Exotel محدد في إعدادات موظف الاتصال الخاصة بك"
 
 msgid "You do not have access to Cloud Settings for this site."
 msgstr "ليس لديك صلاحية الوصول إلى إعدادات Cloud لهذا الموقع."
@@ -59411,7 +59411,7 @@ msgid "You do not have import permission for {0}"
 msgstr "ليس لديك صلاحية استيراد {0}"
 
 msgid "You do not have mobile number set in your Telephony Agent"
-msgstr "لا يوجد رقم جوال محدد في إعدادات وكيل الهاتف الخاصة بك"
+msgstr "لا يوجد رقم جوال محدد في إعدادات موظف الاتصال الخاصة بك"
 
 msgid "You do not have permission to access Frappe CRM"
 msgstr "ليست لديك صلاحية الوصول إلى Frappe CRM"
