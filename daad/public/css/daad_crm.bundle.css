@@ -1,0 +1,29 @@
+/* DaaD on the Frappe CRM pages: Almarai for the text, Claudion for the Saudi Riyal sign.
+   daad/crm_page.py links this file after the CRM's own stylesheets. */
+@import "./daad.bundle.css";
+
+/* The CRM names its font "InterVar" directly, on the page and inside its canvas charts. This face
+   gives that name Almarai's Arabic letters, for the places a stylesheet rule cannot reach. */
+@font-face {
+	font-family: "InterVar";
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url("/assets/daad/fonts/Almarai-400-arabic.woff2") format("woff2");
+	unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFB, U+FDFD-FDFF, U+FE70-FEFC;
+}
+
+html,
+body,
+.font-sans,
+button,
+input,
+select,
+textarea {
+	font-family: var(--font-stack) !important;
+}
+
+/* The CRM's text styles set letter-spacing for Latin. It pulls joined Arabic letters apart. */
+html[lang="ar"] body * {
+	letter-spacing: normal !important;
+}
